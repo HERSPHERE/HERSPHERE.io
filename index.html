@@ -1,0 +1,1780 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<meta name="theme-color" content="#48245f">  
+<meta name="description" content="HERSPHERE SL - Learn, connect, find opportunities and access support.">  
+<title>HERSPHERE SL | Learn. Connect. Grow.</title>  <style>  
+:root {  
+ --bg:#f7f5f0;  
+ --purple:#48245f;  
+ --purple2:#60347b;  
+ --cream:#f7f5f0;  
+ --white:#ffffff;  
+ --text:#302a34;  
+ --muted:#817987;  
+ --pink:#ead9ef;  
+ --border:#e6e0e8;  
+ --green:#e5f3eb;  
+ --gold:#f8edda;  
+}  
+  
+*{box-sizing:border-box}  
+  
+body{  
+ margin:0;  
+ background:var(--bg);  
+ color:var(--text);  
+ font-family:Arial,sans-serif;  
+ padding-bottom:90px;  
+ transition:.3s;  
+}  
+  
+body.dark{  
+ --bg:#1b1720;  
+ --text:#f7f3f8;  
+ --white:#29222e;  
+ --muted:#bdb4c3;  
+ --border:#44394a;  
+ --pink:#493653;  
+ --cream:#28212e;  
+}  
+  
+button,input,textarea,select{  
+ font:inherit;  
+}  
+  
+button{cursor:pointer}  
+  
+header{  
+ position:sticky;  
+ top:0;  
+ z-index:20;  
+ background:var(--cream);  
+ color:var(--text);  
+ display:flex;  
+ align-items:center;  
+ gap:15px;  
+ padding:13px 17px;  
+ min-height:76px;  
+ border-bottom:1px solid var(--border);  
+}  
+  
+.menu{  
+ font-size:27px;  
+ border:0;  
+ background:none;  
+ color:var(--text);  
+}  
+  
+.tagline{  
+ flex:1;  
+ font-size:14px;  
+ line-height:1.5;  
+}  
+  
+.avatar{  
+ border:0;  
+ border-radius:50%;  
+ background:var(--pink);  
+ width:43px;  
+ height:43px;  
+ color:var(--purple);  
+ font-weight:bold;  
+}  
+  
+main{  
+ max-width:1000px;  
+ margin:auto;  
+ padding:23px;  
+}  
+  
+section{  
+ scroll-margin-top:95px;  
+}  
+  
+.hidden{display:none!important}  
+  
+.eyebrow{  
+ color:#9873a8;  
+ font-size:12px;  
+ letter-spacing:3px;  
+ font-weight:bold;  
+ text-transform:uppercase;  
+}  
+  
+h1,h2,h3,.serif{  
+ font-family:Georgia,'Times New Roman',serif;  
+ font-weight:normal;  
+}  
+  
+h1{  
+ font-size:clamp(38px,7vw,65px);  
+ line-height:1.1;  
+}  
+  
+h2{  
+ font-size:38px;  
+ line-height:1.2;  
+}  
+  
+p{  
+ line-height:1.8;  
+ color:var(--muted);  
+}  
+  
+.hero{  
+ background:  
+ radial-gradient(ellipse at 15% 20%,#542b69 0%,transparent 48%),  
+ linear-gradient(130deg,#30173e,#321a43);  
+ border-radius:30px;  
+ padding:45px 35px;  
+ margin:15px 0 55px;  
+ color:white;  
+}  
+  
+.hero h1{margin:25px 0 15px}  
+.hero p{font-size:18px;max-width:680px;color:#e8dfea}  
+  
+.primary,.secondary{  
+ border:0;  
+ border-radius:13px;  
+ padding:15px 21px;  
+ font-weight:bold;  
+ margin:6px 5px 6px 0;  
+}  
+  
+.primary{  
+ background:var(--purple);  
+ color:white;  
+}  
+  
+.secondary{  
+ background:var(--pink);  
+ color:var(--purple);  
+}  
+  
+.linkbtn{  
+ background:none;  
+ border:0;  
+ color:var(--purple);  
+ padding:12px;  
+ font-weight:bold;  
+}  
+  
+.hero .primary{  
+ background:#f0dff3;  
+ color:#351d40;  
+}  
+  
+.hero .secondary{  
+ background:white;  
+ color:#351d40;  
+}  
+  
+.card{  
+ background:var(--white);  
+ color:var(--text);  
+ border:1px solid var(--border);  
+ border-radius:23px;  
+ padding:25px;  
+ margin:17px 0;  
+ box-shadow:0 3px 12px #00000008;  
+}  
+  
+.card h3{  
+ font-size:25px;  
+ color:var(--text);  
+}  
+  
+.card p{color:var(--muted)}  
+  
+.grid{  
+ display:grid;  
+ grid-template-columns:repeat(2,minmax(0,1fr));  
+ gap:18px;  
+ margin:25px 0 50px;  
+}  
+  
+.iconbox{  
+ background:var(--pink);  
+ width:53px;  
+ height:53px;  
+ border-radius:15px;  
+ display:grid;  
+ place-items:center;  
+ color:var(--purple);  
+ font-size:25px;  
+}  
+  
+.stat{  
+ font-family:Georgia;  
+ font-size:42px;  
+ color:var(--purple);  
+}  
+  
+.bottom{  
+ position:fixed;  
+ bottom:0;  
+ left:0;  
+ right:0;  
+ z-index:30;  
+ background:var(--white);  
+ color:var(--muted);  
+ display:flex;  
+ justify-content:space-around;  
+ padding:10px 3px 8px;  
+ border-top:1px solid var(--border);  
+}  
+  
+.bottom button{  
+ flex:1;  
+ background:none;  
+ border:0;  
+ color:var(--muted);  
+ font-size:12px;  
+ padding:5px 0;  
+}  
+  
+.bottom button span{  
+ display:block;  
+ font-size:23px;  
+ margin-bottom:4px;  
+}  
+  
+.bottom button.active{  
+ color:var(--purple);  
+ font-weight:bold;  
+}  
+  
+input,textarea,select{  
+ width:100%;  
+ padding:15px;  
+ border:1px solid var(--border);  
+ border-radius:13px;  
+ background:var(--bg);  
+ color:var(--text);  
+ margin:9px 0 18px;  
+ outline:none;  
+}  
+  
+textarea{  
+ min-height:120px;  
+ resize:vertical;  
+}  
+  
+input:focus,textarea:focus{  
+ border-color:var(--purple2);  
+}  
+  
+label{  
+ font-weight:bold;  
+ color:var(--text);  
+ font-size:14px;  
+}  
+  
+.chips{  
+ display:flex;  
+ flex-wrap:wrap;  
+ gap:9px;  
+ margin:15px 0;  
+}  
+  
+.chip{  
+ background:var(--pink);  
+ border:0;  
+ border-radius:30px;  
+ padding:12px 18px;  
+ color:var(--purple);  
+}  
+  
+.chip.selected{  
+ background:var(--purple);  
+ color:white;  
+}  
+  
+.notice{  
+ padding:19px;  
+ background:#f1eaf4;  
+ border-left:5px solid #9873a8;  
+ border-radius:10px;  
+ color:#55445f;  
+ margin:20px 0;  
+ line-height:1.8;  
+}  
+  
+.warning{  
+ background:#fff4e4;  
+ border-left:5px solid #c99b48;  
+ color:#59452b;  
+}  
+  
+.search{  
+ background:var(--white);  
+ border-radius:14px;  
+ padding:5px;  
+}  
+  
+.badge{  
+ display:inline-block;  
+ padding:8px 13px;  
+ border-radius:30px;  
+ background:var(--pink);  
+ color:var(--purple);  
+ font-size:12px;  
+ margin:5px 4px 5px 0;  
+}  
+  
+.opportunity-title{  
+ font-family:Arial,sans-serif;  
+ font-size:22px;  
+ font-weight:bold;  
+ margin:20px 0;  
+}  
+  
+.bookmark{  
+ float:right;  
+ background:none;  
+ border:0;  
+ font-size:25px;  
+ color:var(--purple);  
+}  
+  
+.details{  
+ display:none;  
+ background:var(--pink);  
+ padding:15px;  
+ border-radius:12px;  
+ margin-top:15px;  
+ line-height:1.8;  
+}  
+  
+.details.open{display:block}  
+  
+.lesson-progress{  
+ height:9px;  
+ background:#e8e5e9;  
+ border-radius:20px;  
+ overflow:hidden;  
+ margin:15px 0;  
+}  
+  
+.lesson-progress div{  
+ height:100%;  
+ width:0;  
+ background:var(--purple);  
+}  
+  
+.post{  
+ border-bottom:1px solid var(--border);  
+ padding:18px 0;  
+}  
+  
+.post-header{  
+ display:flex;  
+ justify-content:space-between;  
+ align-items:center;  
+}  
+  
+.post-avatar{  
+ width:40px;  
+ height:40px;  
+ border-radius:50%;  
+ background:var(--pink);  
+ color:var(--purple);  
+ display:grid;  
+ place-items:center;  
+ font-weight:bold;  
+}  
+  
+.post-actions{  
+ display:flex;  
+ gap:18px;  
+ margin-top:12px;  
+}  
+  
+.post-actions button{  
+ border:0;  
+ background:none;  
+ color:var(--purple);  
+ font-weight:bold;  
+}  
+  
+footer{  
+ text-align:center;  
+ color:var(--muted);  
+ padding:35px 10px;  
+ font-size:13px;  
+}  
+  
+.drawer{  
+ position:fixed;  
+ inset:0;  
+ background:#0009;  
+ z-index:50;  
+ display:none;  
+}  
+  
+.drawer.open{display:block}  
+  
+.drawerinner{  
+ width:min(320px,85%);  
+ height:100%;  
+ background:var(--white);  
+ color:var(--text);  
+ padding:25px;  
+ overflow:auto;  
+}  
+  
+.drawerinner button{  
+ display:block;  
+ width:100%;  
+ padding:17px;  
+ text-align:left;  
+ border:0;  
+ background:none;  
+ color:var(--text);  
+ border-bottom:1px solid var(--border);  
+}  
+  
+.toast{  
+ position:fixed;  
+ bottom:100px;  
+ left:50%;  
+ transform:translateX(-50%);  
+ background:#382044;  
+ color:white;  
+ padding:14px 22px;  
+ border-radius:30px;  
+ z-index:100;  
+ display:none;  
+ max-width:90%;  
+ text-align:center;  
+}  
+  
+.modal{  
+ position:fixed;  
+ inset:0;  
+ background:#0009;  
+ z-index:80;  
+ display:none;  
+ align-items:center;  
+ justify-content:center;  
+ padding:18px;  
+}  
+  
+.modal.open{display:flex}  
+  
+.modalbox{  
+ background:var(--white);  
+ color:var(--text);  
+ width:100%;  
+ max-width:550px;  
+ max-height:85vh;  
+ overflow:auto;  
+ border-radius:23px;  
+ padding:25px;  
+}  
+  
+.close{  
+ float:right;  
+ border:0;  
+ background:none;  
+ font-size:25px;  
+ color:var(--text);  
+}  
+  
+@media(max-width:600px){  
+ main{padding:15px}  
+ .hero{padding:30px 22px}  
+ .hero h1{font-size:43px}  
+ .hero p{font-size:16px}  
+ .grid{grid-template-columns:1fr;gap:5px}  
+ h2{font-size:33px}  
+}  
+</style>  </head>  <body>  <header>  
+ <button class="menu" onclick="drawer(true)">☰</button>  
+ <div class="tagline">A space to learn, connect and move forward</div>  
+ <button class="menu" onclick="toggleTheme()">☾</button>  
+ <button class="avatar" onclick="go('profile')" id="avatar">H</button>  
+</header>  <main id="app">  <!-- HOME -->  <section id="home">   <div class="hero">  
+  <div class="eyebrow">CONNECT · GROW · LEAD</div>    <h1>Your Safety.<br>Your Growth.<br>Your Impact.</h1>    <p>  
+   A practical, welcoming space for women and girls in Sierra Leone  
+   to find support, build skills and take their next step.  
+  </p>    <button class="primary" onclick="showAuth('register')">  
+   Create your account →  
+  </button>    <button class="secondary" onclick="go('explore')">  
+   Explore without joining  
+  </button>    <button class="linkbtn" onclick="showAuth('login')">  
+   Sign in  
+  </button>  
+ </div>   <div class="eyebrow">A SPACE TO BEGIN</div>   <h2 id="homeWelcome">Welcome to HerSphere.</h2>   <p>Choose a small step that feels right for today.</p>   <div class="card">  
+  <div class="iconbox">▣</div>  
+  <h3>Try a short lesson</h3>  
+  <p>Build digital, money or communication skills one practical step at a time.</p>  
+  <button class="linkbtn" onclick="go('learn')">Open SkillLab →</button>  
+ </div>   <div class="card">  
+  <div class="iconbox">◇</div>  
+  <h3>Look for a pathway</h3>  
+  <p>Browse demonstration listings and see what information still needs verification.</p>  
+  <button class="linkbtn" onclick="go('explore')">Browse examples →</button>  
+ </div>   <div class="card">  
+  <div class="iconbox">♧</div>  
+  <h3>Reflect on agency</h3>  
+  <p>A small reflection prompt, with no streak pressure or score.</p>  
+  <button class="linkbtn" onclick="go('learn')">Read today's word →</button>  
+ </div>   <div class="eyebrow">TAKE CARE OF YOURSELF</div>   <h2>Support is part of progress.</h2>   <div class="card">  
+  <h3>♢ A calm starting point</h3>  
+  <p>Read general guidance and explore how to find locally verified support.</p>  
+  <button class="linkbtn" onclick="go('support')">Open SafeSpace →</button>  
+ </div>   <div class="card">  
+  <h3>⌁ Keep a record, privately</h3>  
+  <p>Note the lessons and projects you choose to include in your impact story.</p>  
+  <button class="linkbtn" onclick="go('impact')">View Impact Identity →</button>  
+ </div>  </section>  <!-- EXPLORE -->  <section id="explore" class="hidden">   <div class="eyebrow">HERSPHERE SL · DEMONSTRATION</div>   <h2>Explore opportunities.</h2>   <p>Browse sample opportunities. These are demonstrations, not verified openings.</p>   <div class="notice warning">  
+  <strong>Demonstration listings only.</strong>  
+  No real organisation, deadline or application route is claimed.  
+  Details are unverified; partner verification is needed before any listing  
+  could be acted on.  
+ </div>  <input id="opSearch" class="search"  
+placeholder="⌕ Search examples by title or place..."  
+oninput="filterOpportunities()">
+
+ <div class="chips">  
+  <button class="chip selected" onclick="category('All',this)">All</button>  
+  <button class="chip" onclick="category('Training',this)">Training</button>  
+  <button class="chip" onclick="category('Entrepreneurship',this)">Entrepreneurship</button>  
+  <button class="chip" onclick="category('Education',this)">Education</button>  
+  <button class="chip" onclick="category('Leadership',this)">Leadership</button>  
+ </div>   <div id="opportunities"></div>   <p>HerSphere SL · Sample experience, not a live service.</p>  </section>  <!-- LEARN -->  <section id="learn" class="hidden">   <div class="eyebrow">HERSPHERE SL · DEMONSTRATION</div>   <h2>SkillLab</h2>   <p>Short, practical lessons you can explore at your own pace.</p>   <div class="notice" style="background:var(--green);border-left-color:#619b7c">  
+  <strong>Work at your own pace.</strong>  
+  Progress and quiz answers are saved only on this device.  
+  A badge celebrates practice, not a qualification.  
+ </div>   <div id="lessons"></div>   <div class="card">  
+  <h3>Reflect on agency</h3>  
+  <p>What is one small action you can take today to move closer to your goals?</p>    <textarea id="reflection" placeholder="Write your reflection..."></textarea>  <button class="primary" onclick="saveReflection()">Save reflection</button>
+
+ </div>  </section>  <!-- CONNECT -->  <section id="connect" class="hidden">   <div class="eyebrow">HERSPHERE SL · DEMONSTRATION</div>   <h2>ConnectFeed</h2>   <p>A respectful demo feed for encouragement, ideas and learning.</p>   <div class="notice">  
+  Kindness and respect matter. Do not share private details,  
+  identifying information or real incident reports here.  
+  This is a local demo feed, not a monitored service.  
+ </div>   <div class="card">    <h3>Share a thought or small win</h3>    <textarea id="postText"  
+  placeholder="Write a supportive note for the demo community..."></textarea>    <p>Keep it respectful and non-identifying.</p>  <button class="primary" onclick="createPost()">➤ Post to demo</button>
+
+ </div>   <div id="feed"></div>  </section>  <!-- SUPPORT -->  <section id="support" class="hidden">   <div class="eyebrow">HERSPHERE SL · DEMONSTRATION</div>   <h2>SafeSpace</h2>   <p>A calm starting point for finding support and thinking through options.</p>   <div class="notice warning">  
+  <strong>Your safety comes first.</strong>  
+  This website is not monitored and cannot provide emergency response.  
+  If you are in immediate danger, seek help from a trusted person or  
+  local emergency service where available.  
+  Do not enter real incident details here.  
+ </div>   <div class="card">  
+  <div class="iconbox">♢</div>    <h2>You deserve support.</h2>    <p>  
+   You can take time, choose what feels safe and decide who to speak with.  
+   You do not have to share anything in this demo.  
+  </p>    <button class="primary" onclick="openReport()">  
+   Try anonymous report demo  
+  </button>  
+ </div>   <div class="card">  
+  <h3>About the report demo</h3>  
+  <p>  
+   This form shows the shape of an anonymous reporting pathway.  
+   It does not submit, save or send any report.  
+  </p>  
+ </div>   <div class="eyebrow">FREE RESOURCE DIRECTORY</div>   <h2>Start with support you can reach.</h2>   <p>Examples are general guidance. Local partner details need verification.</p>  <input id="resourceSearch" placeholder="⌕ Search resource type or place..."  
+oninput="filterResources()">
+
+ <div id="resources"></div>   <p>Emergency resources are free. No paid tier is required to access safety information.</p>  </section>  <!-- DASHBOARD -->  <section id="dashboard" class="hidden">   <div class="eyebrow">HERSPHERE SL · DEMONSTRATION</div>   <h2>Your overview</h2>   <p>Your next step can be small. Find practical support, build a skill and keep a record of what you do.</p>  <button class="primary" onclick="go('explore')">Explore opportunities →</button>
+
+ <div class="card">  
+  <div class="stat" id="learningCount">0</div>  
+  <p>Learning paths started</p>  
+ </div>   <div class="card">  
+  <div class="stat" id="savedCount">0</div>  
+  <p>Opportunities saved</p>  
+ </div>   <div class="card">  
+  <div class="stat" id="interestCount">0</div>  
+  <p>Interests you chose</p>  
+ </div>   <div class="card">  
+  <div class="stat" id="impactCount">0</div>  
+  <p>Projects recorded</p>  
+ </div>   <div class="card">  
+  <h3>Continue learning</h3>  
+  <p>Build practical skills.</p>  
+  <button class="linkbtn" onclick="go('learn')">Open SkillLab →</button>  
+ </div>  </section>  <!-- IMPACT -->  <section id="impact" class="hidden">   <div class="eyebrow">YOUR JOURNEY</div>   <h2>Impact Identity</h2>   <p>Your achievements, lessons and experiences can form part of your personal impact story.</p>   <div class="card">  <label>Project or achievement</label>
+<input id="project" placeholder="Enter a project or achievement">
+
+<label>What did you learn?</label>
+
+  <textarea id="achievement" placeholder="Describe your experience..."></textarea>  <button class="primary" onclick="saveImpact()">Record achievement →</button>
+
+ </div>   <div class="card">  
+  <h3>Your impact records</h3>  
+  <div id="impactList">No achievements recorded yet.</div>  
+ </div>  </section>  <!-- PROFILE -->  <section id="profile" class="hidden">   <div class="eyebrow">YOUR ACCOUNT</div>   <h2>My profile</h2>   <div class="card">    <div class="iconbox">♙</div>    <h3 id="profileName">Guest</h3>    <p id="profileEmail">Not signed in</p>    <p id="profileInterests"></p>  <button class="primary" onclick="showAuth('register')">Create account</button>
+
+<button class="secondary" onclick="showAuth('login')">Sign in</button>
+
+<button class="linkbtn" onclick="logout()">Sign out</button>
+
+ </div>   <div class="card">  
+  <h3>Saved opportunities</h3>  
+  <div id="savedList">No saved opportunities.</div>  
+ </div>  </section>  </main>  <!-- AUTHENTICATION -->  <div class="modal" id="authModal">   <div class="modalbox">  <button class="close" onclick="closeModal('authModal')">×</button>
+
+  <div id="registerForm">     <h2>Make your space yours.</h2>     <p>Create a local demonstration profile.</p>  <label>First name or nickname</label>
+<input id="regName" placeholder="Your name">
+
+<label>Email address</label>
+<input id="regEmail" type="email" placeholder="Email address">
+
+<label>Password</label>
+<input id="regPassword" type="password" placeholder="Create a password">
+
+   <p>Select your interests.</p>     <div class="chips" id="interestChips">  
+    <button class="chip" onclick="toggleInterest(this)">Digital skills</button>  
+    <button class="chip" onclick="toggleInterest(this)">Education</button>  
+    <button class="chip" onclick="toggleInterest(this)">Business</button>  
+    <button class="chip" onclick="toggleInterest(this)">Leadership</button>  
+    <button class="chip" onclick="toggleInterest(this)">Wellbeing</button>  
+    <button class="chip" onclick="toggleInterest(this)">Safety</button>  
+   </div>  <button class="primary" onclick="register()">Create profile →</button>
+
+   <p>Already registered?</p>  <button class="linkbtn" onclick="showAuth('login')">Sign in</button>
+
+  </div>    <div id="loginForm" class="hidden">     <h2>Welcome back.</h2>  <label>Email address</label>
+<input id="loginEmail" type="email">
+
+<label>Password</label>
+<input id="loginPassword" type="password">
+
+<button class="primary" onclick="login()">Sign in →</button>
+
+<button class="linkbtn" onclick="showAuth('register')">Create account</button>
+
+  </div>   </div>  </div>  <!-- LESSON MODAL -->  <div class="modal" id="lessonModal">   <div class="modalbox">  <button class="close" onclick="closeModal('lessonModal')">×</button>
+
+  <div id="lessonContent"></div>   </div>  </div>  <!-- ANONYMOUS REPORT DEMO -->  <div class="modal" id="reportModal">   <div class="modalbox">  <button class="close" onclick="closeModal('reportModal')">×</button>
+
+  <h2>Anonymous report demonstration</h2>    <div class="notice warning">  
+   This is a demonstration only. Nothing entered here is transmitted,  
+   stored or sent to HERSPHERE.  
+   Do not enter real names, contact details or incident information.  
+  </div>  <label>General area of concern</label>
+
+  <select id="reportType">  
+   <option value="">Choose an area</option>  
+   <option>Personal safety information</option>  
+   <option>Harassment support information</option>  
+   <option>Education and awareness</option>  
+   <option>General support guidance</option>  
+  </select>  <label>What kind of information would help?</label>
+
+  <select id="reportHelp">  
+   <option value="">Choose assistance</option>  
+   <option>General guidance</option>  
+   <option>Finding a trusted support person</option>  
+   <option>Finding a local organisation</option>  
+   <option>Understanding available options</option>  
+  </select>  <button class="primary" onclick="finishReport()">Preview demonstration</button>
+
+  <div id="reportResult"></div>   </div>  </div>  <!-- DRAWER -->  <div class="drawer" id="drawer" onclick="drawer(false)">   <div class="drawerinner" onclick="event.stopPropagation()">    <h2>HerSphere SL</h2>  <button onclick="navigate('home')">⌂ Home</button>
+<button onclick="navigate('explore')">▢ Explore</button>
+<button onclick="navigate('learn')">▤ Learn</button>
+<button onclick="navigate('connect')">♧ Connect</button>
+<button onclick="navigate('support')">♢ Support</button>
+<button onclick="navigate('dashboard')">Your overview</button>
+<button onclick="navigate('impact')">Impact Identity</button>
+<button onclick="navigate('profile')">My profile</button>
+
+<button onclick="toggleTheme()">☾ Change appearance</button>
+
+ </div>  </div>  <!-- BOTTOM NAVIGATION -->  <nav class="bottom">   <button class="active" data-page="home" onclick="go('home')">  
+  <span>⌂</span>Home  
+ </button>   <button data-page="explore" onclick="go('explore')">  
+  <span>♧</span>Explore  
+ </button>   <button data-page="learn" onclick="go('learn')">  
+  <span>▤</span>Learn  
+ </button>   <button data-page="connect" onclick="go('connect')">  
+  <span>♙</span>Connect  
+ </button>   <button data-page="support" onclick="go('support')">  
+  <span>♢</span>Support  
+ </button>  </nav>  <div class="toast" id="toast"></div>  <footer>  
+ HerSphere SL · Sample experience, not a live service.  
+</footer>  <script>  
+  
+/* STORAGE */  
+  
+const $=id=>document.getElementById(id);  
+  
+function read(key,fallback){  
+ try{  
+  return JSON.parse(localStorage.getItem(key))??fallback;  
+ }catch(e){  
+  return fallback;  
+ }  
+}  
+  
+let currentUser=read('hs_profile',null);  
+  
+let posts=read('hs_posts',[]);  
+  
+let selectedCategory='All';  
+  
+  
+/* TOAST */  
+  
+function showToast(message){  
+  
+ const t=$('toast');  
+  
+ t.textContent=message;  
+ t.style.display='block';  
+  
+ clearTimeout(window.toastTimer);  
+  
+ window.toastTimer=setTimeout(()=>{  
+  t.style.display='none';  
+ },3000);  
+  
+}  
+  
+  
+/* NAVIGATION */  
+  
+function go(page){  
+  
+ document.querySelectorAll('main section').forEach(s=>{  
+  s.classList.add('hidden');  
+ });  
+  
+ $(page)?.classList.remove('hidden');  
+  
+ document.querySelectorAll('.bottom button').forEach(b=>{  
+  b.classList.toggle('active',b.dataset.page===page);  
+ });  
+  
+ closeModal('authModal');  
+  
+ window.scrollTo(0,0);  
+  
+ if(page==='dashboard')updateDashboard();  
+  
+ if(page==='profile')updateProfile();  
+  
+ if(page==='connect')renderFeed();  
+  
+ if(page==='impact')renderImpacts();  
+  
+ if(page==='support')renderResources();  
+  
+ if(page==='explore')renderOpportunities();  
+  
+ if(page==='learn')renderLessons();  
+  
+}  
+  
+function navigate(page){  
+ drawer(false);  
+ go(page);  
+}  
+  
+function drawer(open){  
+ $('drawer').classList.toggle('open',open);  
+}  
+  
+  
+/* MODALS */  
+  
+function openModal(id){  
+ $(id).classList.add('open');  
+}  
+  
+function closeModal(id){  
+ $(id).classList.remove('open');  
+}  
+  
+  
+/* THEME */  
+  
+function toggleTheme(){  
+  
+ document.body.classList.toggle('dark');  
+  
+ localStorage.setItem(  
+  'hs_theme',  
+  document.body.classList.contains('dark')?'dark':'light'  
+ );  
+  
+}  
+  
+if(localStorage.getItem('hs_theme')==='dark'){  
+ document.body.classList.add('dark');  
+}  
+  
+  
+/* AUTHENTICATION - LOCAL DEMONSTRATION */  
+  
+function showAuth(mode){  
+  
+ ['registerForm','loginForm'].forEach(id=>{  
+  $(id).classList.add('hidden');  
+ });  
+  
+ $(mode+'Form').classList.remove('hidden');  
+  
+ openModal('authModal');  
+  
+}  
+  
+function register(){  
+  
+ const name=$('regName').value.trim();  
+  
+ const email=$('regEmail').value.trim();  
+  
+ const password=$('regPassword').value;  
+  
+ const interests=[  
+  ...document.querySelectorAll('#interestChips .selected')  
+ ].map(x=>x.textContent);  
+  
+ if(!name){  
+  showToast('Enter your name');  
+  return;  
+ }  
+  
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){  
+  showToast('Enter a valid email');  
+  return;  
+ }  
+  
+ if(password.length<15){  
+  showToast('Use at least 15 characters for your password');  
+  return;  
+ }  
+  
+ if(!interests.length){  
+  showToast('Choose at least one interest');  
+  return;  
+ }  
+  
+ // This demo profile is not secure account authentication.  
+ currentUser={  
+  name,  
+  email,  
+  interests,  
+  saved:[],  
+  learning:[],  
+  impacts:[]  
+ };  
+  
+ localStorage.setItem('hs_profile',JSON.stringify(currentUser));  
+  
+ closeModal('authModal');  
+  
+ updateAvatar();  
+  
+ go('dashboard');  
+  
+ showToast('Demonstration profile created.');  
+  
+}  
+  
+function login(){  
+  
+ const email=$('loginEmail').value.trim();  
+  
+ const password=$('loginPassword').value;  
+  
+ if(!email||!password){  
+  showToast('Enter your email and password');  
+  return;  
+ }  
+  
+ // No password is stored or verified by this local demo.  
+ const saved=read('hs_profile',null);  
+  
+ if(saved && saved.email===email){  
+  
+  currentUser=saved;  
+  
+  closeModal('authModal');  
+  
+  updateAvatar();  
+  
+  go('dashboard');  
+  
+  showToast('Welcome back.');  
+  
+ }else{  
+  
+  showToast('No matching local profile found.');  
+  
+ }  
+  
+}  
+  
+function logout(){  
+  
+ currentUser=null;  
+  
+ localStorage.removeItem('hs_profile');  
+  
+ updateAvatar();  
+  
+ go('home');  
+  
+ showToast('Signed out.');  
+  
+}  
+  
+function toggleInterest(btn){  
+ btn.classList.toggle('selected');  
+}  
+  
+function updateAvatar(){  
+  
+ $('avatar').textContent=currentUser  
+  ?currentUser.name.charAt(0).toUpperCase()  
+  :'H';  
+  
+}  
+  
+  
+/* DASHBOARD */  
+  
+function updateDashboard(){  
+  
+ if(!currentUser)return;  
+  
+ $('homeWelcome').textContent='Welcome back, '+currentUser.name+'.';  
+  
+ $('learningCount').textContent=currentUser.learning.length;  
+  
+ $('savedCount').textContent=currentUser.saved.length;  
+  
+ $('interestCount').textContent=currentUser.interests.length;  
+  
+ $('impactCount').textContent=currentUser.impacts.length;  
+  
+}  
+  
+  
+/* PROFILE */  
+  
+function updateProfile(){  
+  
+ $('profileName').textContent=currentUser?.name||'Guest';  
+  
+ $('profileEmail').textContent=currentUser?.email||'Not signed in';  
+  
+ $('profileInterests').textContent=  
+  currentUser?.interests.join(' · ')||'';  
+  
+ const saved=currentUser?.saved||[];  
+  
+ $('savedList').innerHTML=saved.length  
+  ?saved.map(x=>'<p>♡ '+escapeHTML(x)+'</p>').join('')  
+  :'No saved opportunities.';  
+  
+}  
+  
+  
+/* OPPORTUNITIES */  
+  
+const opportunities=[  
+  
+ {  
+  title:'Digital skills learning circle',  
+  category:'Training',  
+  description:'A sample listing for practical digital confidence, online safety and everyday productivity.',  
+  tags:['Demo community partner','Freetown / remote-friendly demo'],  
+  eligibility:'Women and girls curious about digital skills.',  
+  location:'Freetown / Remote',  
+  deadline:'No deadline provided',  
+  status:'Verification needed'  
+ },  
+  
+ {  
+  title:'Small business planning clinic',  
+  category:'Entrepreneurship',  
+  description:'Explore the basics of pricing, record keeping and planning a small enterprise.',  
+  tags:['Demonstration listing','Bo / community-based demo'],  
+  eligibility:'Early-stage and established entrepreneurs.',  
+  location:'Bo',  
+  deadline:'No deadline provided',  
+  status:'Verification needed'  
+ },  
+  
+ {  
+  title:'Girls in STEM peer workshop',  
+  category:'Education',  
+  description:'A sample peer learning session focused on curiosity, confidence and problem solving.',  
+  tags:['Demonstration listing','Makeni / demo opportunity'],  
+  eligibility:'Secondary and tertiary students.',  
+  location:'Makeni',  
+  deadline:'No deadline provided',  
+  status:'Verification needed'  
+ },  
+  
+ {  
+  title:'Young women leadership circle',  
+  category:'Leadership',  
+  description:'A demonstration learning space for leadership, confidence and community participation.',  
+  tags:['Sample listing','Community-based demo'],  
+  eligibility:'Young women interested in leadership.',  
+  location:'Sierra Leone',  
+  deadline:'No deadline provided',  
+  status:'Verification needed'  
+ },  
+  
+ {  
+  title:'Everyday money skills',  
+  category:'Training',  
+  description:'Explore budgeting, saving and responsible financial decision-making.',  
+  tags:['Demonstration listing','Online-friendly demo'],  
+  eligibility:'Women and girls interested in money management.',  
+  location:'Remote',  
+  deadline:'No deadline provided',  
+  status:'Verification needed'  
+ }  
+  
+];  
+  
+function renderOpportunities(){  
+  
+ const container=$('opportunities');  
+  
+ if(!container)return;  
+  
+ container.innerHTML='';  
+  
+ opportunities.forEach((o,index)=>{  
+  
+  const card=document.createElement('article');  
+  
+  card.className='card opportunity';  
+  
+  card.dataset.category=o.category;  
+  
+  card.innerHTML=`  
+  
+   <button class="bookmark" onclick="saveOpportunity(${index})">♡</button>  
+  
+   <span class="badge">${o.category}</span>  
+  
+   <h3 class="opportunity-title">${escapeHTML(o.title)}</h3>  
+  
+   <p>${escapeHTML(o.description)}</p>  
+  
+   ${o.tags.map(t=>`<span class="badge">${escapeHTML(t)}</span>`).join('')}  
+  
+   <p><strong>Eligibility:</strong> ${escapeHTML(o.eligibility)}</p>  
+  
+   <p><strong>Deadline:</strong> ${escapeHTML(o.deadline)} · Details unavailable</p>  
+  
+   <p>${escapeHTML(o.status)}</p>  
+  
+   <button class="secondary" onclick="toggleDetails(${index})">  
+    View demo details  
+   </button>  
+  
+   <div class="details" id="opdetail${index}">  
+  
+    <strong>Opportunity information</strong>  
+  
+    <p>${escapeHTML(o.description)}</p>  
+  
+    <p><strong>Category:</strong> ${escapeHTML(o.category)}</p>  
+  
+    <p><strong>Location:</strong> ${escapeHTML(o.location)}</p>  
+  
+    <p><strong>Eligibility:</strong> ${escapeHTML(o.eligibility)}</p>  
+  
+    <p><strong>Deadline:</strong> ${escapeHTML(o.deadline)}</p>  
+  
+    <p>Verification needed. No live application route is provided.</p>  
+  
+    <div class="notice">  
+     This sample is for interface demonstration only.  
+     Confirm any opportunity directly through trusted partners  
+     before sharing information or applying.  
+    </div>  
+  
+    <button class="secondary" onclick="toggleDetails(${index})">  
+     Hide details  
+    </button>  
+  
+   </div>  
+  
+  `;  
+  
+  container.appendChild(card);  
+  
+ });  
+  
+ filterOpportunities();  
+  
+}  
+  
+function toggleDetails(index){  
+ $('opdetail'+index).classList.toggle('open');  
+}  
+  
+function category(value,btn){  
+  
+ selectedCategory=value;  
+  
+ document.querySelectorAll('#explore .chip').forEach(c=>{  
+  c.classList.remove('selected');  
+ });  
+  
+ btn.classList.add('selected');  
+  
+ filterOpportunities();  
+  
+}  
+  
+function filterOpportunities(){  
+  
+ const q=$('opSearch').value.toLowerCase();  
+  
+ document.querySelectorAll('.opportunity').forEach(card=>{  
+  
+  const matchesText=card.textContent.toLowerCase().includes(q);  
+  
+  const matchesCategory=  
+   selectedCategory==='All'||  
+   card.dataset.category===selectedCategory;  
+  
+  card.style.display=matchesText&&matchesCategory?'':'none';  
+  
+ });  
+  
+}  
+  
+function saveOpportunity(index){  
+  
+ if(!currentUser){  
+  showToast('Create a profile to save opportunities');  
+  return;  
+ }  
+  
+ const title=opportunities[index].title;  
+  
+ if(!currentUser.saved.includes(title)){  
+  currentUser.saved.push(title);  
+ }  
+  
+ localStorage.setItem('hs_profile',JSON.stringify(currentUser));  
+  
+ updateDashboard();  
+  
+ showToast('Opportunity saved.');  
+  
+}  
+  
+  
+/* SKILLLAB */  
+  
+const lessons=[  
+  
+ {  
+  title:'Use a smartphone with confidence',  
+  category:'DIGITAL CONFIDENCE',  
+  time:'20 MIN',  
+  content:`  
+   <h2>Use a smartphone with confidence</h2>  
+  
+   <p>A smartphone can help you communicate, learn and access information.</p>  
+  
+   <h3>Lesson 1: Know your device</h3>  
+  
+   <p>Understand your home screen, settings, applications and notifications.</p>  
+  
+   <h3>Lesson 2: Stay safe online</h3>  
+  
+   <p>Use strong passwords, avoid suspicious links and protect private information.</p>  
+  
+   <h3>Lesson 3: Practice</h3>  
+  
+   <p>Open an application you have not used before and explore its basic functions.</p>  
+  
+   <div class="notice">Learning reminder: Never share passwords or verification codes.</div>  
+  `  
+ },  
+  
+ {  
+  title:'A simple plan for your money',  
+  category:'MONEY SKILLS',  
+  time:'25 MIN',  
+  content:`  
+   <h2>A simple plan for your money</h2>  
+  
+   <p>Money management begins with understanding what comes in and what goes out.</p>  
+  
+   <h3>1. Track income</h3>  
+   <p>Write down the money you receive.</p>  
+  
+   <h3>2. Track expenses</h3>  
+   <p>Record your daily and monthly spending.</p>  
+  
+   <h3>3. Create a budget</h3>  
+   <p>Plan your needs, savings and other expenses.</p>  
+  
+   <h3>4. Review your plan</h3>  
+   <p>Check your spending regularly and make adjustments.</p>  
+  `  
+ },  
+  
+ {  
+  title:'Make a clear business introduction',  
+  category:'WORK & ENTERPRISE',  
+  time:'15 MIN',  
+  content:`  
+   <h2>Make a clear business introduction</h2>  
+  
+   <p>A good business introduction helps people understand what you do.</p>  
+  
+   <h3>Include these four things:</h3>  
+  
+   <p>1. Your business name.</p>  
+   <p>2. The product or service you provide.</p>  
+   <p>3. The people you serve.</p>  
+   <p>4. The problem your business solves.</p>  
+  
+   <p>Practice explaining your business in three short sentences.</p>  
+  `  
+ }  
+  
+];  
+  
+function renderLessons(){  
+  
+ const container=$('lessons');  
+  
+ if(!container)return;  
+  
+ container.innerHTML='';  
+  
+ lessons.forEach((l,i)=>{  
+  
+  const completed=read('hs_completed',[]).includes(i);  
+  
+  const card=document.createElement('article');  
+  
+  card.className='card';  
+  
+  card.innerHTML=`  
+  
+   <div class="eyebrow">${l.category} · ${l.time}</div>  
+  
+   <h3>${String(i+1).padStart(2,'0')} · ${l.title}</h3>  
+  
+   <div class="lesson-progress">  
+    <div style="width:${completed?100:0}%"></div>  
+   </div>  
+  
+   <p>${completed?'100% complete':'0% complete'}</p>  
+  
+   <button class="secondary" onclick="openLesson(${i})">  
+    ${completed?'Review lesson':'Open lesson'}  
+   </button>  
+  
+  `;  
+  
+  container.appendChild(card);  
+  
+ });  
+  
+}  
+  
+function openLesson(index){  
+  
+ $('lessonContent').innerHTML=`  
+  
+  ${lessons[index].content}  
+  
+  <button class="primary" onclick="completeLesson(${index})">  
+   Mark lesson complete  
+  </button>  
+  
+ `;  
+  
+ openModal('lessonModal');  
+  
+}  
+  
+function completeLesson(index){  
+  
+ let completed=read('hs_completed',[]);  
+  
+ if(!completed.includes(index)){  
+  completed.push(index);  
+ }  
+  
+ localStorage.setItem('hs_completed',JSON.stringify(completed));  
+  
+ if(currentUser){  
+  
+  if(!currentUser.learning.includes(lessons[index].title)){  
+   currentUser.learning.push(lessons[index].title);  
+  }  
+  
+  localStorage.setItem('hs_profile',JSON.stringify(currentUser));  
+  
+ }  
+  
+ closeModal('lessonModal');  
+  
+ renderLessons();  
+  
+ showToast('Lesson completed. Well done!');  
+  
+}  
+  
+  
+/* REFLECTION */  
+  
+function saveReflection(){  
+  
+ const text=$('reflection').value.trim();  
+  
+ if(!text){  
+  showToast('Write your reflection first');  
+  return;  
+ }  
+  
+ localStorage.setItem('hs_reflection',text);  
+  
+ showToast('Reflection saved on this device.');  
+  
+}  
+  
+  
+/* CONNECT FEED */  
+  
+function createPost(){  
+  
+ const text=$('postText').value.trim();  
+  
+ if(!text){  
+  showToast('Write something first');  
+  return;  
+ }  
+  
+ if(text.length>500){  
+  showToast('Please keep posts under 500 characters');  
+  return;  
+ }  
+  
+ posts.unshift({  
+  
+  id:Date.now(),  
+  
+  name:currentUser?.name||'Community member',  
+  
+  text,  
+  
+  date:new Date().toLocaleDateString(),  
+  
+  likes:0,  
+  
+  comments:[]  
+  
+ });  
+  
+ localStorage.setItem('hs_posts',JSON.stringify(posts));  
+  
+ $('postText').value='';  
+  
+ renderFeed();  
+  
+ showToast('Your demo post has been published.');  
+  
+}  
+  
+function renderFeed(){  
+  
+ const feed=$('feed');  
+  
+ if(!feed)return;  
+  
+ feed.innerHTML='';  
+  
+ posts.forEach(post=>{  
+  
+  const div=document.createElement('article');  
+  
+  div.className='card';  
+  
+  div.innerHTML=`  
+  
+   <div class="post-header">  
+  
+    <div style="display:flex;gap:12px;align-items:center">  
+  
+     <div class="post-avatar">${escapeHTML(post.name.charAt(0).toUpperCase())}</div>  
+  
+     <div>  
+      <strong>${escapeHTML(post.name)}</strong>  
+      <p style="margin:3px 0">${escapeHTML(post.date)}</p>  
+     </div>  
+  
+    </div>  
+  
+    <button class="linkbtn" onclick="reportPost(${post.id})">⚑</button>  
+  
+   </div>  
+  
+   <p>${escapeHTML(post.text)}</p>  
+  
+   <div class="post-actions">  
+  
+    <button onclick="likePost(${post.id})">♡ ${post.likes}</button>  
+  
+    <button onclick="commentPost(${post.id})">Comment</button>  
+  
+   </div>  
+  
+   <div id="comments${post.id}">  
+  
+    ${post.comments.map(c=>`  
+     <div class="notice">  
+      <strong>${escapeHTML(c.name)}</strong>  
+      <p>${escapeHTML(c.text)}</p>  
+     </div>  
+    `).join('')}  
+  
+   </div>  
+  
+  `;  
+  
+  feed.appendChild(div);  
+  
+ });  
+  
+ if(!posts.length){  
+  
+  feed.innerHTML='<div class="card"><p>No community posts yet. Be the first to share a positive thought.</p></div>';  
+  
+ }  
+  
+}  
+  
+function likePost(id){  
+  
+ const post=posts.find(p=>p.id===id);  
+  
+ if(!post)return;  
+  
+ post.likes++;  
+  
+ localStorage.setItem('hs_posts',JSON.stringify(posts));  
+  
+ renderFeed();  
+  
+}  
+  
+function commentPost(id){  
+  
+ const text=prompt('Write a respectful comment:');  
+  
+ if(!text||!text.trim())return;  
+  
+ if(text.length>300){  
+  showToast('Comment is too long');  
+  return;  
+ }  
+  
+ const post=posts.find(p=>p.id===id);  
+  
+ if(!post)return;  
+  
+ post.comments.push({  
+  
+  name:currentUser?.name||'Community member',  
+  
+  text:text.trim()  
+  
+ });  
+  
+ localStorage.setItem('hs_posts',JSON.stringify(posts));  
+  
+ renderFeed();  
+  
+}  
+  
+function reportPost(id){  
+  
+ const confirmed=confirm('Report this demo post for review?');  
+  
+ if(confirmed){  
+  
+  showToast('Demo report recorded locally only.');  
+  
+ }  
+  
+}  
+  
+  
+/* SAFESPACE RESOURCES */  
+  
+const resources=[  
+  
+ {  
+  type:'Personal support',  
+  title:'Trusted person in your community',  
+  description:'Choose a person and place you already trust.',  
+  contact:'Use a trusted local contact you know.',  
+  location:'General guidance'  
+ },  
+  
+ {  
+  type:'Health support',  
+  title:'Health centre or hospital',  
+  description:'Your nearest health facility in Sierra Leone.',  
+  contact:'Contact details vary by district. Please confirm local services and opening hours.',  
+  location:'Sierra Leone'  
+ },  
+  
+ {  
+  type:'Listening and referral',  
+  title:'Community or women’s organisation',  
+  description:'Ask a trusted community leader for a local referral.',  
+  contact:'No number supplied in this demo. Partner verification needed.',  
+  location:'Sierra Leone'  
+ }  
+  
+];  
+  
+function renderResources(){  
+  
+ const container=$('resources');  
+  
+ if(!container)return;  
+  
+ container.innerHTML='';  
+  
+ const q=$('resourceSearch').value.toLowerCase();  
+  
+ resources.filter(r=>  
+  (r.title+' '+r.type+' '+r.description+' '+r.location)  
+  .toLowerCase().includes(q)  
+ ).forEach((r,i)=>{  
+  
+  const div=document.createElement('article');  
+  
+  div.className='card';  
+  
+  div.innerHTML=`  
+  
+   <span class="badge">${escapeHTML(r.type)}</span>  
+  
+   <button class="bookmark" onclick="saveResource(${i})">♡</button>  
+  
+   <h3>${escapeHTML(r.title)}</h3>  
+  
+   <p>${escapeHTML(r.description)}</p>  
+  
+   <p>${escapeHTML(r.contact)}</p>  
+  
+   <p>${escapeHTML(r.location)}</p>  
+  
+  `;  
+  
+  container.appendChild(div);  
+  
+ });  
+  
+}  
+  
+function filterResources(){  
+ renderResources();  
+}  
+  
+function saveResource(index){  
+  
+ let saved=read('hs_resources',[]);  
+  
+ if(!saved.includes(index)){  
+  saved.push(index);  
+ }  
+  
+ localStorage.setItem('hs_resources',JSON.stringify(saved));  
+  
+ showToast('Resource saved on this device.');  
+  
+}  
+  
+  
+/* ANONYMOUS REPORT DEMO */  
+  
+function openReport(){  
+  
+ $('reportResult').innerHTML='';  
+  
+ openModal('reportModal');  
+  
+}  
+  
+function finishReport(){  
+  
+ const type=$('reportType').value;  
+  
+ const help=$('reportHelp').value;  
+  
+ if(!type||!help){  
+  showToast('Please choose both options');  
+  return;  
+ }  
+  
+ $('reportResult').innerHTML=`  
+  
+  <div class="notice">  
+  
+   <strong>Demonstration preview</strong>  
+  
+   <p>Area: ${escapeHTML(type)}</p>  
+  
+   <p>Information requested: ${escapeHTML(help)}</p>  
+  
+   <p>  
+    This is only a preview. No report has been submitted,  
+    saved or sent to anyone.  
+   </p>  
+  
+  </div>  
+  
+ `;  
+  
+}  
+  
+  
+/* IMPACT IDENTITY */  
+  
+function saveImpact(){  
+  
+ if(!currentUser){  
+  showToast('Create a profile first');  
+  return;  
+ }  
+  
+ const project=$('project').value.trim();  
+  
+ const achievement=$('achievement').value.trim();  
+  
+ if(!project){  
+  showToast('Enter a project name');  
+  return;  
+ }  
+  
+ currentUser.impacts.push({  
+  
+  project,  
+  
+  achievement,  
+  
+  date:new Date().toLocaleDateString()  
+  
+ });  
+  
+ localStorage.setItem('hs_profile',JSON.stringify(currentUser));  
+  
+ $('project').value='';  
+  
+ $('achievement').value='';  
+  
+ renderImpacts();  
+  
+ updateDashboard();  
+  
+ showToast('Achievement recorded.');  
+  
+}  
+  
+function renderImpacts(){  
+  
+ if(!currentUser)return;  
+  
+ const container=$('impactList');  
+  
+ if(!container)return;  
+  
+ container.innerHTML='';  
+  
+ if(!currentUser.impacts.length){  
+  
+  container.textContent='No achievements recorded yet.';  
+  
+  return;  
+  
+ }  
+  
+ currentUser.impacts.forEach(i=>{  
+  
+  const div=document.createElement('div');  
+  
+  div.className='notice';  
+  
+  const title=document.createElement('strong');  
+  
+  title.textContent=i.project;  
+  
+  const description=document.createElement('p');  
+  
+  description.textContent=i.achievement;  
+  
+  const date=document.createElement('small');  
+  
+  date.textContent=i.date;  
+  
+  div.append(title,description,date);  
+  
+  container.appendChild(div);  
+  
+ });  
+  
+}  
+  
+  
+/* SECURITY: ESCAPE USER CONTENT */  
+  
+function escapeHTML(value){  
+  
+ return String(value).replace(/[&<>"']/g,c=>({  
+  
+  '&':'&amp;',  
+  
+  '<':'&lt;',  
+  
+  '>':'&gt;',  
+  
+  '"':'&quot;',  
+  
+  "'":'&#39;'  
+  
+ })[c]);  
+  
+}  
+  
+  
+/* INITIALIZE */  
+  
+renderOpportunities();  
+  
+renderLessons();  
+  
+renderResources();  
+  
+renderFeed();  
+  
+updateAvatar();  
+  
+if(currentUser){  
+ updateDashboard();  
+}  
+  
+</script>  </body>  
+</html>
