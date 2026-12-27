@@ -162,9 +162,7 @@ footer p{color:#ddd;margin:5px}
  font-size:11px;
 }
 .bottom-nav span{display:block;font-size:19px}
-.admin-panel{
- border:2px solid var(--gold);
-}
+.admin-panel{border:2px solid var(--gold)}
 .stat{
  font-size:27px;
  color:var(--purple);
@@ -173,7 +171,14 @@ footer p{color:#ddd;margin:5px}
 hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 @media(max-width:760px){
  header{flex-wrap:wrap}
- .menu-btn{display:block;background:var(--gold);color:var(--deep);border:0;padding:8px 12px;border-radius:7px}
+ .menu-btn{
+  display:block;
+  background:var(--gold);
+  color:var(--deep);
+  border:0;
+  padding:8px 12px;
+  border-radius:7px
+ }
  nav{display:none;width:100%;flex-direction:column}
  nav.open{display:flex}
  nav button{text-align:left}
@@ -188,6 +193,7 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <header>
  <div class="logo">HER<span>SPHERE</span> SL</div>
  <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
+
  <nav id="mainNav">
   <button onclick="showPage('home')">Home</button>
   <button onclick="showPage('opportunities')">Opportunities</button>
@@ -213,11 +219,31 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
  </div>
 
  <h2 class="section-title">Welcome to HERSPHERE</h2>
+
  <div class="grid">
-  <div class="card"><h3>Discover Opportunities</h3><p>Explore scholarships, grants, jobs, leadership programmes and business opportunities.</p><button class="btn" onclick="showPage('opportunities')">Explore</button></div>
-  <div class="card"><h3>Build Your Skills</h3><p>Develop digital, financial, communication and leadership skills.</p><button class="btn" onclick="showPage('skilllab')">Visit SkillLab</button></div>
-  <div class="card"><h3>Connect and Grow</h3><p>Share ideas, learn from others and build positive connections.</p><button class="btn" onclick="showPage('community')">Connect</button></div>
-  <div class="card"><h3>Find Support</h3><p>Access support information and learn how to report concerns.</p><button class="btn" onclick="showPage('safespace')">Visit SafeSpace</button></div>
+  <div class="card">
+   <h3>Discover Opportunities</h3>
+   <p>Explore scholarships, grants, jobs, leadership programmes and business opportunities.</p>
+   <button class="btn" onclick="showPage('opportunities')">Explore</button>
+  </div>
+
+  <div class="card">
+   <h3>Build Your Skills</h3>
+   <p>Develop digital, financial, communication and leadership skills.</p>
+   <button class="btn" onclick="showPage('skilllab')">Visit SkillLab</button>
+  </div>
+
+  <div class="card">
+   <h3>Connect and Grow</h3>
+   <p>Share ideas, learn from others and build positive connections.</p>
+   <button class="btn" onclick="showPage('community')">Connect</button>
+  </div>
+
+  <div class="card">
+   <h3>Find Support</h3>
+   <p>Access support information and learn how to report concerns.</p>
+   <button class="btn" onclick="showPage('safespace')">Visit SafeSpace</button>
+  </div>
  </div>
 
  <div class="notice">
@@ -229,11 +255,31 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <section id="opportunities" class="page">
  <h1 class="section-title">Explore Opportunities</h1>
  <p>Discover opportunities that can help you grow and achieve your goals.</p>
+
  <div id="opportunityList" class="grid" style="margin-top:20px">
-  <div class="card"><h3>Scholarships</h3><p>Find educational funding and scholarship opportunities.</p><span class="tag">Education</span></div>
-  <div class="card"><h3>Business Grants</h3><p>Discover funding and support for business development.</p><span class="tag">Business</span></div>
-  <div class="card"><h3>Leadership</h3><p>Explore programmes that develop leadership skills.</p><span class="tag">Leadership</span></div>
-  <div class="card"><h3>Employment</h3><p>Discover jobs, internships and career development opportunities.</p><span class="tag">Career</span></div>
+  <div class="card">
+   <h3>Scholarships</h3>
+   <p>Find educational funding and scholarship opportunities.</p>
+   <span class="tag">Education</span>
+  </div>
+
+  <div class="card">
+   <h3>Business Grants</h3>
+   <p>Discover funding and support for business development.</p>
+   <span class="tag">Business</span>
+  </div>
+
+  <div class="card">
+   <h3>Leadership</h3>
+   <p>Explore programmes that develop leadership skills.</p>
+   <span class="tag">Leadership</span>
+  </div>
+
+  <div class="card">
+   <h3>Employment</h3>
+   <p>Discover jobs, internships and career development opportunities.</p>
+   <span class="tag">Career</span>
+  </div>
  </div>
 </section>
 
@@ -241,12 +287,33 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <section id="skilllab" class="page">
  <h1 class="section-title">HERSPHERE SkillLab</h1>
  <p>Learn practical skills at your own pace.</p>
+
  <div class="grid" style="margin-top:20px">
-  <div class="card"><h3>Digital Literacy</h3><p>Learn how to use digital tools and stay safe online.</p><button class="btn" onclick="openLesson('Digital Literacy')">Start Learning</button></div>
-  <div class="card"><h3>Financial Literacy</h3><p>Understand saving, budgeting and financial planning.</p><button class="btn" onclick="openLesson('Financial Literacy')">Start Learning</button></div>
-  <div class="card"><h3>Communication</h3><p>Develop effective communication and confidence.</p><button class="btn" onclick="openLesson('Communication Skills')">Start Learning</button></div>
-  <div class="card"><h3>Leadership</h3><p>Build leadership, teamwork and decision-making skills.</p><button class="btn" onclick="openLesson('Leadership')">Start Learning</button></div>
+  <div class="card">
+   <h3>Digital Literacy</h3>
+   <p>Learn how to use digital tools and stay safe online.</p>
+   <button class="btn" onclick="openLesson('Digital Literacy')">Start Learning</button>
+  </div>
+
+  <div class="card">
+   <h3>Financial Literacy</h3>
+   <p>Understand saving, budgeting and financial planning.</p>
+   <button class="btn" onclick="openLesson('Financial Literacy')">Start Learning</button>
+  </div>
+
+  <div class="card">
+   <h3>Communication</h3>
+   <p>Develop effective communication and confidence.</p>
+   <button class="btn" onclick="openLesson('Communication Skills')">Start Learning</button>
+  </div>
+
+  <div class="card">
+   <h3>Leadership</h3>
+   <p>Build leadership, teamwork and decision-making skills.</p>
+   <button class="btn" onclick="openLesson('Leadership')">Start Learning</button>
+  </div>
  </div>
+
  <div id="lessonBox" class="card hidden" style="margin-top:20px">
   <h3 id="lessonTitle"></h3>
   <p id="lessonText"></p>
@@ -258,12 +325,14 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <section id="community" class="page">
  <h1 class="section-title">ConnectFeed</h1>
  <p>Share positive ideas, experiences and encouragement with the community.</p>
+
  <div class="form-box">
   <h3>Share a Post</h3>
   <textarea id="postText" placeholder="What would you like to share?"></textarea>
   <button class="btn" onclick="createPost()">Publish Post</button>
   <div id="postMessage"></div>
  </div>
+
  <h2 class="section-title">Community Posts</h2>
  <div id="communityPosts"></div>
 </section>
@@ -271,14 +340,27 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <!-- SAFESPACE -->
 <section id="safespace" class="page">
  <h1 class="section-title">SafeSpace</h1>
- <div class="notice">Your safety matters. This section provides information and a way to submit concerns.</div>
- <div class="grid">
-  <div class="card"><h3>Seek Support</h3><p>If you are in immediate danger, contact local emergency services or a trusted person who can help you safely.</p></div>
-  <div class="card"><h3>Know Your Rights</h3><p>Learn about dignity, equality, protection and available support services.</p></div>
+
+ <div class="notice">
+  Your safety matters. This section provides information and a way to submit concerns.
  </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>Seek Support</h3>
+   <p>If you are in immediate danger, contact local emergency services or a trusted person who can help you safely.</p>
+  </div>
+
+  <div class="card">
+   <h3>Know Your Rights</h3>
+   <p>Learn about dignity, equality, protection and available support services.</p>
+  </div>
+ </div>
+
  <div class="form-box">
   <h2>Submit a Concern</h2>
   <p>Your report should be handled confidentially. Do not include unnecessary personal information.</p>
+
   <label>Type of Concern</label>
   <select id="reportType">
    <option>Safety Concern</option>
@@ -287,10 +369,13 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
    <option>Online Abuse</option>
    <option>Other</option>
   </select>
+
   <label>Describe Your Concern</label>
   <textarea id="reportText" placeholder="Describe what happened..."></textarea>
+
   <label>Contact information (optional)</label>
   <input id="reportContact" placeholder="Email or phone, if you want a response">
+
   <button class="btn" onclick="submitReport()">Submit Report</button>
   <div id="reportMessage"></div>
  </div>
@@ -299,14 +384,31 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <!-- DASHBOARD -->
 <section id="dashboard" class="page">
  <h1 class="section-title">My Dashboard</h1>
- <div id="dashboardGuest" class="notice">Please sign in to access your personal dashboard.</div>
+
+ <div id="dashboardGuest" class="notice">
+  Please sign in to access your personal dashboard.
+ </div>
+
  <div id="dashboardContent" class="hidden">
   <h2 id="welcomeUser"></h2>
+
   <div class="grid" style="margin-top:20px">
-   <div class="card"><p>Completed Lessons</p><div class="stat" id="lessonCount">0</div></div>
-   <div class="card"><p>Community Posts</p><div class="stat" id="myPostCount">0</div></div>
-   <div class="card"><p>Impact Records</p><div class="stat" id="impactCount">0</div></div>
+   <div class="card">
+    <p>Completed Lessons</p>
+    <div class="stat" id="lessonCount">0</div>
+   </div>
+
+   <div class="card">
+    <p>Community Posts</p>
+    <div class="stat" id="myPostCount">0</div>
+   </div>
+
+   <div class="card">
+    <p>Impact Records</p>
+    <div class="stat" id="impactCount">0</div>
+   </div>
   </div>
+
   <div class="card" style="margin-top:20px">
    <h3>Impact Identity</h3>
    <p>Record a positive action or contribution you have made.</p>
@@ -321,8 +423,12 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <section id="news" class="page">
  <h1 class="section-title">News and Announcements</h1>
  <p>Updates, events, flyers, videos and announcements from HERSPHERE.</p>
+
  <div id="newsList" class="grid" style="margin-top:20px">
-  <div class="card"><h3>HERSPHERE Updates</h3><p>Check this section for new announcements and opportunities.</p></div>
+  <div class="card">
+   <h3>HERSPHERE Updates</h3>
+   <p>Check this section for new announcements and opportunities.</p>
+  </div>
  </div>
 </section>
 
@@ -330,12 +436,16 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <section id="account" class="page">
  <div class="form-box">
   <h2>Create Your HERSPHERE Account</h2>
+
   <label>Full Name</label>
   <input id="regName" placeholder="Enter your full name">
+
   <label>Email Address</label>
   <input id="regEmail" type="email" placeholder="Enter your email">
+
   <label>Interests</label>
   <select id="regInterest">
+   <option value="">Choose an interest</option>
    <option>Education</option>
    <option>Business</option>
    <option>Leadership</option>
@@ -343,18 +453,26 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
    <option>Digital Skills</option>
    <option>Personal Development</option>
   </select>
+
   <label>Password</label>
   <input id="regPassword" type="password" placeholder="Create a password">
+
   <button class="btn" onclick="register()">Create Account</button>
   <div id="registerMessage"></div>
+
   <hr>
+
   <h2>Already Registered?</h2>
+
   <label>Email Address</label>
   <input id="loginEmail" type="email" placeholder="Your email">
+
   <label>Password</label>
   <input id="loginPassword" type="password" placeholder="Your password">
+
   <button class="btn" onclick="login()">Sign In</button>
   <div id="loginMessage"></div>
+
   <button class="btn danger" onclick="logout()">Sign Out</button>
  </div>
 </section>
@@ -362,16 +480,20 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <!-- ADMIN -->
 <section id="admin" class="page">
  <h1 class="section-title">HERSPHERE Administration</h1>
+
  <div class="notice">
   Administrator access is restricted. Only authorised administrators should use this area.
  </div>
 
  <div id="adminLoginBox" class="form-box">
   <h2>Administrator Sign In</h2>
+
   <label>Administrator Email</label>
   <input id="adminEmail" type="email" placeholder="Administrator email">
+
   <label>Administrator Password</label>
   <input id="adminPassword" type="password" placeholder="Administrator password">
+
   <button class="btn" onclick="adminLogin()">Sign In</button>
   <div id="adminMessage"></div>
  </div>
@@ -385,33 +507,48 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
   </div>
 
   <div class="grid" style="margin-top:20px">
-   <div class="card"><h3>Publish Announcement</h3>
+
+   <div class="card">
+    <h3>Publish Announcement</h3>
     <input id="announcementTitle" placeholder="Announcement title">
     <textarea id="announcementText" placeholder="Announcement details"></textarea>
     <button class="btn" onclick="adminPublishAnnouncement()">Publish</button>
    </div>
-   <div class="card"><h3>Add Opportunity</h3>
+
+   <div class="card">
+    <h3>Add Opportunity</h3>
     <input id="opportunityTitle" placeholder="Opportunity title">
+
     <select id="opportunityCategory">
-     <option>Scholarship</option><option>Grant</option><option>Job</option><option>Leadership</option><option>Business</option>
+     <option>Scholarship</option>
+     <option>Grant</option>
+     <option>Job</option>
+     <option>Leadership</option>
+     <option>Business</option>
     </select>
+
     <textarea id="opportunityDescription" placeholder="Opportunity details"></textarea>
     <input id="opportunityLink" placeholder="Application link (optional)">
     <button class="btn" onclick="adminAddOpportunity()">Add Opportunity</button>
    </div>
-   <div class="card"><h3>Add Support Resource</h3>
+
+   <div class="card">
+    <h3>Add Support Resource</h3>
     <input id="resourceTitle" placeholder="Resource name">
     <textarea id="resourceDescription" placeholder="Resource information"></textarea>
     <input id="resourceContact" placeholder="Contact information or website">
     <button class="btn" onclick="adminAddResource()">Add Resource</button>
    </div>
+
   </div>
+
   <div id="adminActionMessage"></div>
  </div>
 </section>
 
 </main>
 
+<!-- MOBILE NAVIGATION -->
 <div class="bottom-nav">
  <button onclick="showPage('home')"><span>⌂</span>Home</button>
  <button onclick="showPage('opportunities')"><span>☆</span>Explore</button>
@@ -428,7 +565,11 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 </footer>
 
 <script>
-/* HERSPHERE DATABASE CONNECTION */
+
+/* =====================================
+   HERSPHERE DATABASE CONNECTION
+===================================== */
+
 const HERSPHERE_API_URL =
 "https://script.google.com/macros/s/AKfycbycgyKz0RDIEODtCNQSjErAP1PbrPdf2wA7D1ac_z2HRfufEvCXGo8CL3NsClhr7FJ/exec";
 
@@ -436,14 +577,27 @@ let currentUser = JSON.parse(localStorage.getItem("hs_profile") || "null");
 let currentLesson = "";
 let adminSession = null;
 
-/* PAGE NAVIGATION */
+
+/* =====================================
+   PAGE NAVIGATION
+===================================== */
+
 function showPage(id){
- document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+
+ document.querySelectorAll(".page").forEach(p=>{
+  p.classList.remove("active");
+ });
+
  const page=document.getElementById(id);
+
  if(page) page.classList.add("active");
+
  document.getElementById("mainNav").classList.remove("open");
+
  window.scrollTo(0,0);
+
  if(id==="dashboard") updateDashboard();
+
  if(id==="community") renderPosts();
 }
 
@@ -451,353 +605,706 @@ function toggleMenu(){
  document.getElementById("mainNav").classList.toggle("open");
 }
 
-/* API COMMUNICATION */
+
+/* =====================================
+   API COMMUNICATION
+===================================== */
+
 async function apiRequest(action,data={}){
+
  try{
+
   const response=await fetch(HERSPHERE_API_URL,{
    method:"POST",
-   headers:{"Content-Type":"text/plain;charset=utf-8"},
-   body:JSON.stringify({action,data})
+   headers:{
+    "Content-Type":"text/plain;charset=utf-8"
+   },
+   body:JSON.stringify({
+    action:action,
+    data:data
+   })
   });
+
   return await response.json();
+
  }catch(error){
-  console.error(error);
-  return {success:false,message:"Could not connect to the HERSPHERE database. Please try again."};
+
+  console.error("HERSPHERE API error:",error);
+
+  return {
+   success:false,
+   message:"Could not connect to the HERSPHERE database. Please try again."
+  };
  }
 }
 
 async function loadPublicData(){
+
  try{
+
   const response=await fetch(HERSPHERE_API_URL+"?action=publicData");
+
   const result=await response.json();
+
   if(!result.success) return;
+
   renderPublicData(result.data||result);
+
  }catch(error){
+
   console.log("Public data could not be loaded.",error);
+
  }
 }
 
 function renderPublicData(data){
- if(data.opportunities) renderOpportunities(data.opportunities);
- if(data.announcements) renderAnnouncements(data.announcements);
- if(data.posts) renderServerPosts(data.posts);
+
+ if(data.opportunities){
+  renderOpportunities(data.opportunities);
+ }
+
+ if(data.announcements){
+  renderAnnouncements(data.announcements);
+ }
+
+ if(data.posts){
+  renderServerPosts(data.posts);
+ }
+
 }
 
-/* REGISTRATION */
+
+/* =====================================
+   REGISTRATION
+   UPDATED FUNCTION
+===================================== */
+
 async function register(){
+
  const name=document.getElementById("regName").value.trim();
+
  const email=document.getElementById("regEmail").value.trim();
- const interest=document.getElementById("regInterest").value;
+
  const password=document.getElementById("regPassword").value;
+
+ const interests=[
+  document.getElementById("regInterest").value
+ ].filter(Boolean);
+
  const box=document.getElementById("registerMessage");
 
- if(!name||!email||!password){
-  box.innerHTML='<div class="status error">Please complete all required fields.</div>';
-  return;
- }
- if(password.length<15){
-  box.innerHTML='<div class="status error">Please use a password with at least 15 characters.</div>';
+ if(!name){
+  box.innerHTML='<div class="status error">Enter your name.</div>';
   return;
  }
 
- box.innerHTML='<div class="notice">Creating your account...</div>';
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+  box.innerHTML='<div class="status error">Enter a valid email address.</div>';
+  return;
+ }
+
+ if(password.length<15){
+  box.innerHTML='<div class="status error">Use at least 15 characters for your password.</div>';
+  return;
+ }
+
+ if(!interests.length){
+  box.innerHTML='<div class="status error">Choose at least one interest.</div>';
+  return;
+ }
+
+ box.innerHTML='<div class="notice">Sending your registration...</div>';
 
  const result=await apiRequest("registerUser",{
   fullName:name,
   email:email,
-  interests:interest,
-  password:password
+  interests:interests.join(", ")
  });
 
- if(result.success){
-  box.innerHTML='<div class="status success">Registration submitted. '+(result.message||"")+'</div>';
- }else{
-  box.innerHTML='<div class="status error">'+(result.message||"Registration could not be completed.")+'</div>';
- }
-}
+ if(!result || !result.success){
 
-/* LOGIN */
-function login(){
- const email=document.getElementById("loginEmail").value.trim();
- const password=document.getElementById("loginPassword").value;
- const saved=JSON.parse(localStorage.getItem("hs_profile")||"null");
+  box.innerHTML='<div class="status error">'+
+   escapeHTML(result?.message||"Registration failed. Please try again.")+
+   '</div>';
 
- if(!saved||saved.email!==email){
-  document.getElementById("loginMessage").innerHTML=
-  '<div class="status error">Your local session is not available. Secure account login must be enabled in the backend.</div>';
   return;
  }
- document.getElementById("loginMessage").innerHTML=
- '<div class="status error">This website needs secure server-side password verification before account login can be enabled. Please do not rely on local login.</div>';
-}
 
-/* SIGN OUT */
-function logout(){
- currentUser=null;
- localStorage.removeItem("hs_profile");
+ currentUser={
+  name:name,
+  email:email,
+  interests:interests,
+  saved:[],
+  learning:[],
+  impacts:[]
+ };
+
+ localStorage.setItem(
+  "hs_profile",
+  JSON.stringify(currentUser)
+ );
+
  updateDashboard();
+
+ document.getElementById("regPassword").value="";
+
+ box.innerHTML='<div class="status success">Registration submitted successfully!</div>';
+
+ showPage("dashboard");
+
+}
+
+
+/* =====================================
+   LOGIN
+===================================== */
+
+function login(){
+
+ document.getElementById("loginMessage").innerHTML=
+ '<div class="status error">Secure password-based login has not yet been enabled. Please wait for the backend authentication update.</div>';
+
+}
+
+
+/* =====================================
+   SIGN OUT
+===================================== */
+
+function logout(){
+
+ currentUser=null;
+
+ localStorage.removeItem("hs_profile");
+
+ updateDashboard();
+
  alert("You have signed out of this browser.");
+
 }
 
-/* DASHBOARD */
+
+/* =====================================
+   DASHBOARD
+===================================== */
+
 function updateDashboard(){
+
  const guest=document.getElementById("dashboardGuest");
+
  const content=document.getElementById("dashboardContent");
+
  if(currentUser){
+
   guest.classList.add("hidden");
+
   content.classList.remove("hidden");
-  document.getElementById("welcomeUser").textContent="Welcome, "+currentUser.name;
+
+  document.getElementById("welcomeUser").textContent=
+  "Welcome, "+currentUser.name;
+
  }else{
+
   guest.classList.remove("hidden");
+
   content.classList.add("hidden");
+
  }
+
  document.getElementById("lessonCount").textContent=
- (JSON.parse(localStorage.getItem("hs_lessons")||"[]")).length;
+ JSON.parse(localStorage.getItem("hs_lessons")||"[]").length;
+
  document.getElementById("myPostCount").textContent=
- (JSON.parse(localStorage.getItem("hs_posts")||"[]")).length;
+ JSON.parse(localStorage.getItem("hs_posts")||"[]").length;
+
  document.getElementById("impactCount").textContent=
- (JSON.parse(localStorage.getItem("hs_impacts")||"[]")).length;
+ JSON.parse(localStorage.getItem("hs_impacts")||"[]").length;
+
 }
 
-/* SKILLLAB */
+
+/* =====================================
+   SKILLLAB
+===================================== */
+
 function openLesson(title){
+
  currentLesson=title;
+
  document.getElementById("lessonBox").classList.remove("hidden");
+
  document.getElementById("lessonTitle").textContent=title;
+
  document.getElementById("lessonText").textContent=
  "Welcome to "+title+". Take time to learn, practise and apply what you discover. Continue building your knowledge and confidence.";
+
 }
+
 async function completeLesson(){
+
  if(!currentUser){
+
   alert("Please create an account before saving learning progress.");
+
   showPage("account");
+
   return;
  }
+
  const result=await apiRequest("saveLearningProgress",{
   email:currentUser.email,
   lesson:currentLesson
  });
+
  if(result.success){
+
   let lessons=JSON.parse(localStorage.getItem("hs_lessons")||"[]");
-  if(!lessons.includes(currentLesson)) lessons.push(currentLesson);
+
+  if(!lessons.includes(currentLesson)){
+   lessons.push(currentLesson);
+  }
+
   localStorage.setItem("hs_lessons",JSON.stringify(lessons));
-  alert("Lesson progress saved.");
+
+  alert("Lesson progress submitted.");
+
   updateDashboard();
+
  }else{
+
   alert(result.message||"Could not save your learning progress.");
+
  }
+
 }
 
-/* COMMUNITY */
+
+/* =====================================
+   COMMUNITY
+===================================== */
+
 async function createPost(){
+
  if(!currentUser){
+
   alert("Please sign in before posting.");
+
   showPage("account");
+
   return;
  }
+
  const textValue=document.getElementById("postText").value.trim();
+
  if(!textValue) return;
+
  const result=await apiRequest("addCommunityPost",{
+
   author:currentUser.name,
+
   email:currentUser.email,
+
   content:textValue
+
  });
+
  if(result.success){
+
   document.getElementById("postText").value="";
-  document.getElementById("postMessage").innerHTML='<div class="status success">Your post was submitted.</div>';
+
+  document.getElementById("postMessage").innerHTML=
+  '<div class="status success">Your post was submitted.</div>';
+
   renderPosts();
+
  }else{
-  document.getElementById("postMessage").innerHTML='<div class="status error">'+(result.message||"Post could not be submitted.")+'</div>';
+
+  document.getElementById("postMessage").innerHTML=
+  '<div class="status error">'+
+  escapeHTML(result.message||"Post could not be submitted.")+
+  '</div>';
+
  }
+
 }
 
 function renderPosts(){
+
  const posts=JSON.parse(localStorage.getItem("hs_posts")||"[]");
+
  const container=document.getElementById("communityPosts");
+
  if(!posts.length){
-  container.innerHTML="<div class='card'><p>No locally saved posts yet. New posts will appear here when loaded from the database.</p></div>";
+
+  container.innerHTML=
+  "<div class='card'><p>No locally saved posts yet. New posts will appear here when loaded from the database.</p></div>";
+
   return;
  }
+
  container.innerHTML=posts.map(p=>`
+
  <div class="card post">
+
  <h3>${escapeHTML(p.author)}</h3>
+
  <small>${escapeHTML(p.date)}</small>
+
  <p>${escapeHTML(p.content)}</p>
- </div>`).join("");
+
+ </div>
+
+ `).join("");
+
 }
 
 function renderServerPosts(posts){
+
  const container=document.getElementById("communityPosts");
+
  if(!Array.isArray(posts)||!posts.length) return;
+
  container.innerHTML=posts.map(p=>`
+
  <div class="card post">
+
  <h3>${escapeHTML(p.author||"HERSPHERE Member")}</h3>
+
  <p>${escapeHTML(p.content||p.text||"")}</p>
- </div>`).join("");
+
+ </div>
+
+ `).join("");
+
 }
 
-/* SAFESPACE REPORTS */
+
+/* =====================================
+   SAFESPACE REPORTS
+===================================== */
+
 async function submitReport(){
+
  const type=document.getElementById("reportType").value;
+
  const description=document.getElementById("reportText").value.trim();
+
  const contact=document.getElementById("reportContact").value.trim();
+
  const box=document.getElementById("reportMessage");
 
  if(!description){
-  box.innerHTML='<div class="status error">Please describe your concern.</div>';
+
+  box.innerHTML=
+  '<div class="status error">Please describe your concern.</div>';
+
   return;
  }
- box.innerHTML='<div class="notice">Submitting your report...</div>';
+
+ box.innerHTML=
+ '<div class="notice">Submitting your report...</div>';
+
  const result=await apiRequest("submitReport",{
-  type,
-  description,
-  contact
+  type:type,
+  description:description,
+  contact:contact
  });
+
  if(result.success){
-  box.innerHTML='<div class="status success">Your report has been submitted.</div>';
+
+  box.innerHTML=
+  '<div class="status success">Your report has been submitted.</div>';
+
   document.getElementById("reportText").value="";
+
   document.getElementById("reportContact").value="";
+
  }else{
-  box.innerHTML='<div class="status error">'+(result.message||"Your report could not be submitted.")+'</div>';
+
+  box.innerHTML=
+  '<div class="status error">'+
+  escapeHTML(result.message||"Your report could not be submitted.")+
+  '</div>';
+
  }
+
 }
 
-/* IMPACT IDENTITY */
+
+/* =====================================
+   IMPACT IDENTITY
+===================================== */
+
 async function saveImpact(){
+
  if(!currentUser){
+
   alert("Please sign in first.");
+
   showPage("account");
+
   return;
  }
+
  const description=document.getElementById("impactText").value.trim();
+
  if(!description) return;
+
  const result=await apiRequest("addImpactRecord",{
   email:currentUser.email,
-  description
+  description:description
  });
+
  if(result.success){
+
   let impacts=JSON.parse(localStorage.getItem("hs_impacts")||"[]");
+
   impacts.push(description);
+
   localStorage.setItem("hs_impacts",JSON.stringify(impacts));
+
   document.getElementById("impactText").value="";
-  document.getElementById("impactMessage").innerHTML='<div class="status success">Impact record submitted.</div>';
+
+  document.getElementById("impactMessage").innerHTML=
+  '<div class="status success">Impact record submitted.</div>';
+
   updateDashboard();
+
  }else{
-  document.getElementById("impactMessage").innerHTML='<div class="status error">'+(result.message||"Could not save impact record.")+'</div>';
+
+  document.getElementById("impactMessage").innerHTML=
+  '<div class="status error">'+
+  escapeHTML(result.message||"Could not save impact record.")+
+  '</div>';
+
  }
+
 }
 
-/* OPPORTUNITIES AND NEWS */
+
+/* =====================================
+   OPPORTUNITIES AND NEWS
+===================================== */
+
 function renderOpportunities(items){
+
  const container=document.getElementById("opportunityList");
+
  if(!Array.isArray(items)||!items.length) return;
+
  container.innerHTML=items.map(item=>`
+
  <div class="card">
- <h3>${escapeHTML(item.title||"Opportunity")}</h3>
- <p>${escapeHTML(item.description||"")}</p>
- <span class="tag">${escapeHTML(item.category||"Opportunity")}</span>
- ${item.link?`<p><a href="${safeURL(item.link)}" target="_blank" rel="noopener">View opportunity</a></p>`:""}
- </div>`).join("");
+
+ <h3>${escapeHTML(item.title||item.Title||"Opportunity")}</h3>
+
+ <p>${escapeHTML(item.description||item.Description||"")}</p>
+
+ <span class="tag">${escapeHTML(item.category||item.Category||"Opportunity")}</span>
+
+ ${(item.link||item.Application_Link)?
+ `<p><a href="${safeURL(item.link||item.Application_Link)}" target="_blank" rel="noopener">View opportunity</a></p>`:""}
+
+ </div>
+
+ `).join("");
+
 }
 
 function renderAnnouncements(items){
+
  const container=document.getElementById("newsList");
+
  if(!Array.isArray(items)||!items.length) return;
+
  container.innerHTML=items.map(item=>`
+
  <div class="card">
- <h3>${escapeHTML(item.title||"Announcement")}</h3>
- <p>${escapeHTML(item.content||item.description||"")}</p>
- </div>`).join("");
+
+ <h3>${escapeHTML(item.title||item.Title||"Announcement")}</h3>
+
+ <p>${escapeHTML(item.content||item.Content||item.description||"")}</p>
+
+ </div>
+
+ `).join("");
+
 }
 
-/* ADMINISTRATOR ACCESS
-   Secure server-side administrator authentication is required.
-   Do not place an admin password or secret PIN in this HTML file.
-*/
+
+/* =====================================
+   ADMINISTRATOR ACCESS
+===================================== */
+
 async function adminLogin(){
+
  document.getElementById("adminMessage").innerHTML=
- '<div class="status error">Administrator authentication must first be enabled in the updated Apps Script backend. This form does not grant access by itself.</div>';
+ '<div class="status error">Secure administrator authentication must first be enabled in the Apps Script backend. This form does not grant access by itself.</div>';
+
 }
 
 function adminLogout(){
+
  adminSession=null;
+
  document.getElementById("adminDashboard").classList.add("hidden");
+
  document.getElementById("adminLoginBox").classList.remove("hidden");
+
 }
 
 async function adminPublishAnnouncement(){
+
  if(!adminSession){
   showAdminError();
   return;
  }
+
  const title=document.getElementById("announcementTitle").value.trim();
+
  const content=document.getElementById("announcementText").value.trim();
- if(!title||!content)return;
- const result=await apiRequest("adminAddAnnouncement",{title,content,adminToken:adminSession.token});
+
+ if(!title||!content) return;
+
+ const result=await apiRequest("adminAddAnnouncement",{
+  title:title,
+  content:content,
+  adminToken:adminSession.token
+ });
+
  showAdminResult(result);
+
 }
 
 async function adminAddOpportunity(){
+
  if(!adminSession){
   showAdminError();
   return;
  }
+
  const data={
+
   title:document.getElementById("opportunityTitle").value.trim(),
+
   category:document.getElementById("opportunityCategory").value,
+
   description:document.getElementById("opportunityDescription").value.trim(),
-  link:document.getElementById("opportunityLink").value.trim(),
+
+  applicationLink:document.getElementById("opportunityLink").value.trim(),
+
   adminToken:adminSession.token
+
  };
- if(!data.title||!data.description)return;
+
+ if(!data.title||!data.description) return;
+
  const result=await apiRequest("adminAddOpportunity",data);
+
  showAdminResult(result);
+
 }
 
 async function adminAddResource(){
+
  if(!adminSession){
   showAdminError();
   return;
  }
+
  const data={
+
   title:document.getElementById("resourceTitle").value.trim(),
+
   description:document.getElementById("resourceDescription").value.trim(),
+
   contact:document.getElementById("resourceContact").value.trim(),
+
   adminToken:adminSession.token
+
  };
+
  const result=await apiRequest("adminAddSupportResource",data);
+
  showAdminResult(result);
+
 }
 
 function showAdminError(){
+
  document.getElementById("adminActionMessage").innerHTML=
  '<div class="status error">Please sign in through the secure administrator system first.</div>';
-}
-function showAdminResult(result){
- document.getElementById("adminActionMessage").innerHTML=
- result.success?
- '<div class="status success">Your request was submitted.</div>':
- '<div class="status error">'+escapeHTML(result.message||"Action unsuccessful.")+'</div>';
+
 }
 
-/* UTILITIES */
+function showAdminResult(result){
+
+ document.getElementById("adminActionMessage").innerHTML=
+
+ result.success?
+
+ '<div class="status success">Your request was submitted.</div>':
+
+ '<div class="status error">'+
+ escapeHTML(result.message||"Action unsuccessful.")+
+ '</div>';
+
+}
+
+
+/* =====================================
+   UTILITIES
+===================================== */
+
 function escapeHTML(value){
+
  return String(value??"").replace(/[&<>"']/g,c=>({
-  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+
+  "&":"&amp;",
+
+  "<":"&lt;",
+
+  ">":"&gt;",
+
+  '"':"&quot;",
+
+  "'":"&#39;"
+
  }[c]));
+
 }
+
 function safeURL(value){
+
  try{
+
   const u=new URL(value);
+
   return ["https:","http:"].includes(u.protocol)?u.href:"#";
- }catch(e){return "#";}
+
+ }catch(e){
+
+  return "#";
+
+ }
+
 }
+
+
+/* =====================================
+   INITIALISE WEBSITE
+===================================== */
 
 window.addEventListener("DOMContentLoaded",()=>{
+
  updateDashboard();
+
  loadPublicData();
+
  renderPosts();
+
 });
+
 </script>
 
 </body>
