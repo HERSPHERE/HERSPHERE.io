@@ -21,15 +21,19 @@
  --danger:#b83232;
  --success:#287b50;
 }
+
 *{box-sizing:border-box;margin:0;padding:0}
+
 body{
  font-family:Arial,sans-serif;
  background:var(--cream);
  color:var(--text);
  line-height:1.6;
 }
+
 button,input,textarea,select{font:inherit}
 button{cursor:pointer}
+
 header{
  background:var(--deep);
  color:white;
@@ -42,9 +46,17 @@ header{
  top:0;
  z-index:100;
 }
-.logo{font-size:23px;font-weight:bold;letter-spacing:2px}
+
+.logo{
+ font-size:23px;
+ font-weight:bold;
+ letter-spacing:2px;
+}
+
 .logo span{color:var(--gold)}
+
 nav{display:flex;gap:8px;flex-wrap:wrap}
+
 nav button{
  background:transparent;
  color:white;
@@ -52,11 +64,20 @@ nav button{
  padding:9px 11px;
  border-radius:7px;
 }
+
 nav button:hover{background:var(--light-purple)}
+
 .menu-btn{display:none}
-main{max-width:1200px;margin:auto;padding:25px 16px 90px}
+
+main{
+ max-width:1200px;
+ margin:auto;
+ padding:25px 16px 90px;
+}
+
 .page{display:none}
 .page.active{display:block}
+
 .hero{
  background:linear-gradient(120deg,#291337,#603879);
  color:white;
@@ -64,9 +85,21 @@ main{max-width:1200px;margin:auto;padding:25px 16px 90px}
  border-radius:18px;
  margin-bottom:25px;
 }
-.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.2;margin-bottom:15px}
-.hero p{max-width:650px;font-size:17px;margin-bottom:20px}
+
+.hero h1{
+ font-size:clamp(30px,6vw,52px);
+ line-height:1.2;
+ margin-bottom:15px;
+}
+
+.hero p{
+ max-width:650px;
+ font-size:17px;
+ margin-bottom:20px;
+}
+
 .gold{color:var(--gold)}
+
 .btn{
  border:0;
  padding:11px 18px;
@@ -76,16 +109,27 @@ main{max-width:1200px;margin:auto;padding:25px 16px 90px}
  font-weight:bold;
  margin:4px 3px 4px 0;
 }
+
 .btn.gold-btn{background:var(--gold);color:#291337}
 .btn.light-btn{background:white;color:var(--purple)}
 .btn.danger{background:var(--danger)}
-.btn:disabled{opacity:.5;cursor:not-allowed}
-.section-title{margin:25px 0 15px;color:var(--purple)}
+
+.btn:disabled{
+ opacity:.5;
+ cursor:not-allowed;
+}
+
+.section-title{
+ margin:25px 0 15px;
+ color:var(--purple);
+}
+
 .grid{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
  gap:16px;
 }
+
 .card{
  background:white;
  border:1px solid var(--border);
@@ -93,8 +137,17 @@ main{max-width:1200px;margin:auto;padding:25px 16px 90px}
  padding:20px;
  box-shadow:0 4px 15px #2813370a;
 }
-.card h3{color:var(--purple);margin-bottom:8px}
-.card p{color:var(--muted);font-size:14px}
+
+.card h3{
+ color:var(--purple);
+ margin-bottom:8px;
+}
+
+.card p{
+ color:var(--muted);
+ font-size:14px;
+}
+
 .tag{
  display:inline-block;
  background:#eee5f3;
@@ -104,6 +157,7 @@ main{max-width:1200px;margin:auto;padding:25px 16px 90px}
  font-size:12px;
  margin:7px 3px 7px 0;
 }
+
 .form-box{
  max-width:600px;
  margin:20px auto;
@@ -112,8 +166,18 @@ main{max-width:1200px;margin:auto;padding:25px 16px 90px}
  border-radius:14px;
  border:1px solid var(--border);
 }
-.form-box h2{color:var(--purple);margin-bottom:15px}
-label{display:block;font-weight:bold;margin:12px 0 5px}
+
+.form-box h2{
+ color:var(--purple);
+ margin-bottom:15px;
+}
+
+label{
+ display:block;
+ font-weight:bold;
+ margin:12px 0 5px;
+}
+
 input,textarea,select{
  width:100%;
  padding:12px;
@@ -121,7 +185,12 @@ input,textarea,select{
  border-radius:8px;
  background:white;
 }
-textarea{min-height:100px;resize:vertical}
+
+textarea{
+ min-height:100px;
+ resize:vertical;
+}
+
 .notice{
  padding:13px;
  border-radius:8px;
@@ -129,20 +198,30 @@ textarea{min-height:100px;resize:vertical}
  color:var(--purple);
  margin:12px 0;
 }
+
 .hidden{display:none!important}
-.status{padding:10px;border-radius:8px;margin:10px 0}
+
+.status{
+ padding:10px;
+ border-radius:8px;
+ margin:10px 0;
+}
+
 .error{background:#ffe6e6;color:#9c2222}
 .success{background:#e4f5e9;color:#21683e}
+
 .post{margin-bottom:15px}
 .post small{color:var(--muted)}
-.post-actions{margin-top:12px}
+
 footer{
  background:var(--deep);
  color:white;
  padding:30px 15px;
  text-align:center;
 }
+
 footer p{color:#ddd;margin:5px}
+
 .bottom-nav{
  display:none;
  position:fixed;
@@ -155,34 +234,68 @@ footer p{color:#ddd;margin:5px}
  justify-content:space-around;
  padding:9px 2px;
 }
+
 .bottom-nav button{
  border:0;
  background:none;
  color:var(--purple);
  font-size:11px;
 }
-.bottom-nav span{display:block;font-size:19px}
+
+.bottom-nav span{
+ display:block;
+ font-size:19px;
+}
+
 .admin-panel{border:2px solid var(--gold)}
+
 .stat{
  font-size:27px;
  color:var(--purple);
  font-weight:bold;
 }
-hr{border:0;border-top:1px solid var(--border);margin:18px 0}
+
+hr{
+ border:0;
+ border-top:1px solid var(--border);
+ margin:18px 0;
+}
+
+.resource-card{border-left:4px solid var(--gold)}
+
+a{color:var(--purple);font-weight:bold}
+
+.loading{
+ text-align:center;
+ padding:20px;
+ color:var(--muted);
+}
+
 @media(max-width:760px){
+
  header{flex-wrap:wrap}
+
  .menu-btn{
   display:block;
   background:var(--gold);
   color:var(--deep);
   border:0;
   padding:8px 12px;
-  border-radius:7px
+  border-radius:7px;
  }
- nav{display:none;width:100%;flex-direction:column}
+
+ nav{
+  display:none;
+  width:100%;
+  flex-direction:column;
+ }
+
  nav.open{display:flex}
+
  nav button{text-align:left}
+
  .hero{padding:40px 22px}
+
  .bottom-nav{display:flex}
 }
 </style>
@@ -191,7 +304,9 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
 <body>
 
 <header>
+
  <div class="logo">HER<span>SPHERE</span> SL</div>
+
  <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
 
  <nav id="mainNav">
@@ -205,22 +320,42 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
   <button onclick="showPage('account')">Account</button>
   <button onclick="showPage('admin')">Admin</button>
  </nav>
+
 </header>
 
 <main>
 
 <!-- HOME -->
+
 <section id="home" class="page active">
+
  <div class="hero">
-  <h1>Your Safety.<br>Your Growth.<br><span class="gold">Your Impact.</span></h1>
-  <p>A space for women and girls in Sierra Leone to learn, connect, discover opportunities and move forward.</p>
-  <button class="btn gold-btn" onclick="showPage('opportunities')">Explore Opportunities</button>
-  <button class="btn light-btn" onclick="showPage('account')">Create Account</button>
+
+  <h1>
+   Your Safety.<br>
+   Your Growth.<br>
+   <span class="gold">Your Impact.</span>
+  </h1>
+
+  <p>
+   A space for women and girls in Sierra Leone to learn,
+   connect, discover opportunities and move forward.
+  </p>
+
+  <button class="btn gold-btn" onclick="showPage('opportunities')">
+   Explore Opportunities
+  </button>
+
+  <button class="btn light-btn" onclick="showPage('account')">
+   Create Account
+  </button>
+
  </div>
 
  <h2 class="section-title">Welcome to HERSPHERE</h2>
 
  <div class="grid">
+
   <div class="card">
    <h3>Discover Opportunities</h3>
    <p>Explore scholarships, grants, jobs, leadership programmes and business opportunities.</p>
@@ -244,51 +379,42 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
    <p>Access support information and learn how to report concerns.</p>
    <button class="btn" onclick="showPage('safespace')">Visit SafeSpace</button>
   </div>
+
  </div>
 
  <div class="notice">
-  <strong>Our purpose:</strong> A space to learn, connect and move forward.
+  <strong>Our purpose:</strong>
+  A space to learn, connect and move forward.
  </div>
+
 </section>
 
+
 <!-- OPPORTUNITIES -->
+
 <section id="opportunities" class="page">
+
  <h1 class="section-title">Explore Opportunities</h1>
+
  <p>Discover opportunities that can help you grow and achieve your goals.</p>
 
  <div id="opportunityList" class="grid" style="margin-top:20px">
-  <div class="card">
-   <h3>Scholarships</h3>
-   <p>Find educational funding and scholarship opportunities.</p>
-   <span class="tag">Education</span>
-  </div>
-
-  <div class="card">
-   <h3>Business Grants</h3>
-   <p>Discover funding and support for business development.</p>
-   <span class="tag">Business</span>
-  </div>
-
-  <div class="card">
-   <h3>Leadership</h3>
-   <p>Explore programmes that develop leadership skills.</p>
-   <span class="tag">Leadership</span>
-  </div>
-
-  <div class="card">
-   <h3>Employment</h3>
-   <p>Discover jobs, internships and career development opportunities.</p>
-   <span class="tag">Career</span>
-  </div>
+  <div class="loading">Loading opportunities...</div>
  </div>
+
 </section>
 
+
 <!-- SKILLLAB -->
+
 <section id="skilllab" class="page">
+
  <h1 class="section-title">HERSPHERE SkillLab</h1>
+
  <p>Learn practical skills at your own pace.</p>
 
  <div class="grid" style="margin-top:20px">
+
   <div class="card">
    <h3>Digital Literacy</h3>
    <p>Learn how to use digital tools and stay safe online.</p>
@@ -312,33 +438,57 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
    <p>Build leadership, teamwork and decision-making skills.</p>
    <button class="btn" onclick="openLesson('Leadership')">Start Learning</button>
   </div>
+
  </div>
 
  <div id="lessonBox" class="card hidden" style="margin-top:20px">
+
   <h3 id="lessonTitle"></h3>
+
   <p id="lessonText"></p>
+
   <button class="btn" onclick="completeLesson()">Mark as Completed</button>
+
+  <div id="lessonMessage"></div>
+
  </div>
+
 </section>
 
+
 <!-- COMMUNITY -->
+
 <section id="community" class="page">
+
  <h1 class="section-title">ConnectFeed</h1>
+
  <p>Share positive ideas, experiences and encouragement with the community.</p>
 
  <div class="form-box">
+
   <h3>Share a Post</h3>
+
   <textarea id="postText" placeholder="What would you like to share?"></textarea>
+
   <button class="btn" onclick="createPost()">Publish Post</button>
+
   <div id="postMessage"></div>
+
  </div>
 
  <h2 class="section-title">Community Posts</h2>
- <div id="communityPosts"></div>
+
+ <div id="communityPosts">
+  <div class="loading">Loading community posts...</div>
+ </div>
+
 </section>
 
+
 <!-- SAFESPACE -->
+
 <section id="safespace" class="page">
+
  <h1 class="section-title">SafeSpace</h1>
 
  <div class="notice">
@@ -346,6 +496,7 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
  </div>
 
  <div class="grid">
+
   <div class="card">
    <h3>Seek Support</h3>
    <p>If you are in immediate danger, contact local emergency services or a trusted person who can help you safely.</p>
@@ -355,13 +506,23 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
    <h3>Know Your Rights</h3>
    <p>Learn about dignity, equality, protection and available support services.</p>
   </div>
+
+ </div>
+
+ <h2 class="section-title">Verified Support Resources</h2>
+
+ <div id="supportResources" class="grid">
+  <div class="loading">Loading support resources...</div>
  </div>
 
  <div class="form-box">
+
   <h2>Submit a Concern</h2>
+
   <p>Your report should be handled confidentially. Do not include unnecessary personal information.</p>
 
   <label>Type of Concern</label>
+
   <select id="reportType">
    <option>Safety Concern</option>
    <option>Harassment</option>
@@ -371,28 +532,40 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
   </select>
 
   <label>Describe Your Concern</label>
+
   <textarea id="reportText" placeholder="Describe what happened..."></textarea>
 
   <label>Contact information (optional)</label>
+
   <input id="reportContact" placeholder="Email or phone, if you want a response">
 
   <button class="btn" onclick="submitReport()">Submit Report</button>
+
   <div id="reportMessage"></div>
+
  </div>
+
 </section>
 
+
 <!-- DASHBOARD -->
+
 <section id="dashboard" class="page">
+
  <h1 class="section-title">My Dashboard</h1>
 
  <div id="dashboardGuest" class="notice">
-  Please sign in to access your personal dashboard.
+  Please register or select your current member profile to access your dashboard.
  </div>
 
  <div id="dashboardContent" class="hidden">
+
   <h2 id="welcomeUser"></h2>
 
+  <div class="notice" id="memberEmail"></div>
+
   <div class="grid" style="margin-top:20px">
+
    <div class="card">
     <p>Completed Lessons</p>
     <div class="stat" id="lessonCount">0</div>
@@ -407,43 +580,66 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
     <p>Impact Records</p>
     <div class="stat" id="impactCount">0</div>
    </div>
+
   </div>
 
   <div class="card" style="margin-top:20px">
+
    <h3>Impact Identity</h3>
+
    <p>Record a positive action or contribution you have made.</p>
+
    <textarea id="impactText" placeholder="Describe your contribution..."></textarea>
+
    <button class="btn" onclick="saveImpact()">Save Impact</button>
+
    <div id="impactMessage"></div>
+
   </div>
+
  </div>
+
 </section>
 
+
 <!-- NEWS -->
+
 <section id="news" class="page">
+
  <h1 class="section-title">News and Announcements</h1>
+
  <p>Updates, events, flyers, videos and announcements from HERSPHERE.</p>
 
  <div id="newsList" class="grid" style="margin-top:20px">
-  <div class="card">
-   <h3>HERSPHERE Updates</h3>
-   <p>Check this section for new announcements and opportunities.</p>
-  </div>
+  <div class="loading">Loading announcements...</div>
  </div>
+
 </section>
 
+
 <!-- ACCOUNT -->
+
 <section id="account" class="page">
+
  <div class="form-box">
+
   <h2>Create Your HERSPHERE Account</h2>
 
+  <div class="notice">
+   Registration information is saved to the HERSPHERE database.
+   Your current backend does not yet provide member password login.
+  </div>
+
   <label>Full Name</label>
+
   <input id="regName" placeholder="Enter your full name">
 
   <label>Email Address</label>
+
   <input id="regEmail" type="email" placeholder="Enter your email">
 
   <label>Interests</label>
+
   <select id="regInterest">
    <option value="">Choose an interest</option>
    <option>Education</option>
@@ -454,31 +650,41 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
    <option>Personal Development</option>
   </select>
 
-  <label>Password</label>
-  <input id="regPassword" type="password" placeholder="Create a password">
+  <button class="btn" id="registerButton" onclick="register()">
+   Create Account
+  </button>
 
-  <button class="btn" onclick="register()">Create Account</button>
   <div id="registerMessage"></div>
 
   <hr>
 
   <h2>Already Registered?</h2>
 
-  <label>Email Address</label>
-  <input id="loginEmail" type="email" placeholder="Your email">
+  <p>
+   Member password sign-in is not available with the current Code.gs.
+   If you registered on this device before, you can restore the locally
+   saved profile below.
+  </p>
 
-  <label>Password</label>
-  <input id="loginPassword" type="password" placeholder="Your password">
+  <button class="btn" onclick="restoreProfile()">
+   Restore My Profile
+  </button>
 
-  <button class="btn" onclick="login()">Sign In</button>
+  <button class="btn danger" onclick="logout()">
+   Sign Out
+  </button>
+
   <div id="loginMessage"></div>
 
-  <button class="btn danger" onclick="logout()">Sign Out</button>
  </div>
+
 </section>
 
+
 <!-- ADMIN -->
+
 <section id="admin" class="page">
+
  <h1 class="section-title">HERSPHERE Administration</h1>
 
  <div class="notice">
@@ -486,37 +692,72 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
  </div>
 
  <div id="adminLoginBox" class="form-box">
+
   <h2>Administrator Sign In</h2>
 
   <label>Administrator Email</label>
+
   <input id="adminEmail" type="email" placeholder="Administrator email">
 
   <label>Administrator Password</label>
+
   <input id="adminPassword" type="password" placeholder="Administrator password">
 
   <button class="btn" onclick="adminLogin()">Sign In</button>
+
   <div id="adminMessage"></div>
+
  </div>
 
+
  <div id="adminDashboard" class="hidden">
+
   <div class="card admin-panel">
+
    <h2>Administrator Dashboard</h2>
+
    <p id="adminWelcome"></p>
+
    <p id="adminRole"></p>
+
    <button class="btn danger" onclick="adminLogout()">Admin Sign Out</button>
+
   </div>
+
 
   <div class="grid" style="margin-top:20px">
 
-   <div class="card">
-    <h3>Publish Announcement</h3>
-    <input id="announcementTitle" placeholder="Announcement title">
-    <textarea id="announcementText" placeholder="Announcement details"></textarea>
-    <button class="btn" onclick="adminPublishAnnouncement()">Publish</button>
-   </div>
+
+   <!-- ANNOUNCEMENTS -->
 
    <div class="card">
+
+    <h3>Publish Announcement</h3>
+
+    <input id="announcementTitle" placeholder="Announcement title">
+
+    <textarea id="announcementText" placeholder="Announcement details"></textarea>
+
+    <select id="announcementMediaType">
+     <option>Text</option>
+     <option>Image</option>
+     <option>Video</option>
+     <option>Flyer</option>
+    </select>
+
+    <input id="announcementMediaLink" placeholder="Media link (optional)">
+
+    <button class="btn" onclick="adminPublishAnnouncement()">Publish</button>
+
+   </div>
+
+
+   <!-- OPPORTUNITIES -->
+
+   <div class="card">
+
     <h3>Add Opportunity</h3>
+
     <input id="opportunityTitle" placeholder="Opportunity title">
 
     <select id="opportunityCategory">
@@ -525,57 +766,127 @@ hr{border:0;border-top:1px solid var(--border);margin:18px 0}
      <option>Job</option>
      <option>Leadership</option>
      <option>Business</option>
+     <option>Internship</option>
     </select>
 
     <textarea id="opportunityDescription" placeholder="Opportunity details"></textarea>
+
+    <input id="opportunityEligibility" placeholder="Eligibility">
+
+    <input id="opportunityLocation" placeholder="Location">
+
+    <input id="opportunityDeadline" type="date">
+
     <input id="opportunityLink" placeholder="Application link (optional)">
+
     <button class="btn" onclick="adminAddOpportunity()">Add Opportunity</button>
+
    </div>
 
+
+   <!-- SUPPORT RESOURCES -->
+
    <div class="card">
+
     <h3>Add Support Resource</h3>
+
     <input id="resourceTitle" placeholder="Resource name">
+
+    <select id="resourceCategory">
+     <option>Legal Support</option>
+     <option>Health Support</option>
+     <option>Protection</option>
+     <option>Counselling</option>
+     <option>Other</option>
+    </select>
+
     <textarea id="resourceDescription" placeholder="Resource information"></textarea>
+
     <input id="resourceContact" placeholder="Contact information or website">
+
+    <input id="resourceLocation" placeholder="Location">
+
     <button class="btn" onclick="adminAddResource()">Add Resource</button>
+
    </div>
 
   </div>
 
+
+  <!-- REPORTS -->
+
+  <div class="card" style="margin-top:20px">
+
+   <h3>SafeSpace Reports</h3>
+
+   <p>Authorised Support Administrators can view submitted reports.</p>
+
+   <button class="btn" onclick="adminLoadReports()">Load Reports</button>
+
+   <div id="adminReports"></div>
+
+  </div>
+
+
   <div id="adminActionMessage"></div>
+
  </div>
+
 </section>
 
 </main>
 
+
 <!-- MOBILE NAVIGATION -->
+
 <div class="bottom-nav">
+
  <button onclick="showPage('home')"><span>⌂</span>Home</button>
+
  <button onclick="showPage('opportunities')"><span>☆</span>Explore</button>
+
  <button onclick="showPage('skilllab')"><span>▣</span>Learn</button>
+
  <button onclick="showPage('community')"><span>♡</span>Connect</button>
+
  <button onclick="showPage('dashboard')"><span>◉</span>Profile</button>
+
 </div>
 
+
 <footer>
+
  <h2>HERSPHERE SL</h2>
+
  <p>A space to learn, connect and move forward.</p>
+
  <p>Supporting women and girls in Sierra Leone.</p>
+
  <p>© 2026 HERSPHERE SL. All rights reserved.</p>
+
 </footer>
+
 
 <script>
 
 /* =====================================
-   HERSPHERE DATABASE CONNECTION
+   HERSPHERE BACKEND CONNECTION
 ===================================== */
 
 const HERSPHERE_API_URL =
 "https://script.google.com/macros/s/AKfycbycgyKz0RDIEODtCNQSjErAP1PbrPdf2wA7D1ac_z2HRfufEvCXGo8CL3NsClhr7FJ/exec";
 
-let currentUser = JSON.parse(localStorage.getItem("hs_profile") || "null");
+let currentUser = JSON.parse(
+ localStorage.getItem("hs_profile") || "null"
+);
+
 let currentLesson = "";
-let adminSession = null;
+
+let adminSession = JSON.parse(
+ sessionStorage.getItem("hs_admin_session") || "null"
+);
+
+let serverPosts = [];
 
 
 /* =====================================
@@ -584,8 +895,8 @@ let adminSession = null;
 
 function showPage(id){
 
- document.querySelectorAll(".page").forEach(p=>{
-  p.classList.remove("active");
+ document.querySelectorAll(".page").forEach(page=>{
+  page.classList.remove("active");
  });
 
  const page=document.getElementById(id);
@@ -598,11 +909,20 @@ function showPage(id){
 
  if(id==="dashboard") updateDashboard();
 
- if(id==="community") renderPosts();
+ if(id==="community") loadPublicData();
+
+ if(id==="opportunities") loadPublicData();
+
+ if(id==="news") loadPublicData();
+
+ if(id==="safespace") loadPublicData();
+
 }
 
 function toggleMenu(){
+
  document.getElementById("mainNav").classList.toggle("open");
+
 }
 
 
@@ -625,7 +945,9 @@ async function apiRequest(action,data={}){
    })
   });
 
-  return await response.json();
+  const result=await response.json();
+
+  return result;
 
  }catch(error){
 
@@ -633,50 +955,66 @@ async function apiRequest(action,data={}){
 
   return {
    success:false,
-   message:"Could not connect to the HERSPHERE database. Please try again."
+   message:"Could not connect to the HERSPHERE database. Please check your internet connection."
   };
+
  }
+
 }
+
 
 async function loadPublicData(){
 
  try{
 
-  const response=await fetch(HERSPHERE_API_URL+"?action=publicData");
+  const response=await fetch(
+   HERSPHERE_API_URL+"?action=publicData"
+  );
 
   const result=await response.json();
 
-  if(!result.success) return;
+  if(!result.success){
 
-  renderPublicData(result.data||result);
+   console.error(result.message);
+
+   return;
+
+  }
+
+  renderPublicData(result.data||{});
 
  }catch(error){
 
-  console.log("Public data could not be loaded.",error);
+  console.error("Could not load public data:",error);
 
- }
-}
+  document.getElementById("opportunityList").innerHTML=
+   "<div class='card'><p>Unable to load opportunities. Please refresh and try again.</p></div>";
 
-function renderPublicData(data){
-
- if(data.opportunities){
-  renderOpportunities(data.opportunities);
- }
-
- if(data.announcements){
-  renderAnnouncements(data.announcements);
- }
-
- if(data.posts){
-  renderServerPosts(data.posts);
  }
 
 }
 
 
 /* =====================================
+   DISPLAY PUBLIC DATABASE DATA
+===================================== */
+
+function renderPublicData(data){
+
+ renderOpportunities(data.opportunities||[]);
+
+ renderAnnouncements(data.announcements||[]);
+
+ renderServerPosts(data.posts||[]);
+
+ renderSupportResources(data.supportResources||[]);
+
+}
+
+
+/* =====================================
    REGISTRATION
-   UPDATED FUNCTION
+   CONNECTED TO registerUser()
 ===================================== */
 
 async function register(){
@@ -685,58 +1023,68 @@ async function register(){
 
  const email=document.getElementById("regEmail").value.trim();
 
- const password=document.getElementById("regPassword").value;
-
- const interests=[
-  document.getElementById("regInterest").value
- ].filter(Boolean);
+ const interest=document.getElementById("regInterest").value;
 
  const box=document.getElementById("registerMessage");
 
+ const button=document.getElementById("registerButton");
+
  if(!name){
-  box.innerHTML='<div class="status error">Enter your name.</div>';
+
+  box.innerHTML='<div class="status error">Enter your full name.</div>';
+
   return;
+
  }
 
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+
   box.innerHTML='<div class="status error">Enter a valid email address.</div>';
+
   return;
+
  }
 
- if(password.length<15){
-  box.innerHTML='<div class="status error">Use at least 15 characters for your password.</div>';
+ if(!interest){
+
+  box.innerHTML='<div class="status error">Choose an interest.</div>';
+
   return;
+
  }
 
- if(!interests.length){
-  box.innerHTML='<div class="status error">Choose at least one interest.</div>';
-  return;
- }
+ button.disabled=true;
 
- box.innerHTML='<div class="notice">Sending your registration...</div>';
+ box.innerHTML='<div class="notice">Submitting your registration...</div>';
 
  const result=await apiRequest("registerUser",{
+
   fullName:name,
+
   email:email,
-  interests:interests.join(", ")
+
+  interests:interest
+
  });
 
- if(!result || !result.success){
+ button.disabled=false;
 
-  box.innerHTML='<div class="status error">'+
-   escapeHTML(result?.message||"Registration failed. Please try again.")+
+ if(!result.success){
+
+  box.innerHTML=
+   '<div class="status error">'+
+   escapeHTML(result.message)+
    '</div>';
 
   return;
+
  }
 
  currentUser={
+  userId:result.userId,
   name:name,
   email:email,
-  interests:interests,
-  saved:[],
-  learning:[],
-  impacts:[]
+  interests:interest
  };
 
  localStorage.setItem(
@@ -744,25 +1092,47 @@ async function register(){
   JSON.stringify(currentUser)
  );
 
+ document.getElementById("regName").value="";
+
+ document.getElementById("regEmail").value="";
+
+ document.getElementById("regInterest").value="";
+
+ box.innerHTML=
+  '<div class="status success">Registration successful! Your information has been saved to HERSPHERE.</div>';
+
  updateDashboard();
-
- document.getElementById("regPassword").value="";
-
- box.innerHTML='<div class="status success">Registration submitted successfully!</div>';
-
- showPage("dashboard");
 
 }
 
 
 /* =====================================
-   LOGIN
+   RESTORE MEMBER PROFILE
 ===================================== */
 
-function login(){
+function restoreProfile(){
 
- document.getElementById("loginMessage").innerHTML=
- '<div class="status error">Secure password-based login has not yet been enabled. Please wait for the backend authentication update.</div>';
+ const saved=localStorage.getItem("hs_profile");
+
+ const box=document.getElementById("loginMessage");
+
+ if(!saved){
+
+  box.innerHTML=
+   '<div class="status error">No saved member profile was found on this device.</div>';
+
+  return;
+
+ }
+
+ currentUser=JSON.parse(saved);
+
+ updateDashboard();
+
+ box.innerHTML=
+  '<div class="status success">Your locally saved profile has been restored.</div>';
+
+ showPage("dashboard");
 
 }
 
@@ -779,7 +1149,8 @@ function logout(){
 
  updateDashboard();
 
- alert("You have signed out of this browser.");
+ document.getElementById("loginMessage").innerHTML=
+  '<div class="status success">You have signed out of this device.</div>';
 
 }
 
@@ -801,7 +1172,10 @@ function updateDashboard(){
   content.classList.remove("hidden");
 
   document.getElementById("welcomeUser").textContent=
-  "Welcome, "+currentUser.name;
+   "Welcome, "+currentUser.name;
+
+  document.getElementById("memberEmail").textContent=
+   "Registered email: "+currentUser.email;
 
  }else{
 
@@ -811,14 +1185,26 @@ function updateDashboard(){
 
  }
 
+ const lessons=JSON.parse(
+  localStorage.getItem("hs_lessons")||"[]"
+ );
+
+ const posts=JSON.parse(
+  localStorage.getItem("hs_posts")||"[]"
+ );
+
+ const impacts=JSON.parse(
+  localStorage.getItem("hs_impacts")||"[]"
+ );
+
  document.getElementById("lessonCount").textContent=
- JSON.parse(localStorage.getItem("hs_lessons")||"[]").length;
+  lessons.length;
 
  document.getElementById("myPostCount").textContent=
- JSON.parse(localStorage.getItem("hs_posts")||"[]").length;
+  posts.length;
 
  document.getElementById("impactCount").textContent=
- JSON.parse(localStorage.getItem("hs_impacts")||"[]").length;
+  impacts.length;
 
 }
 
@@ -836,43 +1222,69 @@ function openLesson(title){
  document.getElementById("lessonTitle").textContent=title;
 
  document.getElementById("lessonText").textContent=
- "Welcome to "+title+". Take time to learn, practise and apply what you discover. Continue building your knowledge and confidence.";
+  "Welcome to "+title+". Take time to learn, practise and apply what you discover. Continue building your knowledge and confidence.";
+
+ document.getElementById("lessonMessage").innerHTML="";
 
 }
 
+
 async function completeLesson(){
+
+ const box=document.getElementById("lessonMessage");
 
  if(!currentUser){
 
-  alert("Please create an account before saving learning progress.");
+  alert("Please register before saving learning progress.");
 
   showPage("account");
 
   return;
+
  }
 
+ box.innerHTML='<div class="notice">Saving your progress...</div>';
+
  const result=await apiRequest("saveLearningProgress",{
+
+  userId:currentUser.userId,
+
   email:currentUser.email,
-  lesson:currentLesson
+
+  lesson:currentLesson,
+
+  status:"Completed"
+
  });
 
  if(result.success){
 
-  let lessons=JSON.parse(localStorage.getItem("hs_lessons")||"[]");
+  let lessons=JSON.parse(
+   localStorage.getItem("hs_lessons")||"[]"
+  );
 
   if(!lessons.includes(currentLesson)){
+
    lessons.push(currentLesson);
+
   }
 
-  localStorage.setItem("hs_lessons",JSON.stringify(lessons));
+  localStorage.setItem(
+   "hs_lessons",
+   JSON.stringify(lessons)
+  );
 
-  alert("Lesson progress submitted.");
+  box.innerHTML=
+   '<div class="status success">Your lesson progress has been saved.</div>';
 
   updateDashboard();
 
  }else{
 
-  alert(result.message||"Could not save your learning progress.");
+  box.innerHTML=
+   '<div class="status error">'+
+   escapeHTML(result.message)+
+   '</div>';
 
  }
 
@@ -880,25 +1292,39 @@ async function completeLesson(){
 
 
 /* =====================================
-   COMMUNITY
+   COMMUNITY POSTS
 ===================================== */
 
 async function createPost(){
 
  if(!currentUser){
 
-  alert("Please sign in before posting.");
+  alert("Please register before posting.");
 
   showPage("account");
 
   return;
+
  }
 
  const textValue=document.getElementById("postText").value.trim();
 
- if(!textValue) return;
+ const box=document.getElementById("postMessage");
+
+ if(!textValue){
+
+  box.innerHTML=
+   '<div class="status error">Please write something before publishing.</div>';
+
+  return;
+
+ }
+
+ box.innerHTML='<div class="notice">Publishing your post...</div>';
 
  const result=await apiRequest("addCommunityPost",{
+
+  userId:currentUser.userId,
 
   author:currentUser.name,
 
@@ -912,67 +1338,51 @@ async function createPost(){
 
   document.getElementById("postText").value="";
 
-  document.getElementById("postMessage").innerHTML=
-  '<div class="status success">Your post was submitted.</div>';
+  box.innerHTML=
+   '<div class="status success">Your post has been published.</div>';
 
-  renderPosts();
+  await loadPublicData();
 
  }else{
 
-  document.getElementById("postMessage").innerHTML=
-  '<div class="status error">'+
-  escapeHTML(result.message||"Post could not be submitted.")+
-  '</div>';
+  box.innerHTML=
+   '<div class="status error">'+
+   escapeHTML(result.message)+
+   '</div>';
 
  }
 
 }
 
-function renderPosts(){
-
- const posts=JSON.parse(localStorage.getItem("hs_posts")||"[]");
-
- const container=document.getElementById("communityPosts");
-
- if(!posts.length){
-
-  container.innerHTML=
-  "<div class='card'><p>No locally saved posts yet. New posts will appear here when loaded from the database.</p></div>";
-
-  return;
- }
-
- container.innerHTML=posts.map(p=>`
-
- <div class="card post">
-
- <h3>${escapeHTML(p.author)}</h3>
-
- <small>${escapeHTML(p.date)}</small>
-
- <p>${escapeHTML(p.content)}</p>
-
- </div>
-
- `).join("");
-
-}
 
 function renderServerPosts(posts){
 
  const container=document.getElementById("communityPosts");
 
- if(!Array.isArray(posts)||!posts.length) return;
+ serverPosts=Array.isArray(posts)?posts:[];
 
- container.innerHTML=posts.map(p=>`
+ if(!serverPosts.length){
 
- <div class="card post">
+  container.innerHTML=
+   "<div class='card'><p>No community posts yet. Be the first to share something positive.</p></div>";
 
- <h3>${escapeHTML(p.author||"HERSPHERE Member")}</h3>
+  return;
 
- <p>${escapeHTML(p.content||p.text||"")}</p>
+ }
 
- </div>
+ container.innerHTML=serverPosts.map(post=>`
+
+  <div class="card post">
+
+   <h3>${escapeHTML(post.Author||"HERSPHERE Member")}</h3>
+
+   <small>${escapeHTML(formatDate(post.Date_Posted))}</small>
+
+   <p style="margin-top:10px">
+    ${escapeHTML(post.Content||"")}
+   </p>
+
+  </div>
 
  `).join("");
 
@@ -996,24 +1406,28 @@ async function submitReport(){
  if(!description){
 
   box.innerHTML=
-  '<div class="status error">Please describe your concern.</div>';
+   '<div class="status error">Please describe your concern.</div>';
 
   return;
+
  }
 
- box.innerHTML=
- '<div class="notice">Submitting your report...</div>';
+ box.innerHTML='<div class="notice">Submitting your report...</div>';
 
  const result=await apiRequest("submitReport",{
+
   type:type,
+
   description:description,
+
   contact:contact
+
  });
 
  if(result.success){
 
   box.innerHTML=
-  '<div class="status success">Your report has been submitted.</div>';
+   '<div class="status success">Your report has been submitted successfully.</div>';
 
   document.getElementById("reportText").value="";
 
@@ -1022,11 +1436,51 @@ async function submitReport(){
  }else{
 
   box.innerHTML=
-  '<div class="status error">'+
-  escapeHTML(result.message||"Your report could not be submitted.")+
-  '</div>';
+   '<div class="status error">'+
+   escapeHTML(result.message)+
+   '</div>';
 
  }
+
+}
+
+
+/* =====================================
+   SUPPORT RESOURCES
+===================================== */
+
+function renderSupportResources(items){
+
+ const container=document.getElementById("supportResources");
+
+ if(!Array.isArray(items)||!items.length){
+
+  container.innerHTML=
+   "<div class='card'><p>No verified support resources have been published yet.</p></div>";
+
+  return;
+
+ }
+
+ container.innerHTML=items.map(item=>`
+
+  <div class="card resource-card">
+
+   <h3>${escapeHTML(item.Title||"Support Resource")}</h3>
+
+   <span class="tag">${escapeHTML(item.Category||"Support")}</span>
+
+   <p>${escapeHTML(item.Description||"")}</p>
+
+   <p><strong>Location:</strong>
+   ${escapeHTML(item.Location||"Not specified")}</p>
+
+   <p><strong>Contact:</strong>
+   ${escapeHTML(item.Contact||"Not provided")}</p>
+
+  </div>
+
+ `).join("");
 
 }
 
@@ -1039,43 +1493,67 @@ async function saveImpact(){
 
  if(!currentUser){
 
-  alert("Please sign in first.");
+  alert("Please register first.");
 
   showPage("account");
 
   return;
+
  }
 
  const description=document.getElementById("impactText").value.trim();
 
- if(!description) return;
+ const box=document.getElementById("impactMessage");
+
+ if(!description){
+
+  box.innerHTML=
+   '<div class="status error">Please describe your contribution.</div>';
+
+  return;
+
+ }
+
+ box.innerHTML='<div class="notice">Saving your impact record...</div>';
 
  const result=await apiRequest("addImpactRecord",{
+
+  userId:currentUser.userId,
+
   email:currentUser.email,
-  description:description
+
+  project:"Personal Contribution",
+
+  achievement:description
+
  });
 
  if(result.success){
 
-  let impacts=JSON.parse(localStorage.getItem("hs_impacts")||"[]");
+  let impacts=JSON.parse(
+   localStorage.getItem("hs_impacts")||"[]"
+  );
 
   impacts.push(description);
 
-  localStorage.setItem("hs_impacts",JSON.stringify(impacts));
+  localStorage.setItem(
+   "hs_impacts",
+   JSON.stringify(impacts)
+  );
 
   document.getElementById("impactText").value="";
 
-  document.getElementById("impactMessage").innerHTML=
-  '<div class="status success">Impact record submitted.</div>';
+  box.innerHTML=
+   '<div class="status success">Your impact record has been saved.</div>';
 
   updateDashboard();
 
  }else{
 
-  document.getElementById("impactMessage").innerHTML=
-  '<div class="status error">'+
-  escapeHTML(result.message||"Could not save impact record.")+
-  '</div>';
+  box.innerHTML=
+   '<div class="status error">'+
+   escapeHTML(result.message)+
+   '</div>';
 
  }
 
@@ -1083,49 +1561,48 @@ async function saveImpact(){
 
 
 /* =====================================
-   OPPORTUNITIES AND NEWS
+   OPPORTUNITIES
 ===================================== */
 
 function renderOpportunities(items){
 
  const container=document.getElementById("opportunityList");
 
- if(!Array.isArray(items)||!items.length) return;
+ if(!Array.isArray(items)||!items.length){
+
+  container.innerHTML=
+   "<div class='card'><h3>Opportunities coming soon</h3><p>New opportunities will appear here when published by HERSPHERE administrators.</p></div>";
+
+  return;
+
+ }
 
  container.innerHTML=items.map(item=>`
 
- <div class="card">
+  <div class="card">
 
- <h3>${escapeHTML(item.title||item.Title||"Opportunity")}</h3>
+   <h3>${escapeHTML(item.Title||"Opportunity")}</h3>
 
- <p>${escapeHTML(item.description||item.Description||"")}</p>
+   <span class="tag">
+    ${escapeHTML(item.Category||"Opportunity")}
+   </span>
 
- <span class="tag">${escapeHTML(item.category||item.Category||"Opportunity")}</span>
+   <p>${escapeHTML(item.Description||"")}</p>
 
- ${(item.link||item.Application_Link)?
- `<p><a href="${safeURL(item.link||item.Application_Link)}" target="_blank" rel="noopener">View opportunity</a></p>`:""}
+   <p><strong>Eligibility:</strong>
+   ${escapeHTML(item.Eligibility||"Not specified")}</p>
 
- </div>
+   <p><strong>Location:</strong>
+   ${escapeHTML(item.Location||"Not specified")}</p>
 
- `).join("");
+   <p><strong>Deadline:</strong>
+   ${escapeHTML(formatDate(item.Deadline))}</p>
 
-}
+   ${(item.Application_Link)?
+    `<p><a href="${safeURL(item.Application_Link)}" target="_blank" rel="noopener noreferrer">Apply / View Opportunity</a></p>`
+    :""}
 
-function renderAnnouncements(items){
-
- const container=document.getElementById("newsList");
-
- if(!Array.isArray(items)||!items.length) return;
-
- container.innerHTML=items.map(item=>`
-
- <div class="card">
-
- <h3>${escapeHTML(item.title||item.Title||"Announcement")}</h3>
-
- <p>${escapeHTML(item.content||item.Content||item.description||"")}</p>
-
- </div>
+  </div>
 
  `).join("");
 
@@ -1133,54 +1610,243 @@ function renderAnnouncements(items){
 
 
 /* =====================================
-   ADMINISTRATOR ACCESS
+   ANNOUNCEMENTS
+===================================== */
+
+function renderAnnouncements(items){
+
+ const container=document.getElementById("newsList");
+
+ if(!Array.isArray(items)||!items.length){
+
+  container.innerHTML=
+   "<div class='card'><h3>HERSPHERE Updates</h3><p>New announcements will appear here when published.</p></div>";
+
+  return;
+
+ }
+
+ container.innerHTML=items.map(item=>`
+
+  <div class="card">
+
+   <h3>${escapeHTML(item.Title||"Announcement")}</h3>
+
+   <p>${escapeHTML(item.Content||"")}</p>
+
+   <small>${escapeHTML(formatDate(item.Date_Published))}</small>
+
+   ${item.Media_Link?
+    `<p><a href="${safeURL(item.Media_Link)}" target="_blank" rel="noopener noreferrer">View Media</a></p>`
+    :""}
+
+  </div>
+
+ `).join("");
+
+}
+
+
+/* =====================================
+   ADMINISTRATOR LOGIN
+   CONNECTED TO adminLogin()
 ===================================== */
 
 async function adminLogin(){
 
- document.getElementById("adminMessage").innerHTML=
- '<div class="status error">Secure administrator authentication must first be enabled in the Apps Script backend. This form does not grant access by itself.</div>';
+ const email=document.getElementById("adminEmail").value.trim();
+
+ const password=document.getElementById("adminPassword").value;
+
+ const box=document.getElementById("adminMessage");
+
+ if(!email||!password){
+
+  box.innerHTML=
+   '<div class="status error">Enter your administrator email and password.</div>';
+
+  return;
+
+ }
+
+ box.innerHTML='<div class="notice">Verifying administrator account...</div>';
+
+ const result=await apiRequest("adminLogin",{
+
+  email:email,
+
+  password:password
+
+ });
+
+ if(!result.success){
+
+  box.innerHTML=
+   '<div class="status error">'+
+   escapeHTML(result.message)+
+   '</div>';
+
+  return;
+
+ }
+
+ adminSession={
+  token:result.token,
+  email:result.email,
+  name:result.name,
+  role:result.role
+ };
+
+ sessionStorage.setItem(
+  "hs_admin_session",
+  JSON.stringify(adminSession)
+ );
+
+ document.getElementById("adminPassword").value="";
+
+ document.getElementById("adminLoginBox").classList.add("hidden");
+
+ document.getElementById("adminDashboard").classList.remove("hidden");
+
+ document.getElementById("adminWelcome").textContent=
+  "Welcome, "+result.name;
+
+ document.getElementById("adminRole").textContent=
+  "Administrator Role: "+result.role;
+
+ box.innerHTML="";
 
 }
 
-function adminLogout(){
+
+/* =====================================
+   ADMINISTRATOR LOGOUT
+===================================== */
+
+async function adminLogout(){
+
+ if(adminSession){
+
+  await apiRequest("adminLogout",{
+
+   adminToken:adminSession.token
+
+  });
+
+ }
 
  adminSession=null;
+
+ sessionStorage.removeItem("hs_admin_session");
 
  document.getElementById("adminDashboard").classList.add("hidden");
 
  document.getElementById("adminLoginBox").classList.remove("hidden");
 
+ document.getElementById("adminMessage").innerHTML=
+  '<div class="status success">Administrator signed out.</div>';
+
 }
+
+
+/* =====================================
+   RESTORE ADMIN INTERFACE
+===================================== */
+
+function restoreAdminSession(){
+
+ if(!adminSession||!adminSession.token){
+
+  return;
+
+ }
+
+ document.getElementById("adminLoginBox").classList.add("hidden");
+
+ document.getElementById("adminDashboard").classList.remove("hidden");
+
+ document.getElementById("adminWelcome").textContent=
+  "Welcome, "+adminSession.name;
+
+ document.getElementById("adminRole").textContent=
+  "Administrator Role: "+adminSession.role;
+
+}
+
+
+/* =====================================
+   ADMIN PUBLISH ANNOUNCEMENT
+===================================== */
 
 async function adminPublishAnnouncement(){
 
  if(!adminSession){
+
   showAdminError();
+
   return;
+
  }
 
  const title=document.getElementById("announcementTitle").value.trim();
 
  const content=document.getElementById("announcementText").value.trim();
 
- if(!title||!content) return;
+ const mediaType=document.getElementById("announcementMediaType").value;
+
+ const mediaLink=document.getElementById("announcementMediaLink").value.trim();
+
+ if(!title||!content){
+
+  showAdminMessage(false,"Enter the announcement title and content.");
+
+  return;
+
+ }
 
  const result=await apiRequest("adminAddAnnouncement",{
+
   title:title,
+
   content:content,
+
+  mediaType:mediaType,
+
+  mediaLink:mediaLink,
+
   adminToken:adminSession.token
+
  });
 
  showAdminResult(result);
 
+ if(result.success){
+
+  document.getElementById("announcementTitle").value="";
+
+  document.getElementById("announcementText").value="";
+
+  document.getElementById("announcementMediaLink").value="";
+
+  loadPublicData();
+
+ }
+
 }
+
+
+/* =====================================
+   ADMIN ADD OPPORTUNITY
+===================================== */
 
 async function adminAddOpportunity(){
 
  if(!adminSession){
+
   showAdminError();
+
   return;
+
  }
 
  const data={
@@ -1191,63 +1857,204 @@ async function adminAddOpportunity(){
 
   description:document.getElementById("opportunityDescription").value.trim(),
 
+  eligibility:document.getElementById("opportunityEligibility").value.trim(),
+
+  location:document.getElementById("opportunityLocation").value.trim(),
+
+  deadline:document.getElementById("opportunityDeadline").value,
+
   applicationLink:document.getElementById("opportunityLink").value.trim(),
 
   adminToken:adminSession.token
 
  };
 
- if(!data.title||!data.description) return;
+ if(!data.title||!data.description){
+
+  showAdminMessage(false,"Enter the opportunity title and description.");
+
+  return;
+
+ }
 
  const result=await apiRequest("adminAddOpportunity",data);
 
  showAdminResult(result);
 
+ if(result.success){
+
+  document.getElementById("opportunityTitle").value="";
+
+  document.getElementById("opportunityDescription").value="";
+
+  document.getElementById("opportunityEligibility").value="";
+
+  document.getElementById("opportunityLocation").value="";
+
+  document.getElementById("opportunityDeadline").value="";
+
+  document.getElementById("opportunityLink").value="";
+
+  loadPublicData();
+
+ }
+
 }
+
+
+/* =====================================
+   ADMIN ADD SUPPORT RESOURCE
+===================================== */
 
 async function adminAddResource(){
 
  if(!adminSession){
+
   showAdminError();
+
   return;
+
  }
 
  const data={
 
   title:document.getElementById("resourceTitle").value.trim(),
 
+  category:document.getElementById("resourceCategory").value,
+
   description:document.getElementById("resourceDescription").value.trim(),
 
   contact:document.getElementById("resourceContact").value.trim(),
+
+  location:document.getElementById("resourceLocation").value.trim(),
 
   adminToken:adminSession.token
 
  };
 
+ if(!data.title){
+
+  showAdminMessage(false,"Enter the support resource name.");
+
+  return;
+
+ }
+
  const result=await apiRequest("adminAddSupportResource",data);
 
  showAdminResult(result);
 
+ if(result.success){
+
+  document.getElementById("resourceTitle").value="";
+
+  document.getElementById("resourceDescription").value="";
+
+  document.getElementById("resourceContact").value="";
+
+  document.getElementById("resourceLocation").value="";
+
+  loadPublicData();
+
+ }
+
 }
+
+
+/* =====================================
+   ADMIN LOAD REPORTS
+===================================== */
+
+async function adminLoadReports(){
+
+ if(!adminSession){
+
+  showAdminError();
+
+  return;
+
+ }
+
+ const container=document.getElementById("adminReports");
+
+ container.innerHTML='<div class="notice">Loading reports...</div>';
+
+ const result=await apiRequest("adminGetReports",{
+
+  adminToken:adminSession.token
+
+ });
+
+ if(!result.success){
+
+  container.innerHTML=
+   '<div class="status error">'+
+   escapeHTML(result.message)+
+   '</div>';
+
+  return;
+
+ }
+
+ if(!result.reports||!result.reports.length){
+
+  container.innerHTML="<p>No reports have been submitted.</p>";
+
+  return;
+
+ }
+
+ container.innerHTML=result.reports.map(report=>`
+
+  <div class="card" style="margin-top:12px">
+
+   <h3>${escapeHTML(report.Report_Type)}</h3>
+
+   <p>${escapeHTML(report.Description)}</p>
+
+   <p><strong>Contact:</strong>
+   ${escapeHTML(report.Contact||"Not provided")}</p>
+
+   <p><strong>Status:</strong>
+   ${escapeHTML(report.Status)}</p>
+
+   <small>${escapeHTML(formatDate(report.Date_Submitted))}</small>
+
+  </div>
+
+ `).join("");
+
+}
+
+
+/* =====================================
+   ADMIN MESSAGES
+===================================== */
 
 function showAdminError(){
 
- document.getElementById("adminActionMessage").innerHTML=
- '<div class="status error">Please sign in through the secure administrator system first.</div>';
+ showAdminMessage(false,"Please sign in as an administrator first.");
 
 }
 
+
 function showAdminResult(result){
+
+ showAdminMessage(
+  result.success,
+  result.message||"Request completed."
+ );
+
+}
+
+
+function showAdminMessage(success,message){
 
  document.getElementById("adminActionMessage").innerHTML=
 
- result.success?
-
- '<div class="status success">Your request was submitted.</div>':
-
- '<div class="status error">'+
- escapeHTML(result.message||"Action unsuccessful.")+
- '</div>';
+  '<div class="status '+(success?'success':'error')+'">'+
+  escapeHTML(message)+
+  '</div>';
 
 }
 
@@ -1274,15 +2081,16 @@ function escapeHTML(value){
 
 }
 
+
 function safeURL(value){
 
  try{
 
-  const u=new URL(value);
+  const url=new URL(value);
 
-  return ["https:","http:"].includes(u.protocol)?u.href:"#";
+  return ["https:","http:"].includes(url.protocol)?url.href:"#";
 
- }catch(e){
+ }catch(error){
 
   return "#";
 
@@ -1291,17 +2099,30 @@ function safeURL(value){
 }
 
 
+function formatDate(value){
+
+ if(!value) return "Not specified";
+
+ const date=new Date(value);
+
+ if(isNaN(date.getTime())) return String(value);
+
+ return date.toLocaleDateString();
+
+}
+
+
 /* =====================================
-   INITIALISE WEBSITE
+   WEBSITE INITIALISATION
 ===================================== */
 
 window.addEventListener("DOMContentLoaded",()=>{
 
  updateDashboard();
 
- loadPublicData();
+ restoreAdminSession();
 
- renderPosts();
+ loadPublicData();
 
 });
 
