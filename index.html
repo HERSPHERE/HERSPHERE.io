@@ -2,574 +2,1373 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#173d35">
-<meta name="description" content="HERSPHERE SL — opportunities, scholarships, grants, internships, community and empowerment.">
+
+<meta name="description" content="HERSPHERE SL - Empowering people through education, opportunities, leadership, community and support.">
+
 <title>HERSPHERE SL | Empowering Every Possibility</title>
 
 <style>
 :root {
-  --green:#173d35;
-  --green2:#245b4c;
-  --light:#f3f7f4;
-  --white:#fff;
-  --gold:#d9ae57;
-  --text:#24332d;
-  --muted:#6b7b72;
-  --border:#dce6df;
-  --danger:#a83232;
-  --shadow:0 8px 28px rgba(20,50,40,.09);
+ --green:#173d35;
+ --green2:#245b4c;
+ --gold:#d9ae57;
+ --light:#f3f7f4;
+ --white:#ffffff;
+ --text:#24332d;
+ --muted:#6b7b72;
+ --border:#dce6df;
+ --danger:#a83232;
+ --shadow:0 8px 28px rgba(20,50,40,.09);
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--text);
-  background:var(--light);
-  line-height:1.6;
+
+* {
+ box-sizing:border-box;
 }
-button,input,textarea,select{font:inherit}
-button{cursor:pointer}
-a{color:inherit;text-decoration:none}
-header{
-  background:var(--green);
-  color:white;
-  position:sticky;
-  top:0;
-  z-index:20;
-  box-shadow:var(--shadow);
+
+html {
+ scroll-behavior:smooth;
 }
-.nav{
-  max-width:1200px;
-  margin:auto;
-  padding:13px 20px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
+
+body {
+ margin:0;
+ font-family:Arial,Helvetica,sans-serif;
+ background:var(--light);
+ color:var(--text);
+ line-height:1.6;
 }
-.brand{font-weight:900;font-size:23px;letter-spacing:1px}
-.brand small{display:block;font-size:10px;letter-spacing:2px;color:#d8e8df}
-nav{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
-nav a{font-size:13px;color:#edf5ef}
-nav a:hover{color:var(--gold)}
-.menu-btn{display:none;background:transparent;color:white;border:0;font-size:24px}
-.container{max-width:1150px;margin:auto;padding:30px 20px}
-.hero{
-  background:linear-gradient(120deg,#173d35,#28614e);
-  color:white;
-  padding:85px 20px;
-  text-align:center;
+
+button,input,textarea,select {
+ font:inherit;
 }
-.hero-inner{max-width:850px;margin:auto}
-.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.12;margin:0 0 20px}
-.hero p{font-size:18px;color:#e0eee5;max-width:680px;margin:0 auto 25px}
-.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.btn{
-  border:0;
-  border-radius:7px;
-  padding:12px 19px;
-  background:var(--green2);
-  color:white;
-  font-weight:700;
+
+button {
+ cursor:pointer;
 }
-.btn:hover{filter:brightness(1.12)}
-.btn.gold{background:var(--gold);color:#263329}
-.btn.light{background:white;color:var(--green)}
-.btn.outline{background:transparent;border:1px solid var(--green2);color:var(--green2)}
-.btn.danger{background:var(--danger)}
-.btn.small{padding:7px 11px;font-size:12px}
-section{scroll-margin-top:85px}
-.section-title{text-align:center;margin-bottom:25px}
-.section-title h2{color:var(--green);font-size:30px;margin-bottom:5px}
-.section-title p{color:var(--muted);margin:0}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;
+
+a {
+ text-decoration:none;
+ color:inherit;
 }
-.card{
-  background:white;
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:22px;
-  box-shadow:var(--shadow);
+
+/* HEADER */
+
+header {
+ background:var(--green);
+ color:white;
+ position:sticky;
+ top:0;
+ z-index:100;
+ box-shadow:var(--shadow);
 }
-.card h3{color:var(--green);margin-top:0}
-.card .symbol{font-size:30px}
-.muted{color:var(--muted)}
-.panel{
-  background:white;
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:24px;
-  margin-bottom:20px;
-  box-shadow:var(--shadow);
+
+.nav {
+ max-width:1250px;
+ margin:auto;
+ padding:13px 20px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:15px;
 }
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.field{margin-bottom:13px}
-.field label{display:block;font-weight:700;font-size:13px;margin-bottom:5px}
-.field input,.field textarea,.field select{
-  width:100%;
-  border:1px solid #cbd9d0;
-  border-radius:7px;
-  padding:11px;
-  background:white;
-  color:var(--text);
+
+.brand {
+ font-size:23px;
+ font-weight:900;
+ letter-spacing:1px;
 }
-.field textarea{min-height:110px;resize:vertical}
-.full{grid-column:1/-1}
-.hidden{display:none!important}
-.status{
-  padding:12px;
-  border-radius:7px;
-  margin:12px 0;
+
+.brand small {
+ display:block;
+ font-size:9px;
+ letter-spacing:2px;
+ color:#d9ae57;
+}
+
+nav {
+ display:flex;
+ align-items:center;
+ gap:13px;
+ flex-wrap:wrap;
+}
+
+nav button {
+ border:0;
+ background:none;
+ color:white;
+ font-size:12px;
+ padding:8px 5px;
+}
+
+nav button:hover,
+nav button.active {
+ color:var(--gold);
+}
+
+.menu-btn {
+ display:none;
+ background:none;
+ border:0;
+ color:white;
+ font-size:25px;
+}
+
+/* PAGE SYSTEM */
+
+.page {
+ display:none;
+ min-height:70vh;
+ animation:fadeIn .25s ease;
+}
+
+.page.active {
+ display:block;
+}
+
+@keyframes fadeIn {
+ from {opacity:0;transform:translateY(5px)}
+ to {opacity:1;transform:translateY(0)}
+}
+
+.container {
+ max-width:1150px;
+ margin:auto;
+ padding:35px 20px;
+}
+
+/* HERO */
+
+.hero {
+ background:linear-gradient(120deg,#173d35,#28614e);
+ color:white;
+ padding:95px 20px;
+ text-align:center;
+}
+
+.hero-inner {
+ max-width:850px;
+ margin:auto;
+}
+
+.hero h1 {
+ font-size:clamp(35px,6vw,62px);
+ line-height:1.12;
+ margin:0 0 20px;
+}
+
+.hero p {
+ font-size:18px;
+ color:#e0eee5;
+ max-width:700px;
+ margin:0 auto 25px;
+}
+
+.hero-actions {
+ display:flex;
+ justify-content:center;
+ gap:12px;
+ flex-wrap:wrap;
+}
+
+/* BUTTONS */
+
+.btn {
+ border:0;
+ border-radius:7px;
+ padding:12px 19px;
+ background:var(--green2);
+ color:white;
+ font-weight:bold;
+ display:inline-block;
+}
+
+.btn:hover {
+ filter:brightness(1.12);
+}
+
+.btn.gold {
+ background:var(--gold);
+ color:#263329;
+}
+
+.btn.light {
+ background:white;
+ color:var(--green);
+}
+
+.btn.outline {
+ background:transparent;
+ border:1px solid var(--green2);
+ color:var(--green2);
+}
+
+.btn.danger {
+ background:var(--danger);
+}
+
+.btn.small {
+ padding:7px 12px;
+ font-size:12px;
+}
+
+/* SECTIONS */
+
+.section-title {
+ text-align:center;
+ margin-bottom:30px;
+}
+
+.section-title h2 {
+ color:var(--green);
+ font-size:30px;
+ margin-bottom:5px;
+}
+
+.section-title p {
+ color:var(--muted);
+}
+
+.grid {
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
+}
+
+.card,.panel {
+ background:white;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:23px;
+ box-shadow:var(--shadow);
+ margin-bottom:18px;
+}
+
+.card h3,.panel h3 {
+ color:var(--green);
+ margin-top:0;
+}
+
+.symbol {
+ font-size:32px;
+}
+
+.muted {
+ color:var(--muted);
+}
+
+.tag {
+ display:inline-block;
+ background:#e6f0e9;
+ color:var(--green2);
+ padding:4px 11px;
+ border-radius:30px;
+ font-size:11px;
+ font-weight:bold;
+}
+
+/* FORMS */
+
+.form-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:14px;
+}
+
+.field {
+ margin-bottom:14px;
+}
+
+.field label {
+ display:block;
+ font-weight:bold;
+ font-size:13px;
+ margin-bottom:6px;
+}
+
+.field input,
+.field textarea,
+.field select {
+ width:100%;
+ border:1px solid #cbd9d0;
+ border-radius:7px;
+ padding:12px;
+ background:white;
+ color:var(--text);
+}
+
+.field textarea {
+ min-height:110px;
+ resize:vertical;
+}
+
+.full {
+ grid-column:1/-1;
+}
+
+.hidden {
+ display:none!important;
+}
+
+/* CONTENT ITEMS */
+
+.item {
+ border-bottom:1px solid var(--border);
+ padding:17px 0;
+}
+
+.item:last-child {
+ border-bottom:0;
+}
+
+.item h3 {
+ color:var(--green);
+ margin:0 0 6px;
+}
+
+/* PROFILE */
+
+.account-head {
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:12px;
+}
+
+/* FOOTER */
+
+footer {
+ background:#102d26;
+ color:#e5eee8;
+ text-align:center;
+ padding:40px 20px;
+}
+
+footer p {
+ color:#b9c9bf;
+ font-size:13px;
+}
+
+footer a {
+ color:var(--gold);
+}
+
+hr {
+ border:0;
+ border-top:1px solid var(--border);
+ margin:20px 0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+
+ .menu-btn {
+  display:block;
+ }
+
+ nav {
   display:none;
-  background:#e8f3eb;
-  color:#174b31;
-  white-space:pre-wrap;
-}
-.status.error{background:#fbeaea;color:#9a2929}
-.status.show{display:block}
-.item{
-  border-bottom:1px solid var(--border);
-  padding:15px 0;
-}
-.item:last-child{border-bottom:0}
-.item h3{margin:0 0 5px;color:var(--green)}
-.tag{
-  display:inline-block;
-  background:#e6f0e9;
-  color:#245b4c;
-  border-radius:30px;
-  padding:3px 10px;
-  font-size:11px;
-  font-weight:700;
-}
-.account-head{
+  position:absolute;
+  top:65px;
+  left:0;
+  right:0;
+  background:var(--green);
+  padding:15px 20px;
+  flex-direction:column;
+  align-items:stretch;
+  max-height:75vh;
+  overflow-y:auto;
+ }
+
+ nav.open {
   display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  flex-wrap:wrap;
-}
-footer{
-  background:#102d26;
-  color:#e5eee8;
-  padding:40px 20px;
-  text-align:center;
-}
-footer p{color:#b9c9bf;font-size:13px}
-footer a{color:var(--gold)}
-hr{border:0;border-top:1px solid var(--border);margin:20px 0}
-.loading{opacity:.65;pointer-events:none}
-@media(max-width:760px){
-  .menu-btn{display:block}
-  nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--green);padding:18px;flex-direction:column;align-items:flex-start}
-  nav.open{display:flex}
-  .form-grid{grid-template-columns:1fr}
-  .full{grid-column:auto}
-  .hero{padding:60px 18px}
+ }
+
+ nav button {
+  text-align:left;
+  padding:10px;
+  border-bottom:1px solid rgba(255,255,255,.1);
+  font-size:14px;
+ }
+
+ .form-grid {
+  grid-template-columns:1fr;
+ }
+
+ .full {
+  grid-column:auto;
+ }
+
+ .hero {
+  padding:65px 18px;
+ }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-  <div class="nav">
-    <a class="brand" href="#home">
-      HERSPHERE
-      <small>EMPOWERING EVERY POSSIBILITY</small>
-    </a>
+<div class="nav">
 
-    <button class="menu-btn" id="menuButton" aria-label="Open menu">☰</button>
+<a href="#home" class="brand" onclick="showPage('home')">
+ HERSPHERE
+ <small>EMPOWERING EVERY POSSIBILITY</small>
+</a>
 
-    <nav id="navigation">
-      <a href="#home">Home</a>
-      <a href="#opportunities">Opportunities</a>
-      <a href="#community">Community</a>
-      <a href="#announcements">News</a>
-      <a href="#safespace">SafeSpace</a>
-      <a href="#account" id="accountNav">My Account</a>
-      <a href="#access" id="accessNav">Sign in</a>
-    </nav>
-  </div>
+<button class="menu-btn" id="menuButton">☰</button>
+
+<nav id="navigation">
+
+<button onclick="showPage('home')">Home</button>
+
+<button onclick="showPage('about')">About Us</button>
+
+<button onclick="showPage('opportunities')">Opportunities</button>
+
+<button onclick="showPage('education')">Education & Skills</button>
+
+<button onclick="showPage('community')">Community</button>
+
+<button onclick="showPage('safespace')">SafeSpace</button>
+
+<button onclick="showPage('news')">News</button>
+
+<button onclick="showPage('organizations')">Organisations</button>
+
+<button onclick="showPage('account')">My Account</button>
+
+<button onclick="showPage('access')">Sign In</button>
+
+<button onclick="showPage('language')">Languages</button>
+
+<button onclick="showPage('contact')">Contact</button>
+
+</nav>
+</div>
 </header>
+
 
 <main>
 
-<!-- HOME -->
-<section class="hero" id="home">
-  <div class="hero-inner">
-    <h1>Empowering Every Possibility</h1>
-    <p>
-      A platform connecting people to opportunities, education,
-      support, community and a better future.
-    </p>
-    <div class="hero-actions">
-      <a href="#opportunities" class="btn gold">Explore Opportunities</a>
-      <a href="#access" class="btn light">Join HERSPHERE</a>
-    </div>
-  </div>
+<!-- =================================
+HOME
+================================= -->
+
+<div class="page active" id="home">
+
+<section class="hero">
+
+<div class="hero-inner">
+
+<h1>Empowering Every Possibility</h1>
+
+<p>
+A platform connecting people to opportunities,
+education, leadership, support and a better future.
+</p>
+
+<div class="hero-actions">
+
+<button class="btn gold"
+onclick="showPage('opportunities')">
+Explore Opportunities
+</button>
+
+<button class="btn light"
+onclick="showPage('access')">
+Join HERSPHERE
+</button>
+
+</div>
+
+</div>
 </section>
 
-<section class="container">
-  <div class="section-title">
-    <h2>What We Do</h2>
-    <p>Creating access, opportunity and support for everyone.</p>
-  </div>
+<div class="container">
 
-  <div class="grid">
-    <div class="card">
-      <div class="symbol">🎓</div>
-      <h3>Scholarships</h3>
-      <p class="muted">Discover educational funding and scholarship opportunities.</p>
-      <a href="#opportunities" class="btn small">Explore</a>
-    </div>
+<div class="section-title">
+<h2>Welcome to HERSPHERE</h2>
+<p>Learn. Connect. Discover. Grow.</p>
+</div>
 
-    <div class="card">
-      <div class="symbol">💡</div>
-      <h3>Grants</h3>
-      <p class="muted">Find grants and resources to support promising ideas.</p>
-      <a href="#opportunities" class="btn small">Explore</a>
-    </div>
+<div class="grid">
 
-    <div class="card">
-      <div class="symbol">💼</div>
-      <h3>Internships</h3>
-      <p class="muted">Connect with opportunities to develop your skills.</p>
-      <a href="#opportunities" class="btn small">Explore</a>
-    </div>
+<div class="card">
+<div class="symbol">🎓</div>
+<h3>Education</h3>
+<p>Access scholarships, learning resources and educational opportunities.</p>
+<button class="btn small" onclick="showPage('education')">Explore</button>
+</div>
 
-    <div class="card">
-      <div class="symbol">🤝</div>
-      <h3>SafeSpace</h3>
-      <p class="muted">A place to seek assistance and report concerns.</p>
-      <a href="#safespace" class="btn small">Get support</a>
-    </div>
-  </div>
-</section>
+<div class="card">
+<div class="symbol">💼</div>
+<h3>Opportunities</h3>
+<p>Discover grants, internships, employment and fellowships.</p>
+<button class="btn small" onclick="showPage('opportunities')">Explore</button>
+</div>
 
-<!-- OPPORTUNITIES -->
-<section class="container" id="opportunities">
-  <div class="section-title">
-    <h2>Opportunities</h2>
-    <p>Explore opportunities published on HERSPHERE.</p>
-  </div>
+<div class="card">
+<div class="symbol">🤝</div>
+<h3>Community</h3>
+<p>Connect, exchange ideas and build meaningful relationships.</p>
+<button class="btn small" onclick="showPage('community')">Join Community</button>
+</div>
 
-  <div class="panel">
-    <div id="opportunityList">Loading opportunities...</div>
-    <button class="btn outline" onclick="loadOpportunities()">Refresh opportunities</button>
-  </div>
+<div class="card">
+<div class="symbol">💚</div>
+<h3>SafeSpace</h3>
+<p>Find support and a respectful environment to raise concerns.</p>
+<button class="btn small" onclick="showPage('safespace')">Get Support</button>
+</div>
 
-  <div class="panel hidden" id="organizationPanel">
-    <h3>Submit an opportunity</h3>
-    <p class="muted">Available to approved organization accounts.</p>
+</div>
+</div>
+</div>
 
-    <form id="opportunityForm">
-      <div class="form-grid">
-        <div class="field">
-          <label>Opportunity title</label>
-          <input name="title" required maxlength="140">
-        </div>
 
-        <div class="field">
-          <label>Category</label>
-          <select name="category">
-            <option>Scholarship</option>
-            <option>Grant</option>
-            <option>Internship</option>
-            <option>Employment</option>
-            <option>Training</option>
-            <option>Other</option>
-          </select>
-        </div>
+<!-- =================================
+ABOUT
+================================= -->
 
-        <div class="field full">
-          <label>Description</label>
-          <textarea name="description" required minlength="20" maxlength="3000"></textarea>
-        </div>
+<div class="page" id="about">
 
-        <div class="field">
-          <label>Eligibility</label>
-          <input name="eligibility">
-        </div>
+<div class="container">
 
-        <div class="field">
-          <label>Deadline</label>
-          <input name="deadline" placeholder="e.g. 30 January 2027">
-        </div>
-      </div>
-      <button class="btn">Submit opportunity</button>
-    </form>
-  </div>
+<div class="section-title">
+<h2>About HERSPHERE</h2>
+<p>Discover who we are and what we stand for.</p>
+</div>
 
-  <div class="panel" id="organizationRequestPanel">
-    <h3>Register your organization</h3>
-    <p class="muted">Organizations can request approval to publish opportunities.</p>
+<div class="panel">
+<h3>Our Story</h3>
+<p>
+HERSPHERE is a platform designed to connect people with
+opportunities, education, personal development, community
+engagement and support.
+</p>
+</div>
 
-    <form id="organizationForm">
-      <div class="form-grid">
-        <div class="field">
-          <label>Organization name</label>
-          <input name="name" required>
-        </div>
-        <div class="field">
-          <label>Organization email</label>
-          <input type="email" name="email" required>
-        </div>
-        <div class="field">
-          <label>Website</label>
-          <input name="website" type="url">
-        </div>
-        <div class="field full">
-          <label>Organization description</label>
-          <textarea name="description" minlength="20" required></textarea>
-        </div>
-      </div>
-      <button class="btn">Send organization request</button>
-    </form>
-  </div>
-</section>
+<div class="grid">
 
-<!-- COMMUNITY -->
-<section class="container" id="community">
-  <div class="section-title">
-    <h2>HERSPHERE Community</h2>
-    <p>Share ideas, encouragement and positive messages.</p>
-  </div>
+<div class="card">
+<h3>Our Vision</h3>
+<p>
+A society where individuals can access opportunities,
+develop their potential and contribute meaningfully
+to sustainable development.
+</p>
+</div>
 
-  <div class="panel" id="postPanel">
-    <h3>Share with the community</h3>
-    <form id="postForm">
-      <div class="field">
-        <textarea name="text" required maxlength="500" minlength="2"
-          placeholder="Write something positive..."></textarea>
-      </div>
-      <button class="btn">Publish post</button>
-    </form>
-    <p class="muted" id="postLoginMessage">Sign in to publish a post.</p>
-  </div>
+<div class="card">
+<h3>Our Mission</h3>
+<p>
+To create access to information, learning, opportunities,
+community networks and support systems.
+</p>
+</div>
 
-  <div class="panel">
-    <div class="account-head">
-      <h3>Community feed</h3>
-      <button class="btn outline small" onclick="loadFeed()">Refresh</button>
-    </div>
-    <div id="feedList">Loading community posts...</div>
-  </div>
-</section>
+<div class="card">
+<h3>Our Objectives</h3>
+<p>
+Promote education, leadership, empowerment,
+inclusion, innovation and personal development.
+</p>
+</div>
 
-<!-- ANNOUNCEMENTS -->
-<section class="container" id="announcements">
-  <div class="section-title">
-    <h2>News and Announcements</h2>
-    <p>Updates and information from HERSPHERE.</p>
-  </div>
-  <div class="panel">
-    <div id="announcementList">Loading announcements...</div>
-  </div>
-</section>
+</div>
 
-<!-- SAFESPACE -->
-<section class="container" id="safespace">
-  <div class="section-title">
-    <h2>HERSPHERE SafeSpace</h2>
-    <p>Support, dignity, respect and a listening ear.</p>
-  </div>
+<div class="panel">
+<h3>Our Core Values</h3>
 
-  <div class="panel">
-    <h3>You are not alone.</h3>
-    <p>
-      SafeSpace is intended to help people reach out when they need
-      support or want to raise a concern. Please avoid sharing sensitive
-      personal information in public community posts.
-    </p>
-    <p>
-      For confidential assistance, contact the HERSPHERE team directly.
-    </p>
-    <a class="btn" href="mailto:hersphere63@gmail.com?subject=HERSPHERE%20SafeSpace%20Request">
-      Contact SafeSpace
-    </a>
-    <p class="muted">
-      This contact link opens your email application. It is not an
-      encrypted emergency reporting or case-management service.
-    </p>
-  </div>
-</section>
+<div class="grid">
 
-<!-- ACCOUNT -->
-<section class="container" id="account">
-  <div class="section-title">
-    <h2>My Account</h2>
-    <p>Your personal HERSPHERE account.</p>
-  </div>
+<div>Integrity</div>
+<div>Respect</div>
+<div>Opportunity</div>
+<div>Accountability</div>
+<div>Leadership</div>
+<div>Inclusion</div>
 
-  <div class="panel hidden" id="profilePanel">
-    <div class="account-head">
-      <div>
-        <h3 id="profileName">My profile</h3>
-        <p class="muted" id="profileEmail"></p>
-      </div>
-      <button class="btn danger small" id="logoutButton">Sign out</button>
-    </div>
+</div>
+</div>
 
-    <hr>
-    <p><strong>Account ID:</strong> <span id="profileId"></span></p>
-    <p><strong>Account role:</strong> <span id="profileRole"></span></p>
-    <p><strong>Account status:</strong> <span id="profileStatus"></span></p>
+</div>
+</div>
 
-    <hr>
-    <h3>My notifications</h3>
-    <div id="notificationList">No notifications loaded.</div>
-  </div>
 
-  <div class="panel" id="accountGuest">
-    <p>You must sign in to view your personal account.</p>
-    <a class="btn" href="#access">Sign in or register</a>
-  </div>
-</section>
+<!-- =================================
+OPPORTUNITIES
+================================= -->
 
-<!-- AUTHENTICATION -->
-<section class="container" id="access">
-  <div class="section-title">
-    <h2>Account Access</h2>
-    <p>Create an account or sign in using your verified email.</p>
-  </div>
+<div class="page" id="opportunities">
 
-  <div class="grid">
+<div class="container">
 
-    <div class="panel">
-      <h3>Create an account</h3>
-      <form id="registerForm">
-        <div class="field">
-          <label>Full name</label>
-          <input name="name" required minlength="2" maxlength="80">
-        </div>
-        <div class="field">
-          <label>Email address</label>
-          <input type="email" name="email" required>
-        </div>
-        <div class="field">
-          <label>Preferred language</label>
-          <select name="language">
-            <option value="en">English</option>
-            <option value="fr">French</option>
-            <option value="pt">Portuguese</option>
-            <option value="es">Spanish</option>
-            <option value="ar">Arabic</option>
-            <option value="sw">Swahili</option>
-            <option value="ha">Hausa</option>
-            <option value="yo">Yoruba</option>
-            <option value="zh">Chinese</option>
-            <option value="de">German</option>
-          </select>
-        </div>
-        <button class="btn">Register</button>
-      </form>
-    </div>
+<div class="section-title">
+<h2>Opportunities</h2>
+<p>Discover opportunities that can move your future forward.</p>
+</div>
 
-    <div class="panel">
-      <h3>Verify your email</h3>
-      <form id="verifyForm">
-        <div class="field">
-          <label>Email address</label>
-          <input type="email" name="email" required>
-        </div>
-        <div class="field">
-          <label>Verification code</label>
-          <input name="code" required inputmode="numeric" maxlength="6">
-        </div>
-        <button class="btn">Verify email</button>
-      </form>
-      <p class="muted">Enter the code sent to your email after registration.</p>
-    </div>
+<div class="grid">
 
-    <div class="panel">
-      <h3>Sign in</h3>
-      <form id="loginRequestForm">
-        <div class="field">
-          <label>Email address</label>
-          <input type="email" name="email" required>
-        </div>
-        <button class="btn">Send sign-in code</button>
-      </form>
+<div class="card">
+<div class="symbol">🎓</div>
+<h3>Scholarships</h3>
+<p>Educational funding and scholarship programmes.</p>
+</div>
 
-      <hr>
+<div class="card">
+<div class="symbol">💰</div>
+<h3>Grants</h3>
+<p>Funding opportunities for projects and initiatives.</p>
+</div>
 
-      <form id="loginVerifyForm">
-        <div class="field">
-          <label>Email address</label>
-          <input type="email" name="email" required>
-        </div>
-        <div class="field">
-          <label>Sign-in code</label>
-          <input name="code" required inputmode="numeric" maxlength="6">
-        </div>
-        <button class="btn">Complete sign in</button>
-      </form>
-    </div>
+<div class="card">
+<div class="symbol">💼</div>
+<h3>Internships</h3>
+<p>Professional experience and career development.</p>
+</div>
 
-  </div>
-</section>
+<div class="card">
+<div class="symbol">🌍</div>
+<h3>Fellowships</h3>
+<p>Leadership and professional development programmes.</p>
+</div>
 
-<!-- TRANSLATION -->
-<section class="container">
-  <div class="panel">
-    <h3>Language translation</h3>
-    <p class="muted">Translate text using the HERSPHERE translation service.</p>
-    <div class="field">
-      <label>Text</label>
-      <textarea id="translationInput" placeholder="Enter text to translate..."></textarea>
-    </div>
-    <div class="field">
-      <label>Translate into</label>
-      <select id="translationLanguage">
-        <option value="en">English</option>
-        <option value="fr">French</option>
-        <option value="pt">Portuguese</option>
-        <option value="es">Spanish</option>
-        <option value="ar">Arabic</option>
-        <option value="sw">Swahili</option>
-        <option value="ha">Hausa</option>
-        <option value="yo">Yoruba</option>
-        <option value="zh">Chinese</option>
-        <option value="de">German</option>
-      </select>
-    </div>
-    <button class="btn" id="translateButton">Translate</button>
-    <div class="field">
-      <label>Translation result</label>
-      <textarea id="translationOutput" readonly></textarea>
-    </div>
-  </div>
-</section>
+<div class="card">
+<div class="symbol">📋</div>
+<h3>Employment</h3>
+<p>Employment and career opportunities.</p>
+</div>
+
+<div class="card">
+<div class="symbol">📚</div>
+<h3>Training</h3>
+<p>Skills development and learning opportunities.</p>
+</div>
+
+</div>
+
+<div class="panel">
+
+<h3>Available Opportunities</h3>
+
+<div id="opportunityList">
+Loading opportunities...
+</div>
+
+<button class="btn outline" onclick="loadOpportunities()">
+Refresh Opportunities
+</button>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+EDUCATION
+================================= -->
+
+<div class="page" id="education">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Education & Skills Development</h2>
+<p>Develop your knowledge, confidence and abilities.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="symbol">💻</div>
+<h3>Digital Skills</h3>
+<p>Technology awareness, digital literacy and computer skills.</p>
+</div>
+
+<div class="card">
+<div class="symbol">💳</div>
+<h3>Financial Literacy</h3>
+<p>Learn budgeting, savings, financial planning and money management.</p>
+</div>
+
+<div class="card">
+<div class="symbol">👩‍💼</div>
+<h3>Leadership Development</h3>
+<p>Build leadership, decision-making and communication abilities.</p>
+</div>
+
+<div class="card">
+<div class="symbol">🚀</div>
+<h3>Entrepreneurship</h3>
+<p>Explore business development and entrepreneurial thinking.</p>
+</div>
+
+<div class="card">
+<div class="symbol">🗣️</div>
+<h3>Communication</h3>
+<p>Develop professional writing, speaking and interpersonal skills.</p>
+</div>
+
+<div class="card">
+<div class="symbol">📖</div>
+<h3>Personal Development</h3>
+<p>Build confidence, knowledge and personal capacity.</p>
+</div>
+
+</div>
+
+<div class="panel">
+<h3>Learning Resources</h3>
+<p class="muted">
+Learning materials and training programmes will be
+published here as they become available.
+</p>
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+COMMUNITY
+================================= -->
+
+<div class="page" id="community">
+
+<div class="container">
+
+<div class="section-title">
+<h2>HERSPHERE Community</h2>
+<p>Connect, collaborate and grow together.</p>
+</div>
+
+<div class="panel" id="postPanel">
+
+<h3>Share with the Community</h3>
+
+<form id="postForm">
+
+<div class="field">
+
+<textarea name="text"
+required minlength="2"
+maxlength="500"
+placeholder="Share an idea, encouragement or positive message..."></textarea>
+
+</div>
+
+<button class="btn">Publish Post</button>
+
+</form>
+
+<p class="muted" id="postLoginMessage">
+Please sign in to publish a post.
+</p>
+
+</div>
+
+<div class="panel">
+
+<div class="account-head">
+
+<h3>Community Feed</h3>
+
+<button class="btn outline small"
+onclick="loadFeed()">
+Refresh
+</button>
+
+</div>
+
+<div id="feedList">
+Loading community posts...
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+SAFESPACE
+================================= -->
+
+<div class="page" id="safespace">
+
+<div class="container">
+
+<div class="section-title">
+<h2>HERSPHERE SafeSpace</h2>
+<p>Your dignity, safety and wellbeing matter.</p>
+</div>
+
+<div class="panel">
+
+<h3>💚 You Are Not Alone</h3>
+
+<p>
+SafeSpace is intended to provide a respectful
+environment where individuals can seek assistance
+and raise concerns.
+</p>
+
+<p>
+Whether you need guidance, information or support,
+the HERSPHERE team welcomes your enquiry.
+</p>
+
+<a class="btn"
+href="mailto:hersphere63@gmail.com?subject=HERSPHERE%20SafeSpace%20Request">
+Request Support
+</a>
+
+<hr>
+
+<h3>Important Information</h3>
+
+<p class="muted">
+Please do not share sensitive personal information
+in public community posts. Email enquiries are not
+an encrypted emergency reporting service.
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Protection</h3>
+<p>Promoting dignity, respect and personal safety.</p>
+</div>
+
+<div class="card">
+<h3>Guidance</h3>
+<p>Access information and guidance when needed.</p>
+</div>
+
+<div class="card">
+<h3>Support</h3>
+<p>Connect with the HERSPHERE team.</p>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+NEWS
+================================= -->
+
+<div class="page" id="news">
+
+<div class="container">
+
+<div class="section-title">
+<h2>News & Announcements</h2>
+<p>Stay informed about HERSPHERE.</p>
+</div>
+
+<div class="panel">
+
+<div id="announcementList">
+Loading announcements...
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+ORGANISATIONS
+================================= -->
+
+<div class="page" id="organizations">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Organisation Portal</h2>
+<p>Connect your organisation with opportunities and people.</p>
+</div>
+
+<div class="panel" id="organizationRequestPanel">
+
+<h3>Register Your Organisation</h3>
+
+<p class="muted">
+Organisations can request approval to publish
+scholarships, grants, internships and other opportunities.
+</p>
+
+<form id="organizationForm">
+
+<div class="form-grid">
+
+<div class="field">
+<label>Organisation Name</label>
+<input name="name" required>
+</div>
+
+<div class="field">
+<label>Organisation Email</label>
+<input name="email" type="email" required>
+</div>
+
+<div class="field full">
+<label>Website</label>
+<input name="website" type="url">
+</div>
+
+<div class="field full">
+<label>Organisation Description</label>
+<textarea name="description" minlength="20" required></textarea>
+</div>
+
+</div>
+
+<button class="btn">Submit Organisation Request</button>
+
+</form>
+
+</div>
+
+
+<div class="panel hidden" id="organizationPanel">
+
+<h3>Publish an Opportunity</h3>
+
+<form id="opportunityForm">
+
+<div class="form-grid">
+
+<div class="field">
+<label>Opportunity Title</label>
+<input name="title" required maxlength="140">
+</div>
+
+<div class="field">
+<label>Category</label>
+
+<select name="category">
+<option>Scholarship</option>
+<option>Grant</option>
+<option>Internship</option>
+<option>Employment</option>
+<option>Training</option>
+<option>Other</option>
+</select>
+
+</div>
+
+<div class="field full">
+<label>Description</label>
+<textarea name="description"
+required minlength="20"
+maxlength="3000"></textarea>
+</div>
+
+<div class="field">
+<label>Eligibility</label>
+<input name="eligibility">
+</div>
+
+<div class="field">
+<label>Deadline</label>
+<input name="deadline">
+</div>
+
+</div>
+
+<button class="btn">Submit Opportunity</button>
+
+</form>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+ACCOUNT
+================================= -->
+
+<div class="page" id="account">
+
+<div class="container">
+
+<div class="section-title">
+<h2>My Account</h2>
+<p>Manage your personal HERSPHERE account.</p>
+</div>
+
+<div class="panel hidden" id="profilePanel">
+
+<div class="account-head">
+
+<div>
+<h3 id="profileName">My Profile</h3>
+<p id="profileEmail" class="muted"></p>
+</div>
+
+<button class="btn danger small" id="logoutButton">
+Sign Out
+</button>
+
+</div>
+
+<hr>
+
+<p><strong>Account ID:</strong> <span id="profileId"></span></p>
+
+<p><strong>Role:</strong> <span id="profileRole"></span></p>
+
+<p><strong>Status:</strong> <span id="profileStatus"></span></p>
+
+<hr>
+
+<h3>My Notifications</h3>
+
+<div id="notificationList">
+No notifications loaded.
+</div>
+
+</div>
+
+<div class="panel" id="accountGuest">
+
+<h3>Welcome to Your Account</h3>
+
+<p>
+Sign in or create an account to access your
+personal HERSPHERE account.
+</p>
+
+<button class="btn" onclick="showPage('access')">
+Sign In / Register
+</button>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+MEMBERSHIP AND LOGIN
+================================= -->
+
+<div class="page" id="access">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Membership & Account Access</h2>
+<p>Become part of HERSPHERE.</p>
+</div>
+
+<div class="grid">
+
+<!-- REGISTER -->
+
+<div class="panel">
+
+<h3>Create Account</h3>
+
+<form id="registerForm">
+
+<div class="field">
+<label>Full Name</label>
+<input name="name" required minlength="2" maxlength="80">
+</div>
+
+<div class="field">
+<label>Email Address</label>
+<input type="email" name="email" required>
+</div>
+
+<div class="field">
+<label>Preferred Language</label>
+
+<select name="language">
+<option value="en">English</option>
+<option value="fr">French</option>
+<option value="pt">Portuguese</option>
+<option value="es">Spanish</option>
+<option value="ar">Arabic</option>
+<option value="sw">Swahili</option>
+<option value="ha">Hausa</option>
+<option value="yo">Yoruba</option>
+<option value="zh">Chinese</option>
+<option value="de">German</option>
+<option value="kri">Krio</option>
+</select>
+
+</div>
+
+<button class="btn">Register</button>
+
+</form>
+
+</div>
+
+
+<!-- VERIFY -->
+
+<div class="panel">
+
+<h3>Email Verification</h3>
+
+<form id="verifyForm">
+
+<div class="field">
+<label>Email Address</label>
+<input type="email" name="email" required>
+</div>
+
+<div class="field">
+<label>Verification Code</label>
+<input name="code" required inputmode="numeric" maxlength="6">
+</div>
+
+<button class="btn">Verify Email</button>
+
+</form>
+
+</div>
+
+
+<!-- LOGIN -->
+
+<div class="panel">
+
+<h3>Sign In</h3>
+
+<form id="loginRequestForm">
+
+<div class="field">
+<label>Email Address</label>
+<input type="email" name="email" required>
+</div>
+
+<button class="btn">Send Sign-In Code</button>
+
+</form>
+
+<hr>
+
+<form id="loginVerifyForm">
+
+<div class="field">
+<label>Email Address</label>
+<input type="email" name="email" required>
+</div>
+
+<div class="field">
+<label>Sign-In Code</label>
+<input name="code" required inputmode="numeric" maxlength="6">
+</div>
+
+<button class="btn">Complete Sign In</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+LANGUAGE CENTRE
+================================= -->
+
+<div class="page" id="language">
+
+<div class="container">
+
+<div class="section-title">
+<h2>HERSPHERE Language Centre</h2>
+<p>Making information more accessible through language.</p>
+</div>
+
+<div class="panel">
+
+<h3>Translation Service</h3>
+
+<div class="field">
+
+<label>Enter Your Text</label>
+
+<textarea id="translationInput"
+placeholder="Enter text to translate..."></textarea>
+
+</div>
+
+<div class="field">
+
+<label>Translate Into</label>
+
+<select id="translationLanguage">
+
+<option value="en">English</option>
+<option value="fr">French</option>
+<option value="pt">Portuguese</option>
+<option value="es">Spanish</option>
+<option value="ar">Arabic</option>
+<option value="sw">Swahili</option>
+<option value="ha">Hausa</option>
+<option value="yo">Yoruba</option>
+<option value="zh">Chinese</option>
+<option value="de">German</option>
+<option value="kri">Krio</option>
+
+</select>
+
+</div>
+
+<button class="btn" id="translateButton">
+Translate Text
+</button>
+
+<div class="field" style="margin-top:20px">
+
+<label>Translation Result</label>
+
+<textarea id="translationOutput" readonly></textarea>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =================================
+CONTACT
+================================= -->
+
+<div class="page" id="contact">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Contact HERSPHERE</h2>
+<p>We welcome your questions, suggestions and enquiries.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="symbol">📧</div>
+
+<h3>Email Us</h3>
+
+<p>Reach the HERSPHERE team through email.</p>
+
+<a class="btn"
+href="mailto:hersphere63@gmail.com">
+Send Email
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="symbol">🤝</div>
+
+<h3>Partnerships</h3>
+
+<p>
+Interested in working with HERSPHERE?
+Contact our team to discuss collaboration.
+</p>
+
+<a class="btn"
+href="mailto:hersphere63@gmail.com?subject=Partnership%20Enquiry">
+Partner With Us
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="symbol">💚</div>
+
+<h3>Support</h3>
+
+<p>Contact us regarding support and assistance.</p>
+
+<button class="btn"
+onclick="showPage('safespace')">
+Visit SafeSpace
+</button>
+
+</div>
+
+</div>
+
+</div>
+</div>
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
-  <div class="brand">HERSPHERE</div>
-  <p>Empowering Every Possibility.</p>
-  <p>Education · Opportunities · Community · Support</p>
-  <p>
-    Contact:
-    <a href="mailto:hersphere63@gmail.com">hersphere63@gmail.com</a>
-  </p>
-  <p>© <span id="year"></span> HERSPHERE SL. All rights reserved.</p>
+
+<div class="brand">HERSPHERE</div>
+
+<p>Empowering Every Possibility.</p>
+
+<p>
+Education · Opportunities · Leadership · Community · Support
+</p>
+
+<p>
+Email:
+<a href="mailto:hersphere63@gmail.com">
+hersphere63@gmail.com
+</a>
+</p>
+
+<p>
+© <span id="year"></span> HERSPHERE SL.
+All Rights Reserved.
+</p>
+
 </footer>
 
+
 <script>
+
 "use strict";
 
-/* =========================================================
-   HERSPHERE PUBLIC WEBSITE — VERSION 4.0 COMPATIBLE
-   This website contains NO administrative dashboard.
-========================================================= */
+/* =========================================
+HERSPHERE VERSION 5.0
+PUBLIC WEBSITE
+========================================= */
 
 const API_URL =
-"https://script.google.com/macros/s/AKfycbymxbQK7Dizic-Oa-OnWw8a0pOmQf4z8gYDB4rJtD_QruJ8U91XScd3x4fWKQZlvZoBPA/exec";
+"https://script.google.com/macros/s/AKfycby6eRZpUEF5Dl66J0dGbP7spG2AK4UGqfZojvUS-Yxth9uRH32x0Wppfl56jfLCOFBxaw/exec";
 
 const SESSION_KEY = "HERSPHERE_SESSION_V4";
 
@@ -578,548 +1377,864 @@ let sessionToken = null;
 
 const $ = id => document.getElementById(id);
 
-function showMessage(element, message, isError=false) {
-  if (!element) return;
-  element.textContent = message;
-  element.className = "status show" + (isError ? " error" : "");
-}
 
-function hideMessage(element) {
-  if (element) {
-    element.textContent = "";
-    element.className = "status";
+/* =========================================
+PAGE NAVIGATION
+========================================= */
+
+function showPage(pageId) {
+
+ document.querySelectorAll(".page").forEach(page => {
+  page.classList.remove("active");
+ });
+
+ const selected = $(pageId);
+
+ if (!selected) return;
+
+ selected.classList.add("active");
+
+ document.querySelectorAll("#navigation button").forEach(button => {
+  button.classList.remove("active");
+
+  if (button.getAttribute("onclick")?.includes("'" + pageId + "'")) {
+   button.classList.add("active");
   }
+ });
+
+ $("navigation").classList.remove("open");
+
+ history.replaceState(null,"","#"+pageId);
+
+ window.scrollTo({
+  top:0,
+  behavior:"smooth"
+ });
+
+ if (pageId === "opportunities") loadOpportunities();
+ if (pageId === "community") loadFeed();
+ if (pageId === "news") loadAnnouncements();
+ if (pageId === "account") loadNotifications();
 }
 
-function formData(form) {
-  return Object.fromEntries(new FormData(form).entries());
-}
+
+/* =========================================
+BACKEND CONNECTION
+========================================= */
 
 async function api(action, fields={}) {
-  const response = await fetch(API_URL, {
-    method:"POST",
-    headers:{
-      "Content-Type":"text/plain;charset=utf-8"
-    },
-    body:JSON.stringify({
-      action,
-      ...fields
-    })
-  });
 
-  if (!response.ok) {
-    throw new Error("Unable to contact HERSPHERE. Please try again.");
-  }
+ const response = await fetch(API_URL, {
 
-  const result = await response.json();
+  method:"POST",
 
-  if (!result.ok) {
-    throw new Error(result.error || "Request failed.");
-  }
+  headers:{
+   "Content-Type":"text/plain;charset=utf-8"
+  },
 
-  return result.data;
+  body:JSON.stringify({
+   action,
+   ...fields
+  })
+
+ });
+
+ if (!response.ok) {
+  throw new Error("Unable to contact HERSPHERE. Please try again.");
+ }
+
+ const result = await response.json();
+
+ if (!result.ok) {
+  throw new Error(result.error || "Request failed.");
+ }
+
+ return result.data;
+
 }
 
+
+/* =========================================
+SESSION MANAGEMENT
+========================================= */
+
 function saveSession(data) {
-  if (!data || !data.token || !data.user) {
-    throw new Error("The server did not return a valid session.");
-  }
 
-  sessionToken = data.token;
-  currentUser = data.user;
+ if (!data || !data.token || !data.user) {
+  throw new Error("Invalid session returned by server.");
+ }
 
-  sessionStorage.setItem(SESSION_KEY, JSON.stringify({
-    token:sessionToken,
-    user:currentUser
-  }));
+ sessionToken = data.token;
+ currentUser = data.user;
 
-  updateAccountInterface();
+ sessionStorage.setItem(SESSION_KEY,JSON.stringify({
+  token:sessionToken,
+  user:currentUser
+ }));
+
+ updateAccountInterface();
+
 }
 
 function clearSession() {
-  sessionToken = null;
-  currentUser = null;
-  sessionStorage.removeItem(SESSION_KEY);
-  updateAccountInterface();
-}
 
-function updateAccountInterface() {
-  const loggedIn = Boolean(sessionToken && currentUser);
+ sessionToken = null;
+ currentUser = null;
 
-  $("profilePanel").classList.toggle("hidden", !loggedIn);
-  $("accountGuest").classList.toggle("hidden", loggedIn);
-  $("organizationPanel").classList.toggle(
-    "hidden",
-    !loggedIn || currentUser.role !== "organization"
-  );
+ sessionStorage.removeItem(SESSION_KEY);
 
-  $("organizationRequestPanel").classList.toggle(
-    "hidden",
-    !loggedIn
-  );
+ updateAccountInterface();
 
-  $("postForm").classList.toggle("hidden", !loggedIn);
-  $("postLoginMessage").classList.toggle("hidden", loggedIn);
-
-  if (loggedIn) {
-    $("profileName").textContent = currentUser.name || "HERSPHERE Member";
-    $("profileEmail").textContent = currentUser.email || "";
-    $("profileId").textContent = currentUser.id || "";
-    $("profileRole").textContent = currentUser.role || "member";
-    $("profileStatus").textContent = currentUser.status || "active";
-
-    $("organizationRequestPanel").classList.add("hidden");
-    loadNotifications();
-  }
-
-  // Intentionally no Admin navigation or admin interface.
-  $("accountNav").textContent = loggedIn ? "My Account" : "My Account";
 }
 
 async function restoreSession() {
-  const saved = sessionStorage.getItem(SESSION_KEY);
 
-  if (!saved) {
-    updateAccountInterface();
-    return;
-  }
+ const saved = sessionStorage.getItem(SESSION_KEY);
 
-  try {
-    const parsed = JSON.parse(saved);
-
-    if (!parsed.token) throw new Error("Missing token.");
-
-    const result = await api("me", {
-      token:parsed.token
-    });
-
-    sessionToken = parsed.token;
-    currentUser = result.user;
-
-    sessionStorage.setItem(SESSION_KEY, JSON.stringify({
-      token:sessionToken,
-      user:currentUser
-    }));
-
-  } catch (error) {
-    clearSession();
-  }
-
+ if (!saved) {
   updateAccountInterface();
+  return;
+ }
+
+ try {
+
+  const parsed = JSON.parse(saved);
+
+  if (!parsed.token) {
+   throw new Error("Invalid session.");
+  }
+
+  const result = await api("me",{
+   token:parsed.token
+  });
+
+  sessionToken = parsed.token;
+  currentUser = result.user;
+
+ } catch(error) {
+
+  clearSession();
+
+ }
+
+ updateAccountInterface();
+
+}
+
+
+/* =========================================
+ACCOUNT INTERFACE
+========================================= */
+
+function updateAccountInterface() {
+
+ const loggedIn = Boolean(sessionToken && currentUser);
+
+ $("profilePanel").classList.toggle("hidden",!loggedIn);
+
+ $("accountGuest").classList.toggle("hidden",loggedIn);
+
+ $("organizationPanel").classList.toggle(
+  "hidden",
+  !loggedIn || currentUser.role !== "organization"
+ );
+
+ $("organizationRequestPanel").classList.toggle(
+  "hidden",
+  loggedIn
+ );
+
+ $("postForm").classList.toggle("hidden",!loggedIn);
+
+ $("postLoginMessage").classList.toggle("hidden",loggedIn);
+
+ if (loggedIn) {
+
+  $("profileName").textContent =
+   currentUser.name || "HERSPHERE Member";
+
+  $("profileEmail").textContent =
+   currentUser.email || "";
+
+  $("profileId").textContent =
+   currentUser.id || "";
+
+  $("profileRole").textContent =
+   currentUser.role || "member";
+
+  $("profileStatus").textContent =
+   currentUser.status || "active";
+
+ }
+
 }
 
 function requireLogin() {
-  if (!sessionToken || !currentUser) {
-    alert("Please sign in first.");
-    location.hash = "#access";
-    return false;
-  }
-  return true;
+
+ if (!sessionToken || !currentUser) {
+
+  alert("Please sign in first.");
+
+  showPage("access");
+
+  return false;
+
+ }
+
+ return true;
+
 }
 
-/* REGISTER */
 
-$("registerForm").addEventListener("submit", async event => {
-  event.preventDefault();
+/* =========================================
+REGISTRATION
+========================================= */
 
-  const data = formData(event.currentTarget);
+$("registerForm").addEventListener("submit",async event => {
 
-  try {
-    await api("register", data);
-    alert("Registration submitted. Check your email for the verification code.");
-    $("verifyForm").elements.email.value = data.email;
-  } catch (error) {
-    alert(error.message);
-  }
+ event.preventDefault();
+
+ const data = Object.fromEntries(
+  new FormData(event.currentTarget).entries()
+ );
+
+ try {
+
+  await api("register",data);
+
+  alert("Registration submitted. Check your email for your verification code.");
+
+  $("verifyForm").elements.email.value = data.email;
+
+ } catch(error) {
+
+  alert(error.message);
+
+ }
+
 });
 
-/* VERIFY EMAIL */
 
-$("verifyForm").addEventListener("submit", async event => {
-  event.preventDefault();
+/* =========================================
+EMAIL VERIFICATION
+========================================= */
 
-  const data = formData(event.currentTarget);
+$("verifyForm").addEventListener("submit",async event => {
 
-  try {
-    const result = await api("verifyEmail", data);
-    saveSession(result);
-    alert("Your email is verified. Welcome to HERSPHERE!");
-    location.hash = "#account";
-    loadOpportunities();
-    loadFeed();
-  } catch (error) {
-    alert(error.message);
-  }
+ event.preventDefault();
+
+ const data = Object.fromEntries(
+  new FormData(event.currentTarget).entries()
+ );
+
+ try {
+
+  const result = await api("verifyEmail",data);
+
+  saveSession(result);
+
+  alert("Your email has been verified successfully.");
+
+  showPage("account");
+
+ } catch(error) {
+
+  alert(error.message);
+
+ }
+
 });
 
-/* REQUEST LOGIN CODE */
 
-$("loginRequestForm").addEventListener("submit", async event => {
-  event.preventDefault();
+/* =========================================
+REQUEST LOGIN CODE
+========================================= */
 
-  const data = formData(event.currentTarget);
+$("loginRequestForm").addEventListener("submit",async event => {
 
-  try {
-    await api("requestLoginCode", data);
-    alert("A sign-in code has been sent to your email.");
-    $("loginVerifyForm").elements.email.value = data.email;
-  } catch (error) {
-    alert(error.message);
-  }
+ event.preventDefault();
+
+ const data = Object.fromEntries(
+  new FormData(event.currentTarget).entries()
+ );
+
+ try {
+
+  await api("requestLoginCode",data);
+
+  $("loginVerifyForm").elements.email.value = data.email;
+
+  alert("Your sign-in code has been sent.");
+
+ } catch(error) {
+
+  alert(error.message);
+
+ }
+
 });
 
-/* VERIFY LOGIN */
 
-$("loginVerifyForm").addEventListener("submit", async event => {
-  event.preventDefault();
+/* =========================================
+LOGIN VERIFICATION
+========================================= */
 
-  const data = formData(event.currentTarget);
+$("loginVerifyForm").addEventListener("submit",async event => {
 
-  try {
-    const result = await api("verifyLoginCode", data);
-    saveSession(result);
-    alert("You have successfully signed in.");
-    location.hash = "#account";
-    loadOpportunities();
-    loadFeed();
-  } catch (error) {
-    alert(error.message);
-  }
+ event.preventDefault();
+
+ const data = Object.fromEntries(
+  new FormData(event.currentTarget).entries()
+ );
+
+ try {
+
+  const result = await api("verifyLoginCode",data);
+
+  saveSession(result);
+
+  alert("Welcome to HERSPHERE!");
+
+  showPage("account");
+
+ } catch(error) {
+
+  alert(error.message);
+
+ }
+
 });
 
-/* LOGOUT */
 
-$("logoutButton").addEventListener("click", async () => {
-  if (!sessionToken) return;
+/* =========================================
+LOGOUT
+========================================= */
 
-  try {
-    await api("logout", {token:sessionToken});
-  } catch (error) {
-    console.warn(error);
-  }
+$("logoutButton").addEventListener("click",async () => {
 
-  clearSession();
-  alert("You have signed out.");
-  location.hash = "#home";
+ if (!sessionToken) return;
+
+ try {
+
+  await api("logout",{
+   token:sessionToken
+  });
+
+ } catch(error) {
+
+  console.warn(error);
+
+ }
+
+ clearSession();
+
+ alert("You have signed out.");
+
+ showPage("home");
+
 });
 
-/* OPPORTUNITIES */
+
+/* =========================================
+OPPORTUNITIES
+========================================= */
 
 async function loadOpportunities() {
-  const box = $("opportunityList");
-  box.textContent = "Loading opportunities...";
 
-  try {
-    const result = await api("listOpportunities", {
-      token:sessionToken || ""
-    });
+ const box = $("opportunityList");
 
-    const items = result.items || [];
+ box.textContent = "Loading opportunities...";
 
-    if (!items.length) {
-      box.textContent = "There are currently no published opportunities.";
-      return;
-    }
+ try {
 
-    box.replaceChildren();
+  const result = await api("listOpportunities",{
+   token:sessionToken || ""
+  });
 
-    items.forEach(item => {
-      const article = document.createElement("article");
-      article.className = "item";
+  const items = result.items || [];
 
-      const title = document.createElement("h3");
-      title.textContent = item.title || "Opportunity";
+  box.replaceChildren();
 
-      const category = document.createElement("span");
-      category.className = "tag";
-      category.textContent = item.category || "Other";
+  if (!items.length) {
 
-      const description = document.createElement("p");
-      description.textContent = item.description || "";
+   box.textContent =
+    "There are currently no published opportunities.";
 
-      const eligibility = document.createElement("p");
-      eligibility.className = "muted";
-      eligibility.textContent = item.eligibility
-        ? "Eligibility: " + item.eligibility
-        : "";
+   return;
 
-      const deadline = document.createElement("p");
-      deadline.className = "muted";
-      deadline.textContent = item.deadline
-        ? "Deadline: " + item.deadline
-        : "";
-
-      article.append(title, category, description, eligibility, deadline);
-      box.appendChild(article);
-    });
-
-  } catch (error) {
-    box.textContent = "Could not load opportunities: " + error.message;
   }
+
+  items.forEach(item => {
+
+   const article = document.createElement("article");
+
+   article.className = "item";
+
+   const title = document.createElement("h3");
+
+   title.textContent = item.title || "Opportunity";
+
+   const category = document.createElement("span");
+
+   category.className = "tag";
+
+   category.textContent = item.category || "Other";
+
+   const description = document.createElement("p");
+
+   description.textContent = item.description || "";
+
+   const eligibility = document.createElement("p");
+
+   eligibility.className = "muted";
+
+   eligibility.textContent = item.eligibility
+    ? "Eligibility: " + item.eligibility
+    : "";
+
+   const deadline = document.createElement("p");
+
+   deadline.className = "muted";
+
+   deadline.textContent = item.deadline
+    ? "Deadline: " + item.deadline
+    : "";
+
+   article.append(
+    title,
+    category,
+    description,
+    eligibility,
+    deadline
+   );
+
+   box.appendChild(article);
+
+  });
+
+ } catch(error) {
+
+  box.textContent =
+   "Unable to load opportunities: " + error.message;
+
+ }
+
 }
 
-/* ORGANIZATION OPPORTUNITY SUBMISSION */
 
-$("opportunityForm").addEventListener("submit", async event => {
-  event.preventDefault();
+/* =========================================
+ORGANISATION SUBMISSION
+========================================= */
 
-  if (!requireLogin()) return;
+$("organizationForm").addEventListener("submit",async event => {
 
-  try {
-    const data = formData(event.currentTarget);
+ event.preventDefault();
 
-    await api("submitOpportunity", {
-      ...data,
-      token:sessionToken
-    });
+ if (!requireLogin()) return;
 
-    event.currentTarget.reset();
-    alert("Your opportunity has been submitted for review.");
-  } catch (error) {
-    alert(error.message);
-  }
+ try {
+
+  await api("requestOrganization",{
+   ...Object.fromEntries(
+    new FormData(event.currentTarget).entries()
+   ),
+   token:sessionToken
+  });
+
+  event.currentTarget.reset();
+
+  alert("Organisation request submitted for review.");
+
+ } catch(error) {
+
+  alert(error.message);
+
+ }
+
 });
 
-/* ORGANIZATION REQUEST */
 
-$("organizationForm").addEventListener("submit", async event => {
-  event.preventDefault();
+/* =========================================
+PUBLISH OPPORTUNITY
+========================================= */
 
-  if (!requireLogin()) return;
+$("opportunityForm").addEventListener("submit",async event => {
 
-  try {
-    await api("requestOrganization", {
-      ...formData(event.currentTarget),
-      token:sessionToken
-    });
+ event.preventDefault();
 
-    event.currentTarget.reset();
-    alert("Your organization request has been submitted for review.");
-  } catch (error) {
-    alert(error.message);
-  }
+ if (!requireLogin()) return;
+
+ try {
+
+  await api("submitOpportunity",{
+   ...Object.fromEntries(
+    new FormData(event.currentTarget).entries()
+   ),
+   token:sessionToken
+  });
+
+  event.currentTarget.reset();
+
+  alert("Opportunity submitted for review.");
+
+ } catch(error) {
+
+  alert(error.message);
+
+ }
+
 });
 
-/* COMMUNITY FEED */
+
+/* =========================================
+COMMUNITY FEED
+========================================= */
 
 async function loadFeed() {
-  const box = $("feedList");
-  box.textContent = "Loading community posts...";
 
-  try {
-    const result = await api("listFeed");
-    const items = result.items || [];
+ const box = $("feedList");
 
-    box.replaceChildren();
+ box.textContent = "Loading community posts...";
 
-    if (!items.length) {
-      box.textContent = "No community posts yet.";
-      return;
-    }
+ try {
 
-    items.forEach(item => {
-      const article = document.createElement("article");
-      article.className = "item";
+  const result = await api("listFeed");
 
-      const heading = document.createElement("h3");
-      heading.textContent = item.name || "HERSPHERE Member";
+  const items = result.items || [];
 
-      const message = document.createElement("p");
-      message.textContent = item.text || "";
+  box.replaceChildren();
 
-      article.append(heading, message);
+  if (!items.length) {
 
-      if (sessionToken) {
-        const report = document.createElement("button");
-        report.className = "btn outline small";
-        report.textContent = "Report post";
+   box.textContent = "No community posts yet.";
 
-        report.addEventListener("click", async () => {
-          const reason = prompt("Why are you reporting this post?");
-          if (!reason) return;
+   return;
 
-          try {
-            await api("reportPost", {
-              token:sessionToken,
-              postId:item.id,
-              reason:reason
-            });
+  }
 
-            alert("Your report has been submitted.");
-          } catch (error) {
-            alert(error.message);
-          }
-        });
+  items.forEach(item => {
 
-        article.appendChild(report);
-      }
+   const article = document.createElement("article");
 
-      box.appendChild(article);
+   article.className = "item";
+
+   const heading = document.createElement("h3");
+
+   heading.textContent = item.name || "HERSPHERE Member";
+
+   const message = document.createElement("p");
+
+   message.textContent = item.text || "";
+
+   article.append(heading,message);
+
+   if (sessionToken) {
+
+    const report = document.createElement("button");
+
+    report.className = "btn outline small";
+
+    report.textContent = "Report Post";
+
+    report.addEventListener("click",async () => {
+
+     const reason = prompt("Why are you reporting this post?");
+
+     if (!reason) return;
+
+     try {
+
+      await api("reportPost",{
+       token:sessionToken,
+       postId:item.id,
+       reason
+      });
+
+      alert("Your report has been submitted.");
+
+     } catch(error) {
+
+      alert(error.message);
+
+     }
+
     });
 
-  } catch (error) {
-    box.textContent = "Could not load community posts: " + error.message;
-  }
+    article.appendChild(report);
+
+   }
+
+   box.appendChild(article);
+
+  });
+
+ } catch(error) {
+
+  box.textContent =
+   "Unable to load community posts: " + error.message;
+
+ }
+
 }
 
-/* CREATE POST */
 
-$("postForm").addEventListener("submit", async event => {
-  event.preventDefault();
+/* =========================================
+CREATE COMMUNITY POST
+========================================= */
 
-  if (!requireLogin()) return;
+$("postForm").addEventListener("submit",async event => {
 
-  const data = formData(event.currentTarget);
+ event.preventDefault();
 
-  try {
-    await api("createPost", {
-      token:sessionToken,
-      text:data.text
-    });
+ if (!requireLogin()) return;
 
-    event.currentTarget.reset();
-    alert("Your post has been published.");
-    loadFeed();
-  } catch (error) {
-    alert(error.message);
-  }
+ const data = Object.fromEntries(
+  new FormData(event.currentTarget).entries()
+ );
+
+ try {
+
+  await api("createPost",{
+   token:sessionToken,
+   text:data.text
+  });
+
+  event.currentTarget.reset();
+
+  alert("Your post has been published.");
+
+  loadFeed();
+
+ } catch(error) {
+
+  alert(error.message);
+
+ }
+
 });
 
-/* ANNOUNCEMENTS */
+
+/* =========================================
+ANNOUNCEMENTS
+========================================= */
 
 async function loadAnnouncements() {
-  const box = $("announcementList");
-  box.textContent = "Loading announcements...";
 
-  try {
-    const result = await api("listAnnouncements");
-    const items = result.announcements || [];
+ const box = $("announcementList");
 
-    box.replaceChildren();
+ box.textContent = "Loading announcements...";
 
-    if (!items.length) {
-      box.textContent = "There are no announcements at the moment.";
-      return;
-    }
+ try {
 
-    items.forEach(item => {
-      const article = document.createElement("article");
-      article.className = "item";
+  const result = await api("listAnnouncements");
 
-      const title = document.createElement("h3");
-      title.textContent = item.title || "Announcement";
+  const items = result.announcements || [];
 
-      const message = document.createElement("p");
-      message.textContent = item.message || "";
+  box.replaceChildren();
 
-      const date = document.createElement("small");
-      date.className = "muted";
-      date.textContent = item.createdAt
-        ? new Date(item.createdAt).toLocaleString()
-        : "";
+  if (!items.length) {
 
-      article.append(title, message, date);
-      box.appendChild(article);
-    });
+   box.textContent = "No announcements available.";
 
-  } catch (error) {
-    box.textContent = "Could not load announcements: " + error.message;
+   return;
+
   }
+
+  items.forEach(item => {
+
+   const article = document.createElement("article");
+
+   article.className = "item";
+
+   const title = document.createElement("h3");
+
+   title.textContent = item.title || "Announcement";
+
+   const message = document.createElement("p");
+
+   message.textContent = item.message || "";
+
+   const date = document.createElement("small");
+
+   date.className = "muted";
+
+   date.textContent = item.createdAt
+    ? new Date(item.createdAt).toLocaleString()
+    : "";
+
+   article.append(title,message,date);
+
+   box.appendChild(article);
+
+  });
+
+ } catch(error) {
+
+  box.textContent =
+   "Unable to load announcements: " + error.message;
+
+ }
+
 }
 
-/* NOTIFICATIONS */
+
+/* =========================================
+NOTIFICATIONS
+========================================= */
 
 async function loadNotifications() {
-  if (!sessionToken) return;
 
-  const box = $("notificationList");
-  box.textContent = "Loading notifications...";
+ if (!sessionToken) return;
 
-  try {
-    const result = await api("myNotifications", {
-      token:sessionToken
-    });
+ const box = $("notificationList");
 
-    const items = result.notifications || [];
-    box.replaceChildren();
+ box.textContent = "Loading notifications...";
 
-    if (!items.length) {
-      box.textContent = "You have no notifications.";
-      return;
-    }
+ try {
 
-    items.forEach(item => {
-      const article = document.createElement("article");
-      article.className = "item";
+  const result = await api("myNotifications",{
+   token:sessionToken
+  });
 
-      const title = document.createElement("strong");
-      title.textContent = item.title || "Notification";
+  const items = result.notifications || [];
 
-      const message = document.createElement("p");
-      message.textContent = item.message || "";
+  box.replaceChildren();
 
-      article.append(title, message);
-      box.appendChild(article);
-    });
+  if (!items.length) {
 
-  } catch (error) {
-    box.textContent = "Could not load notifications: " + error.message;
+   box.textContent = "You have no notifications.";
+
+   return;
+
   }
+
+  items.forEach(item => {
+
+   const article = document.createElement("article");
+
+   article.className = "item";
+
+   const title = document.createElement("strong");
+
+   title.textContent = item.title || "Notification";
+
+   const message = document.createElement("p");
+
+   message.textContent = item.message || "";
+
+   article.append(title,message);
+
+   box.appendChild(article);
+
+  });
+
+ } catch(error) {
+
+  box.textContent =
+   "Unable to load notifications: " + error.message;
+
+ }
+
 }
 
-/* TRANSLATION */
 
-$("translateButton").addEventListener("click", async () => {
-  const text = $("translationInput").value.trim();
-  const language = $("translationLanguage").value;
+/* =========================================
+TRANSLATION
+========================================= */
 
-  if (!text) {
-    alert("Enter text to translate.");
-    return;
-  }
+$("translateButton").addEventListener("click",async () => {
 
-  $("translationOutput").value = "Translating...";
+ const text = $("translationInput").value.trim();
 
-  try {
-    const result = await api("translateText", {
-      text,
-      language
-    });
+ const language = $("translationLanguage").value;
 
-    $("translationOutput").value = result.text || "";
-  } catch (error) {
-    $("translationOutput").value = error.message;
-  }
-});
+ if (!text) {
 
-/* MOBILE MENU */
+  alert("Please enter text to translate.");
 
-$("menuButton").addEventListener("click", () => {
-  $("navigation").classList.toggle("open");
-});
+  return;
 
-$("navigation").querySelectorAll("a").forEach(link => {
-  link.addEventListener("click", () => {
-    $("navigation").classList.remove("open");
+ }
+
+ $("translationOutput").value = "Translating...";
+
+ try {
+
+  const result = await api("translateText",{
+   text,
+   language
   });
+
+  $("translationOutput").value = result.text || "";
+
+ } catch(error) {
+
+  $("translationOutput").value = error.message;
+
+ }
+
 });
 
-/* STARTUP */
+
+/* =========================================
+MOBILE NAVIGATION
+========================================= */
+
+$("menuButton").addEventListener("click",() => {
+
+ $("navigation").classList.toggle("open");
+
+});
+
+
+/* =========================================
+START WEBSITE
+========================================= */
 
 async function startWebsite() {
-  $("year").textContent = new Date().getFullYear();
 
-  await restoreSession();
+ $("year").textContent = new Date().getFullYear();
 
-  await Promise.allSettled([
-    loadOpportunities(),
-    loadFeed(),
-    loadAnnouncements()
-  ]);
+ const initialPage = location.hash.replace("#","");
+
+ const validPages = [
+  "home",
+  "about",
+  "opportunities",
+  "education",
+  "community",
+  "safespace",
+  "news",
+  "organizations",
+  "account",
+  "access",
+  "language",
+  "contact"
+ ];
+
+ await restoreSession();
+
+ showPage(
+  validPages.includes(initialPage)
+   ? initialPage
+   : "home"
+ );
+
+ await Promise.allSettled([
+
+  loadOpportunities(),
+
+  loadFeed(),
+
+  loadAnnouncements()
+
+ ]);
+
 }
 
 startWebsite();
 
 </script>
+
 </body>
 </html>
